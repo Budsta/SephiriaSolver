@@ -144,6 +144,14 @@
 			"note": "Works better the more total buff its 8 neighbouring slots hold. Slots with a tablet on them don't count; empty slots and slots holding other items do. Placed after the solve rather than during it."
 		},
 		{
+			"id": "hard_rock",
+			"name": "Hard Rock",
+			"sprite": "Hard Rock",
+			"value": 0,
+			"inert": true,
+			"note": "Does nothing at all, wherever it sits — it only takes up a slot. Point it at a slot the tablets were going to leave negative and that slot stops dragging the total down."
+		},
+		{
 			"id": "glowing_hourglass",
 			"name": "Glowing Hourglass",
 			"sprite": "Glowing Hourglass",

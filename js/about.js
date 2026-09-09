@@ -207,6 +207,11 @@ const HELP = [
       '<strong>Enforce</strong> means the solver must hit the number you typed. <strong>Try</strong> drops the number ' +
       'and just pushes the slot as high as it can — useful when you want the item to be good but ' +
       'not at the cost of a rule.',
+      'A <strong>Hard Rock</strong> is the exception: it does nothing wherever it sits, so it asks nothing of its slot ' +
+      'and has no number to configure. What it buys you is that the slot it occupies stops counting — toward your rules ' +
+      'and toward the total buff alike. The solver can therefore leave one slot negative and park the Rock on it, ' +
+      'instead of contorting the layout to get rid of that slot. It is not a demand for a negative slot the way a ' +
+      '"1 slot at ≤ -1" rule would be: if the layout comes out clean anyway, the Rock just takes the cheapest slot going.',
     ],
   },
   {

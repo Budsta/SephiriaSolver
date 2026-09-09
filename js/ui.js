@@ -488,9 +488,20 @@ function renderGrid() {
           // An item is only dead in a NEGATIVE slot. At 0 it works, just not to its
           // full potential — so the badge shows how far along it is instead of the
           // grid greying out something that is in fact doing its job.
-          const state = full === null ? 'partial' : itemState(v, full);
+          // An inert item is never active and never dead — reading it against a
+          // bracket it doesn't have would paint a swallowed negative slot red, which
+          // is the one outcome it was placed for.
+          const state = cfg?.inert ? 'inert' : full === null ? 'partial' : itemState(v, full);
           cell.classList.add(`item-${state}`);
-          if (state === 'inactive') {
+          if (state === 'inert') {
+            cell.title = v < 0
+              ? `${td.name} — soaking up this slot (${v}). It does nothing wherever it sits, so a slot the tablets left negative is the best use of it.`
+              : `${td.name} — does nothing wherever it sits. This slot is at +${v}; a negative slot would put it to better use.`;
+            const badge = document.createElement('span');
+            badge.className = `item-slot-badge ${v < 0 ? 'inert-good' : 'inert'}`;
+            badge.textContent = `${v >= 0 ? '+' : ''}${v}`;
+            wrap.appendChild(badge);
+          } else if (state === 'inactive') {
             cell.style.opacity = '0.45';
             cell.title = `${td.name} — INACTIVE: this slot is at ${v} and anything below 0 does nothing.`;
           } else {
@@ -502,7 +513,7 @@ function renderGrid() {
           // Always shown, not only when short: seeing 4/4 or 7/5 is how you know the
           // item is actually done, and a badge that appears only on failure reads as
           // an error marker rather than a readout.
-          if (full !== null) {
+          if (full !== null && state !== 'inert') {
             const badge = document.createElement('span');
             badge.className = `item-slot-badge ${state}`;
             badge.textContent = `${v}/${full}`;

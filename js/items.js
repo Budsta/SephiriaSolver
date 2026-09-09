@@ -151,6 +151,13 @@ function buildItemPlan(entries) {
       // sit somewhere good once everything else is settled. Those are kept out of the
       // search entirely and placed in a pass afterwards.
       posthoc:  def.placement === 'posthoc',
+      // Dead weight by design: it emits nothing and wants nothing, so it has no
+      // objective of its own to score. What makes it worth placing is purely that
+      // it OCCUPIES a cell, and an occupied cell leaves the empty-cell pool the
+      // rules and the rest tier are scored over — so a slot the tablets were going
+      // to leave negative stops counting the moment it sits there. That falls out
+      // of the existing scorer, which is why there is no term for it below.
+      inert:    !!def.inert,
       region,
     };
   }
@@ -162,6 +169,7 @@ function planSoftUnits(plan) {
   let n = 0;
   for (const t of Object.keys(plan)) {
     const c = plan[t];
+    if (c.inert) continue;   // scores nothing, so it must not dilute the soft budget
     if (!c.hard) n++;
     for (const p of c.pins) if (!p.hard) n++;
     if (c.region?.kind === 'entities' && !c.region.hard) n += c.region.entities.length;
@@ -513,6 +521,11 @@ function itemEvaluate(bm, placements, maxRow) {
     const cfg = itemPlan[token];
     const key = at.get(token);
     if (!key) continue;                       // unplaced — reported, not scored
+    // An inert item has no objective at all. Grading its own slot would be actively
+    // wrong: the negative cell it exists to swallow is exactly the cell that would
+    // read as a dead item and cost ITEM_MISS_W, and the search would then shove it
+    // onto a good slot to keep it "alive".
+    if (cfg.inert) continue;
     const ix = key.indexOf(',');
     const row = +key.slice(0, ix), col = +key.slice(ix + 1);
 
@@ -724,8 +737,12 @@ function itemStats(bm, placements, maxRow) {
 
   for (const token of itemOrder) {
     const cfg = itemPlan[token];
-    tot++;
     const key = at[token];
+    // Inert items are never active and never at full — counting them would show a
+    // permanent shortfall in the headline that nothing the solver does can fix.
+    // Not placing one is still worth reporting.
+    if (cfg.inert) { if (!key) unplaced++; continue; }
+    tot++;
     if (!key) { unplaced++; continue; }
     const v = bm[key] || 0;
     if (v >= 0)        active++;
@@ -757,6 +774,17 @@ function itemBreakdown(bm, placements, maxRow) {
     }
     const [row, col] = key.split(',').map(Number);
     const v = bm[key] || 0;
+
+    // Nothing to be short of: an inert item is satisfied by existing on the board.
+    // The slot value still travels, because whether it landed on a negative one is
+    // the only thing there is to read about it.
+    if (cfg.inert) {
+      out.push({ token, name: cfg.name, sprite: cfg.sprite, placed: true, cell: key,
+                 classOk: true, exempted: false, posClass: null, phase: 0, row,
+                 self: { v, want: 0, full: 0, state: 'inert', hard: false },
+                 pins: [], region: null, satisfied: true });
+      continue;
+    }
 
     // An exemption can legitimately waive a position class, so record why it's
     // there rather than just that it's off-class.

@@ -1004,6 +1004,10 @@ body {
 .item-slot-badge.inactive { color: var(--red); }
 .item-slot-badge.partial  { color: var(--gold-bright); }
 .item-slot-badge.full     { color: var(--green); }
+/* An inert item has no bracket to fall short of — the badge is just the slot it
+   swallowed. Teal when that slot was negative, which is the whole point of it. */
+.item-slot-badge.inert      { color: var(--text-dim); }
+.item-slot-badge.inert-good { color: var(--teal); }
 
 /* A slot the solver is deliberately holding open for something you named */
 .grid-cell.cell-reserved { outline: 1px dashed var(--gold-dim); outline-offset: -3px; }

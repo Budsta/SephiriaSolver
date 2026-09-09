@@ -394,7 +394,9 @@ function renderItemPicker() {
   for (const def of ITEMS_DATA.items) {
     const cell = document.createElement('div');
     cell.className = 'item-picker-cell';
-    cell.title = `${def.name} — full potential at ${def.value}${def.note ? '. ' + def.note : ''}`;
+    cell.title = (def.inert ? `${def.name} — no slot value to reach`
+                            : `${def.name} — full potential at ${def.value}`) +
+                 (def.note ? '. ' + def.note : '');
 
     const img = document.createElement('img');
     img.src = itemSpritePath(def);
@@ -410,7 +412,8 @@ function renderItemPicker() {
 
     const val = document.createElement('span');
     val.className = 'item-val';
-    val.textContent = def.value;
+    // An inert item has no bracket, and printing its 0 would read as "needs 0".
+    val.textContent = def.inert ? '—' : def.value;
     cell.appendChild(val);
 
     const nm = document.createElement('span');
@@ -467,9 +470,12 @@ function itemRuleRow(entry, def, idx) {
   nm.textContent = def.name;
   head.appendChild(nm);
 
-  head.appendChild(itemValueControl(
-    entry.self, 'its slot',
-    `Full potential at ${def.value}. Below 0 the item does nothing at all.`));
+  // An inert item has nothing to ask of its slot, so it gets no value control at
+  // all — offering one would promise a target the solver would never chase.
+  if (!def.inert)
+    head.appendChild(itemValueControl(
+      entry.self, 'its slot',
+      `Full potential at ${def.value}. Below 0 the item does nothing at all.`));
 
   const del = document.createElement('button');
   del.className = 'rules-del-btn';
@@ -485,6 +491,17 @@ function itemRuleRow(entry, def, idx) {
   const sub = document.createElement('div');
   sub.className = 'item-subcfg';
   let hasSub = false;
+
+  if (def.inert) {
+    hasSub = true;
+    const hint = document.createElement('div');
+    hint.className = 'item-hint';
+    hint.textContent = 'Nothing to configure — it does nothing wherever it sits, it only takes up a slot. ' +
+      'The slot it occupies stops counting toward your rules and your total buff, so the solver is free to ' +
+      'leave one slot negative and park this on it. It won\'t insist on that: if every slot ends up positive ' +
+      'it just takes the cheapest one.';
+    sub.appendChild(hint);
+  }
 
   // Row phase. Labelled with the rows it actually selects on the grid as it stands,
   // so nobody has to know where the four-row cycle is anchored.
