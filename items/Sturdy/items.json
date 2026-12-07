@@ -1,0 +1,376 @@
+{
+  "items": [
+    {
+      "id": "charm_of_strength",
+      "name": "Charm of Strength",
+      "tags": [
+        "Sturdy"
+      ],
+      "sprite": "sprites/charm-of-strength.png",
+      "card": "cards/charm-of-strength.png",
+      "value": 3
+    },
+    {
+      "id": "shield_training_manual",
+      "name": "Shield Training Manual",
+      "tags": [
+        "Sturdy"
+      ],
+      "sprite": "sprites/shield-training-manual.png",
+      "card": "cards/shield-training-manual.png",
+      "value": 1
+    },
+    {
+      "id": "shieldmate",
+      "name": "Shieldmate",
+      "tags": [
+        "Sturdy"
+      ],
+      "sprite": "sprites/shieldmate.png",
+      "card": "cards/shieldmate.png",
+      "value": 6
+    },
+    {
+      "id": "warrior_seal",
+      "name": "Warrior Seal",
+      "tags": [
+        "Sturdy"
+      ],
+      "sprite": "sprites/warrior-seal.png",
+      "card": "cards/warrior-seal.png",
+      "value": 5
+    },
+    {
+      "id": "radiating_charm",
+      "name": "Radiating Charm",
+      "tags": [
+        "Sturdy"
+      ],
+      "sprite": "sprites/radiating-charm.png",
+      "card": "cards/radiating-charm.png",
+      "value": 4
+    },
+    {
+      "id": "riposte_blade_fragment",
+      "name": "Riposte Blade Fragment",
+      "tags": [
+        "Sturdy"
+      ],
+      "sprite": "sprites/riposte-blade-fragment.png",
+      "card": "cards/riposte-blade-fragment.png",
+      "value": 5
+    },
+    {
+      "id": "bronze_mirror_fragment",
+      "name": "Bronze Mirror Fragment",
+      "tags": [
+        "Sturdy"
+      ],
+      "sprite": "sprites/bronze-mirror-fragment.png",
+      "card": "cards/bronze-mirror-fragment.png",
+      "value": 3
+    },
+    {
+      "id": "crown_of_humility",
+      "name": "Crown of Humility",
+      "tags": [
+        "Sturdy"
+      ],
+      "sprite": "sprites/crown-of-humility.png",
+      "card": "cards/crown-of-humility.png",
+      "value": 4
+    },
+    {
+      "id": "silver_plate",
+      "name": "Silver Plate",
+      "tags": [
+        "Sturdy"
+      ],
+      "sprite": "sprites/silver-plate.png",
+      "card": "cards/silver-plate.png",
+      "value": 2
+    },
+    {
+      "id": "discarded_golden_ring",
+      "name": "Discarded Golden Ring",
+      "tags": [
+        "Sturdy"
+      ],
+      "sprite": "sprites/discarded-golden-ring.png",
+      "card": "cards/discarded-golden-ring.png",
+      "value": 2
+    },
+    {
+      "id": "faded_shield_crest",
+      "name": "Faded Shield Crest",
+      "tags": [
+        "Sturdy"
+      ],
+      "sprite": "sprites/faded-shield-crest.png",
+      "card": "cards/faded-shield-crest.png",
+      "value": 2
+    },
+    {
+      "id": "riposte_staff_fragment",
+      "name": "Riposte Staff Fragment",
+      "tags": [
+        "Sturdy"
+      ],
+      "sprite": "sprites/riposte-staff-fragment.png",
+      "card": "cards/riposte-staff-fragment.png",
+      "value": 5
+    },
+    {
+      "id": "counterattack_bracelet",
+      "name": "Counterattack Bracelet",
+      "tags": [
+        "Sturdy"
+      ],
+      "sprite": "sprites/counterattack-bracelet.png",
+      "card": "cards/counterattack-bracelet.png",
+      "value": 2
+    },
+    {
+      "id": "amulet_of_courage",
+      "name": "Amulet of Courage",
+      "tags": [
+        "Sturdy"
+      ],
+      "sprite": "sprites/amulet-of-courage.png",
+      "card": "cards/amulet-of-courage.png",
+      "value": 2
+    },
+    {
+      "id": "thrust_manual",
+      "name": "Thrust Manual",
+      "tags": [
+        "Sturdy"
+      ],
+      "sprite": "sprites/thrust-manual.png",
+      "card": "cards/thrust-manual.png",
+      "value": 0
+    },
+    {
+      "id": "brass_mirror_fragment",
+      "name": "Brass Mirror Fragment",
+      "tags": [
+        "Sturdy"
+      ],
+      "sprite": "sprites/brass-mirror-fragment.png",
+      "card": "cards/brass-mirror-fragment.png",
+      "value": 3
+    },
+    {
+      "id": "reloading_wooden_crate",
+      "name": "Reloading Wooden Crate",
+      "tags": [
+        "Sturdy"
+      ],
+      "sprite": "sprites/reloading-wooden-crate.png",
+      "card": "cards/reloading-wooden-crate.png",
+      "value": 4
+    },
+    {
+      "id": "crossbow_quiver",
+      "name": "Crossbow Quiver",
+      "tags": [
+        "Sturdy"
+      ],
+      "sprite": "sprites/crossbow-quiver.png",
+      "card": "cards/crossbow-quiver.png",
+      "value": 3
+    },
+    {
+      "id": "begonia_sachet",
+      "name": "Begonia Sachet",
+      "tags": [
+        "Sturdy"
+      ],
+      "sprite": "sprites/begonia-sachet.png",
+      "card": "cards/begonia-sachet.png",
+      "value": 1
+    },
+    {
+      "id": "absolute_ring",
+      "name": "Absolute Ring",
+      "tags": [
+        "Sturdy"
+      ],
+      "sprite": "sprites/absolute-ring.png",
+      "card": "cards/absolute-ring.png",
+      "value": 2
+    },
+    {
+      "id": "crest_of_the_iron_wall",
+      "name": "Crest of the Iron Wall",
+      "tags": [
+        "Sturdy"
+      ],
+      "sprite": "sprites/crest-of-the-iron-wall.png",
+      "card": "cards/crest-of-the-iron-wall.png",
+      "value": 2
+    },
+    {
+      "id": "rusty_tsuba",
+      "name": "Rusty Tsuba",
+      "tags": [
+        "Sturdy"
+      ],
+      "sprite": "sprites/rusty-tsuba.png",
+      "card": "cards/rusty-tsuba.png",
+      "value": 2
+    },
+    {
+      "id": "masters_tsuba",
+      "name": "Master's Tsuba",
+      "tags": [
+        "Sturdy"
+      ],
+      "sprite": "sprites/masters-tsuba.png",
+      "card": "cards/masters-tsuba.png",
+      "value": 2
+    },
+    {
+      "id": "trainee_duelists_epaulette",
+      "name": "Trainee Duelist's Epaulette",
+      "tags": [
+        "Sturdy"
+      ],
+      "sprite": "sprites/trainee-duelists-epaulette.png",
+      "card": "cards/trainee-duelists-epaulette.png",
+      "value": 0
+    },
+    {
+      "id": "duelists_epaulette",
+      "name": "Duelist's Epaulette",
+      "tags": [
+        "Sturdy"
+      ],
+      "sprite": "sprites/duelists-epaulette.png",
+      "card": "cards/duelists-epaulette.png",
+      "value": 0
+    },
+    {
+      "id": "stiff_crank",
+      "name": "Stiff Crank",
+      "tags": [
+        "Sturdy"
+      ],
+      "sprite": "sprites/stiff-crank.png",
+      "card": "cards/stiff-crank.png",
+      "value": 1
+    },
+    {
+      "id": "marksmans_crank",
+      "name": "Marksman's Crank",
+      "tags": [
+        "Sturdy"
+      ],
+      "sprite": "sprites/marksmans-crank.png",
+      "card": "cards/marksmans-crank.png",
+      "value": 1
+    },
+    {
+      "id": "thorn_charm",
+      "name": "Thorn Charm",
+      "tags": [
+        "Sturdy"
+      ],
+      "sprite": "sprites/thorn-charm.png",
+      "card": "cards/thorn-charm.png",
+      "value": 3
+    },
+    {
+      "id": "vital_touch",
+      "name": "Vital Touch",
+      "tags": [
+        "Sturdy"
+      ],
+      "sprite": "sprites/vital-touch.png",
+      "card": "cards/vital-touch.png",
+      "value": 5
+    },
+    {
+      "id": "tuning_fork",
+      "name": "Tuning Fork",
+      "tags": [
+        "Alchemy",
+        "Sturdy"
+      ],
+      "sprite": "sprites/tuning-fork.png",
+      "card": "cards/tuning-fork.png",
+      "value": 4
+    },
+    {
+      "id": "blue_wrist_guard",
+      "name": "Blue Wrist Guard",
+      "tags": [
+        "Sturdy"
+      ],
+      "sprite": "sprites/blue-wrist-guard.png",
+      "card": "cards/blue-wrist-guard.png",
+      "value": 5
+    },
+    {
+      "id": "yakumo_short_blade",
+      "name": "Yakumo Short Blade",
+      "tags": [
+        "Sturdy"
+      ],
+      "sprite": "sprites/yakumo-short-blade.png",
+      "card": "cards/yakumo-short-blade.png",
+      "value": 3
+    },
+    {
+      "id": "bunnyville_guard_helmet",
+      "name": "Bunnyville Guard Helmet",
+      "tags": [
+        "Sturdy"
+      ],
+      "sprite": "sprites/bunnyville-guard-helmet.png",
+      "card": "cards/bunnyville-guard-helmet.png",
+      "value": 3
+    },
+    {
+      "id": "mystical_pendulum",
+      "name": "Mystical Pendulum",
+      "tags": [
+        "Sturdy"
+      ],
+      "sprite": "sprites/mystical-pendulum.png",
+      "card": "cards/mystical-pendulum.png",
+      "value": 4
+    },
+    {
+      "id": "agma_projection_sword_no_190_191",
+      "name": "Agma Projection Sword No. 190, 191",
+      "tags": [
+        "Sturdy"
+      ],
+      "sprite": "sprites/agma-projection-sword-no-190-191.png",
+      "card": "cards/agma-projection-sword-no-190-191.png",
+      "value": 7
+    },
+    {
+      "id": "glass_hammer",
+      "name": "Glass Hammer",
+      "tags": [
+        "Sturdy"
+      ],
+      "sprite": "sprites/glass-hammer.png",
+      "card": "cards/glass-hammer.png",
+      "value": 3
+    },
+    {
+      "id": "eternal_winter",
+      "name": "Eternal Winter",
+      "tags": [
+        "Glacier",
+        "Sturdy"
+      ],
+      "sprite": "sprites/eternal-winter.png",
+      "card": "cards/eternal-winter.png",
+      "value": 2
+    }
+  ]
+}

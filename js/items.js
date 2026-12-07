@@ -20,7 +20,7 @@ function itemDefOf(itemId) {
 }
 
 function itemSpritePath(def) {
-  return `itemSprites/${encodeURIComponent(def.sprite)}.png`;
+  return def.spritePath ?? `itemSprites/${encodeURIComponent(def.sprite)}.png`;
 }
 
 function entityRoster(name) {
