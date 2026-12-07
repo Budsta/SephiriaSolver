@@ -94,8 +94,18 @@ function openRulesDialog() {
   // rules rather than a permanent gallery.
   const picker = document.createElement('div');
   picker.id = 'item-picker';
-  picker.className = 'item-picker-grid';
-  picker.style.display = 'none';
+  picker.hidden = true;
+
+  const search = document.createElement('input');
+  search.id = 'item-picker-search';
+  search.type = 'search';
+  search.placeholder = 'Search by item name or tag';
+  search.setAttribute('aria-label', search.placeholder);
+  search.addEventListener('input', () => renderItemPicker(search.value));
+  const results = document.createElement('div');
+  results.id = 'item-picker-results';
+  results.className = 'item-picker-grid';
+  picker.append(search, results);
   body.appendChild(picker);
 
   dialog.appendChild(body);
@@ -405,16 +415,23 @@ const PHASE_ICONS = ['Sturdy', 'Ember', 'Glacier', 'Magitech'];
 function toggleItemPicker() {
   const picker = document.getElementById('item-picker');
   if (!picker) return;
-  const open = picker.style.display !== 'none';
-  picker.style.display = open ? 'none' : '';
-  if (!open) renderItemPicker();
+  picker.hidden = !picker.hidden;
+  if (picker.hidden) return;
+  const search = document.getElementById('item-picker-search');
+  search.value = '';
+  renderItemPicker();
+  search.focus();
 }
 
-function renderItemPicker() {
-  const picker = document.getElementById('item-picker');
+function renderItemPicker(query = '') {
+  const picker = document.getElementById('item-picker-results');
   if (!picker || !ITEMS_DATA) return;
   picker.innerHTML = '';
+  const terms = query.toLowerCase().split(/\s+/).filter(Boolean);
   for (const def of ITEMS_DATA.items) {
+    const text = [def.name, ...(def.tags || [])].join(' ').toLowerCase();
+    if (!terms.every(term => text.includes(term))) continue;
+
     const cell = document.createElement('div');
     cell.className = 'item-picker-cell';
     cell.title = (def.inert ? `${def.name} — no slot value to reach`
@@ -461,6 +478,12 @@ function renderItemPicker() {
       updateRulesApply();
     });
     picker.appendChild(cell);
+  }
+  if (!picker.childElementCount) {
+    const empty = document.createElement('div');
+    empty.className = 'rules-empty item-picker-empty';
+    empty.textContent = 'No matching items.';
+    picker.appendChild(empty);
   }
 }
 

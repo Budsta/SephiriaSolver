@@ -142,7 +142,7 @@ body {
   padding: clamp(5px,0.5vh,9px) clamp(8px,0.8vw,14px);
 }
 
-.picker-search-container input {
+.picker-search-container input, #item-picker-search {
   background: var(--bg0);
   border: 1px solid var(--border);
   color: var(--text);
@@ -154,7 +154,7 @@ body {
   outline: 0;
 }
 
-.picker-search-container input:focus {
+.picker-search-container input:focus, #item-picker-search:focus {
   border-color: var(--gold);
 }
 
@@ -783,6 +783,8 @@ body {
 
 /* Picker — same tile language as the tablet picker, with the bracket value in the
    badge slot the tablet id occupies there. */
+#item-picker-search { margin-top: 8px; }
+.item-picker-empty { grid-column: 1 / -1; }
 .item-picker-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(clamp(58px,4.6vw,84px), 1fr));
