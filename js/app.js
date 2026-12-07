@@ -2,7 +2,8 @@
 // Depends on: state.js, engine.js, solver.js, ui.js
 
 async function loadJson(path) {
-  const response = await fetch(path);
+  // The pack list can change while its URL stays the same. Revalidate on each load.
+  const response = await fetch(path, { cache: 'no-cache' });
   if (!response.ok) throw new Error(`${path}: HTTP ${response.status}`);
   return response.json();
 }
