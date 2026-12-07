@@ -99,6 +99,7 @@ function renderPicker() {
 // ── Collection ───────────────────────────────────────────────────
 
 function invalidateSolverResults() {
+  queueBuildSave();
   solverConfigVersion++;
   if (solverRunning) solverCancelled = true;
   solverResults    = [];
@@ -120,6 +121,7 @@ function countPlacedOfType(id) {
 }
 
 function renderCollection() {
+  queueBuildSave();
   const el  = document.getElementById('collection-list');
   el.innerHTML = '';
   const ids = Object.keys(collection).map(Number).filter(id => collection[id] > 0);
@@ -342,6 +344,7 @@ function selectTabletFromCollection(id) {
 // ── Grid Render ──────────────────────────────────────────────────
 
 function renderGrid() {
+  queueBuildSave();
   const gridEl = document.getElementById('inv-grid');
   gridEl.innerHTML = '';
 
@@ -886,6 +889,7 @@ function updateRulesBtn() {
 // ── Search budget & progress ─────────────────────────────────────
 
 function setBudget(ms) {
+  queueBuildSave();
   searchBudgetMs = ms;
   document.querySelectorAll('.budget-btn').forEach(b => b.classList.remove('active'));
   document.getElementById(`btn-budget-${ms}`).classList.add('active');

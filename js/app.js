@@ -22,7 +22,9 @@ async function bootstrap() {
       throw new Error('items.json: expected { items: [...] }');
     }
     overlay.style.display = 'none';
+    restoreBuild();
     init();
+    autosaveReady = true;
   } catch (err) {
     msg.className = 'err';
     msg.innerHTML =
