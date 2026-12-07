@@ -1,0 +1,207 @@
+{
+  "items": [
+    {
+      "id": "red_mist",
+      "name": "Red Mist",
+      "tags": [
+        "Precision"
+      ],
+      "sprite": "sprites/red-mist.png",
+      "card": "cards/red-mist.png",
+      "value": 3
+    },
+    {
+      "id": "warm_stone",
+      "name": "Warm Stone",
+      "tags": [
+        "Precision"
+      ],
+      "sprite": "sprites/warm-stone.png",
+      "card": "cards/warm-stone.png",
+      "value": 3
+    },
+    {
+      "id": "golden_crown_of_arrogance",
+      "name": "Golden Crown of Arrogance",
+      "tags": [
+        "Precision"
+      ],
+      "sprite": "sprites/golden-crown-of-arrogance.png",
+      "card": "cards/golden-crown-of-arrogance.png",
+      "value": 4
+    },
+    {
+      "id": "library_minute_hand_miniature",
+      "name": "Library Minute Hand Miniature",
+      "tags": [
+        "Precision"
+      ],
+      "sprite": "sprites/library-minute-hand-miniature.png",
+      "card": "cards/library-minute-hand-miniature.png",
+      "value": 2
+    },
+    {
+      "id": "charm_of_aspiration",
+      "name": "Charm of Aspiration",
+      "tags": [
+        "Precision"
+      ],
+      "sprite": "sprites/charm-of-aspiration.png",
+      "card": "cards/charm-of-aspiration.png",
+      "value": 3
+    },
+    {
+      "id": "green_sawblade",
+      "name": "Green Sawblade",
+      "tags": [
+        "Precision"
+      ],
+      "sprite": "sprites/green-sawblade.png",
+      "card": "cards/green-sawblade.png",
+      "value": 0
+    },
+    {
+      "id": "tainted_bandage",
+      "name": "Tainted Bandage",
+      "tags": [
+        "Precision"
+      ],
+      "sprite": "sprites/tainted-bandage.png",
+      "card": "cards/tainted-bandage.png",
+      "value": 3
+    },
+    {
+      "id": "balisong",
+      "name": "Balisong",
+      "tags": [
+        "Precision"
+      ],
+      "sprite": "sprites/balisong.png",
+      "card": "cards/balisong.png",
+      "value": 3
+    },
+    {
+      "id": "valters_work_monocle",
+      "name": "Valter's Work Monocle",
+      "tags": [
+        "Precision"
+      ],
+      "sprite": "sprites/valters-work-monocle.png",
+      "card": "cards/valters-work-monocle.png",
+      "value": 4
+    },
+    {
+      "id": "kaleidoscope",
+      "name": "Kaleidoscope",
+      "tags": [
+        "Precision"
+      ],
+      "sprite": "sprites/kaleidoscope.png",
+      "card": "cards/kaleidoscope.png",
+      "value": 4
+    },
+    {
+      "id": "kunai",
+      "name": "Kunai",
+      "tags": [
+        "Precision"
+      ],
+      "sprite": "sprites/kunai.png",
+      "card": "cards/kunai.png",
+      "value": 2
+    },
+    {
+      "id": "scythe_of_berut",
+      "name": "Scythe of Berut",
+      "tags": [
+        "Precision"
+      ],
+      "sprite": "sprites/scythe-of-berut.png",
+      "card": "cards/scythe-of-berut.png",
+      "value": 3
+    },
+    {
+      "id": "water_spirit",
+      "name": "Water Spirit",
+      "tags": [
+        "Lake",
+        "Precision"
+      ],
+      "sprite": "sprites/water-spirit.png",
+      "card": "cards/water-spirit.png",
+      "value": 4
+    },
+    {
+      "id": "shimmering_eye",
+      "name": "Shimmering Eye",
+      "tags": [
+        "Shadow",
+        "Precision"
+      ],
+      "sprite": "sprites/shimmering-eye.png",
+      "card": "cards/shimmering-eye.png",
+      "value": 4
+    },
+    {
+      "id": "tactical_manual",
+      "name": "Tactical Manual",
+      "tags": [
+        "Companion",
+        "Precision"
+      ],
+      "sprite": "sprites/tactical-manual.png",
+      "card": "cards/tactical-manual.png",
+      "value": 3
+    },
+    {
+      "id": "faultfinder_needle",
+      "name": "Faultfinder Needle",
+      "tags": [
+        "Precision"
+      ],
+      "sprite": "sprites/faultfinder-needle.png",
+      "card": "cards/faultfinder-needle.png",
+      "value": 6
+    },
+    {
+      "id": "pointed_club",
+      "name": "Pointed Club",
+      "tags": [
+        "Precision"
+      ],
+      "sprite": "sprites/pointed-club.png",
+      "card": "cards/pointed-club.png",
+      "value": 2
+    },
+    {
+      "id": "ebony_scale",
+      "name": "Ebony Scale",
+      "tags": [
+        "Precision"
+      ],
+      "sprite": "sprites/ebony-scale.png",
+      "card": "cards/ebony-scale.png",
+      "value": 3
+    },
+    {
+      "id": "sword_earrings",
+      "name": "Sword Earrings",
+      "tags": [
+        "Precision"
+      ],
+      "sprite": "sprites/sword-earrings.png",
+      "card": "cards/sword-earrings.png",
+      "value": 3
+    },
+    {
+      "id": "sharp_eye",
+      "name": "Sharp Eye",
+      "tags": [
+        "Precision"
+      ],
+      "sprite": "sprites/sharp-eye.png",
+      "card": "cards/sharp-eye.png",
+      "value": 2
+    }
+  ]
+}

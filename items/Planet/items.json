@@ -1,0 +1,106 @@
+{
+  "items": [
+    {
+      "id": "blue_planet",
+      "name": "Blue Planet",
+      "tags": [
+        "Planet"
+      ],
+      "sprite": "sprites/blue-planet.png",
+      "card": "cards/blue-planet.png",
+      "value": 5
+    },
+    {
+      "id": "yellow_planet",
+      "name": "Yellow Planet",
+      "tags": [
+        "Planet"
+      ],
+      "sprite": "sprites/yellow-planet.png",
+      "card": "cards/yellow-planet.png",
+      "value": 6
+    },
+    {
+      "id": "red_planet",
+      "name": "Red Planet",
+      "tags": [
+        "Planet"
+      ],
+      "sprite": "sprites/red-planet.png",
+      "card": "cards/red-planet.png",
+      "value": 6
+    },
+    {
+      "id": "sky_blue_planet",
+      "name": "Sky Blue Planet",
+      "tags": [
+        "Planet"
+      ],
+      "sprite": "sprites/sky-blue-planet.png",
+      "card": "cards/sky-blue-planet.png",
+      "value": 5
+    },
+    {
+      "id": "giant_telescope",
+      "name": "Giant Telescope",
+      "tags": [
+        "Planet"
+      ],
+      "sprite": "sprites/giant-telescope.png",
+      "card": "cards/giant-telescope.png",
+      "value": 1
+    },
+    {
+      "id": "dark_planet",
+      "name": "Dark Planet",
+      "tags": [
+        "Planet"
+      ],
+      "sprite": "sprites/dark-planet.png",
+      "card": "cards/dark-planet.png",
+      "value": 4
+    },
+    {
+      "id": "ashen_planet",
+      "name": "Ashen Planet",
+      "tags": [
+        "Planet"
+      ],
+      "sprite": "sprites/ashen-planet.png",
+      "card": "cards/ashen-planet.png",
+      "value": 5
+    },
+    {
+      "id": "sheet_music_galaxy",
+      "name": "Sheet Music 'Galaxy'",
+      "tags": [
+        "Planet",
+        "Wind Song"
+      ],
+      "sprite": "sprites/sheet-music-galaxy.png",
+      "card": "cards/sheet-music-galaxy.png",
+      "value": 2
+    },
+    {
+      "id": "red_planet_observation_log",
+      "name": "Red Planet Observation Log",
+      "tags": [
+        "Planet",
+        "Ember"
+      ],
+      "sprite": "sprites/red-planet-observation-log.png",
+      "card": "cards/red-planet-observation-log.png",
+      "value": 0
+    },
+    {
+      "id": "white_planet",
+      "name": "White Planet",
+      "tags": [
+        "Planet"
+      ],
+      "sprite": "sprites/white-planet.png",
+      "card": "cards/white-planet.png",
+      "value": 7
+    }
+  ]
+}

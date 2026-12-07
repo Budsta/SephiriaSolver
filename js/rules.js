@@ -5,7 +5,7 @@
 let ruleDraft     = [];
 let ruleRestMode  = 'maximize';
 let ruleRestTgt   = 3;
-let ruleDragIdx   = null;
+let draggedRow   = null;
 let ruleNextId    = 1;
 let itemDraft     = [];
 let itemDraftUid  = 1;
@@ -17,7 +17,7 @@ function openRulesDialog() {
   ruleDraft    = rules.map(r => ({ ...r }));
   ruleRestMode = restMode;
   ruleRestTgt  = restTarget;
-  ruleDragIdx  = null;
+  draggedRow  = null;
   for (const r of ruleDraft) ruleNextId = Math.max(ruleNextId, r.id + 1);
   itemDraft    = solverItems.map(cloneItemEntry);
   itemDraftUid = Math.max(itemNextUid, ...itemDraft.map(e => e.uid + 1), 1);
@@ -162,6 +162,60 @@ function applyRules() {
 
 // ── Rule rows ────────────────────────────────────────────────────
 
+function reorderHandle(row, draft, idx, render, title) {
+  const handle = document.createElement('span');
+  handle.className = 'rules-handle';
+  handle.textContent = '⠿';
+  handle.title = title + '. Use ↑ or ↓ when focused.';
+  handle.setAttribute('aria-label', handle.title);
+  handle.tabIndex = 0;
+  handle.draggable = true;
+
+  function move(from, to) {
+    const [entry] = draft.splice(from, 1);
+    draft.splice(to, 0, entry);
+    render();
+    updateRulesApply();
+  }
+
+  handle.addEventListener('keydown', e => {
+    if (e.key !== 'ArrowUp' && e.key !== 'ArrowDown') return;
+    e.preventDefault();
+    const to = idx + (e.key === 'ArrowUp' ? -1 : 1);
+    if (to < 0 || to >= draft.length) return;
+    const list = row.parentElement;
+    move(idx, to);
+    list.children[to].querySelector('.rules-handle').focus();
+  });
+  handle.addEventListener('dragstart', e => {
+    draggedRow = { draft, idx };
+    e.dataTransfer.effectAllowed = 'move';
+    e.dataTransfer.setData('text/plain', String(idx));
+    row.classList.add('dragging');
+  });
+  handle.addEventListener('dragend', () => {
+    if (draggedRow?.draft === draft) {
+      draggedRow = null;
+      render();
+    }
+  });
+  row.addEventListener('dragover', e => {
+    if (draggedRow?.draft !== draft || draggedRow.idx === idx) return;
+    e.preventDefault();
+    e.dataTransfer.dropEffect = 'move';
+    row.classList.add(draggedRow.idx < idx ? 'drop-below' : 'drop-above');
+  });
+  row.addEventListener('dragleave', () => row.classList.remove('drop-above', 'drop-below'));
+  row.addEventListener('drop', e => {
+    if (draggedRow?.draft !== draft || draggedRow.idx === idx) return;
+    e.preventDefault();
+    const from = draggedRow.idx;
+    draggedRow = null;
+    move(from, idx);
+  });
+  return handle;
+}
+
 function renderRuleRows() {
   const list = document.getElementById('rules-list');
   if (!list) return;
@@ -179,39 +233,8 @@ function renderRuleRows() {
     const row = document.createElement('div');
     row.className = 'rules-row';
 
-    // Drag to reorder. Order is a tiebreak rather than a footgun — the scorer
-    // claims cheapest-satisfying cells first — but it's still the escape hatch.
-    const handle = document.createElement('span');
-    handle.className = 'rules-handle';
-    handle.textContent = '⠿';
-    handle.title = 'Drag to reorder — higher rules pick their slots first';
-    handle.draggable = true;
-    handle.addEventListener('dragstart', e => {
-      ruleDragIdx = idx;
-      e.dataTransfer.effectAllowed = 'move';
-      // Firefox won't start a drag without payload.
-      e.dataTransfer.setData('text/plain', String(idx));
-      row.classList.add('dragging');
-    });
-    handle.addEventListener('dragend', () => { ruleDragIdx = null; renderRuleRows(); });
-    row.appendChild(handle);
-
-    row.addEventListener('dragover', e => {
-      if (ruleDragIdx === null || ruleDragIdx === idx) return;
-      e.preventDefault();
-      e.dataTransfer.dropEffect = 'move';
-      row.classList.add(ruleDragIdx < idx ? 'drop-below' : 'drop-above');
-    });
-    row.addEventListener('dragleave', () => row.classList.remove('drop-above', 'drop-below'));
-    row.addEventListener('drop', e => {
-      e.preventDefault();
-      row.classList.remove('drop-above', 'drop-below');
-      if (ruleDragIdx === null || ruleDragIdx === idx) return;
-      const [moved] = ruleDraft.splice(ruleDragIdx, 1);
-      ruleDraft.splice(idx, 0, moved);
-      ruleDragIdx = null;
-      renderRuleRows();
-    });
+    row.appendChild(reorderHandle(row, ruleDraft, idx, renderRuleRows,
+      'Drag to reorder — higher rules pick their slots first'));
 
     row.appendChild(ruleSelect(
       { exactly: 'Exactly', atleast: 'At least', atmost: 'At most' },
@@ -458,6 +481,8 @@ function itemRuleRow(entry, def, idx, rank) {
 
   const head = document.createElement('div');
   head.className = 'item-rule-head';
+  head.appendChild(reorderHandle(wrap, itemDraft, idx, renderItemRules,
+    `Drag to reorder ${def.name} — higher enabled items get more weight`));
 
   const img = document.createElement('img');
   img.src = itemSpritePath(def);
@@ -479,21 +504,6 @@ function itemRuleRow(entry, def, idx, rank) {
       `Full potential at ${def.value}. Below 0 the item does nothing at all.`));
 
   if (!def.inert) {
-    for (const [step, arrow] of [[-1, '↑'], [1, '↓']]) {
-      const move = document.createElement('button');
-      move.className = 'item-phase-btn';
-      move.textContent = arrow;
-      move.title = `Move ${def.name} ${step < 0 ? 'up' : 'down'}`;
-      move.setAttribute('aria-label', move.title);
-      move.disabled = idx + step < 0 || idx + step >= itemDraft.length;
-      move.addEventListener('click', () => {
-        itemDraft.splice(idx, 1);
-        itemDraft.splice(idx + step, 0, entry);
-        renderItemRules();
-      });
-      head.appendChild(move);
-    }
-
     const toggle = document.createElement('button');
     toggle.className = 'item-phase-btn' + (rank ? ' active' : '');
     toggle.textContent = rank ? `Priority #${rank}` : 'Priority off';
