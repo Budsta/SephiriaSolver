@@ -132,12 +132,11 @@ function renderMergePickerGrid(slot) {
   wrap.innerHTML = '';
 
   const selId = slot === 'A' ? mergeSelA : mergeSelB;
-  const items = [...TABLETS_DATA.items].sort((a, b) => a.id - b.id);
 
   const grid = document.createElement('div');
   grid.className = 'merge-picker-grid';
 
-  for (const t of items) {
+  renderTabletGroups(grid, TABLETS_DATA.items, tabletSortMode, t => {
     const cell = document.createElement('div');
     cell.className = 'merge-picker-cell' + (selId === t.id ? ' selected' : '');
 
@@ -163,8 +162,8 @@ function renderMergePickerGrid(slot) {
     });
     cell.addEventListener('mouseenter', e => showTooltip(e, t));
     cell.addEventListener('mouseleave', hideTooltip);
-    grid.appendChild(cell);
-  }
+    return cell;
+  });
   wrap.appendChild(grid);
 }
 

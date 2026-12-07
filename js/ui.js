@@ -55,20 +55,13 @@ function renderPicker() {
   noTabletsFound.style.display = 'none';
   el.innerHTML = '';
   const items = [...TABLETS_DATA.items].filter(
-    t => !search || t.name.toLowerCase().includes(search)
+    t => t.name.toLowerCase().includes(search) || t.rarity.toLowerCase().includes(search)
   );
   if (!items.length) {
     noTabletsFound.style.display = 'block';
     return;
   }
-  if (tabletSortMode === 'name') {
-    items.sort((a, b) => a.name.localeCompare(b.name));
-  } else {
-    items.sort((a, b) => a.id - b.id);
-  }
-  const sortBtn = document.getElementById('picker-sort-btn');
-  if (sortBtn) sortBtn.textContent = tabletSortMode === 'name' ? 'Sort: Name' : 'Sort: ID';
-  for (const t of items) {
+  renderTabletGroups(el, items, tabletSortMode, t => {
     const cell = document.createElement('div');
     cell.className = 'picker-cell';
 
@@ -92,7 +85,22 @@ function renderPicker() {
     cell.addEventListener('click',      () => addToCollection(t.id));
     cell.addEventListener('mouseenter', e  => showTooltip(e, t));
     cell.addEventListener('mouseleave', hideTooltip);
-    el.appendChild(cell);
+    return cell;
+  });
+}
+
+const TABLET_RARITIES = ['Common', 'Advanced', 'Rare', 'Legendary', 'Eternal'];
+
+function renderTabletGroups(grid, items, sortMode, makeCell) {
+  for (const rarity of TABLET_RARITIES) {
+    const group = items.filter(t => t.rarity === rarity);
+    if (!group.length) continue;
+    group.sort(sortMode === 'name' ? (a, b) => a.name.localeCompare(b.name) : (a, b) => a.id - b.id);
+    const heading = document.createElement('h3');
+    heading.className = 'tablet-rarity-heading';
+    heading.textContent = rarity;
+    grid.appendChild(heading);
+    for (const tablet of group) grid.appendChild(makeCell(tablet));
   }
 }
 

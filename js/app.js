@@ -45,9 +45,7 @@ async function bootstrap() {
   const overlay = document.getElementById('loading-overlay');
   const msg     = document.getElementById('loading-msg');
   try {
-    const res = await fetch('tablets.json');
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    TABLETS_DATA = await res.json();
+    TABLETS_DATA = await loadJson('tablets.json');
     if (!TABLETS_DATA.items || !Array.isArray(TABLETS_DATA.items)) {
       throw new Error('tablets.json: expected { items: [...] }');
     }

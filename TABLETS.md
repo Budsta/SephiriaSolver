@@ -8,6 +8,7 @@
 |---|---|---|
 | `id` | integer | Unique identifier |
 | `name` | string | Display name |
+| `rarity` | string | Picker group: Common, Advanced, Rare, Legendary or Eternal |
 | `disableRotate` | boolean *(optional, default `false`)* | If `true`, the tablet cannot be rotated by the player |
 | `activationPosition` | string[] *(optional)* | Restricts which edge(s) of the inventory the tablet must be placed at to activate. Values: `"top"`, `"bottom"`, `"left"`, `"right"` |
 | `lineBuff` | object[] *(optional)* | Buffs applied to an entire row, column, or diagonal |
