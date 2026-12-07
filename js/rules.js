@@ -445,13 +445,14 @@ function renderItemRules() {
   const list = document.getElementById('item-rules-list');
   if (!list) return;
   list.innerHTML = '';
+  let rank = 0;
   itemDraft.forEach((e, idx) => {
     const def = itemDefOf(e.itemId);
-    if (def) list.appendChild(itemRuleRow(e, def, idx));
+    if (def) list.appendChild(itemRuleRow(e, def, idx, e.priority === true && !def.inert ? ++rank : 0));
   });
 }
 
-function itemRuleRow(entry, def, idx) {
+function itemRuleRow(entry, def, idx, rank) {
   const wrap = document.createElement('div');
   wrap.className = 'rules-row item-rule';
 
@@ -476,6 +477,34 @@ function itemRuleRow(entry, def, idx) {
     head.appendChild(itemValueControl(
       entry.self, 'its slot',
       `Full potential at ${def.value}. Below 0 the item does nothing at all.`));
+
+  if (!def.inert) {
+    for (const [step, arrow] of [[-1, '↑'], [1, '↓']]) {
+      const move = document.createElement('button');
+      move.className = 'item-phase-btn';
+      move.textContent = arrow;
+      move.title = `Move ${def.name} ${step < 0 ? 'up' : 'down'}`;
+      move.setAttribute('aria-label', move.title);
+      move.disabled = idx + step < 0 || idx + step >= itemDraft.length;
+      move.addEventListener('click', () => {
+        itemDraft.splice(idx, 1);
+        itemDraft.splice(idx + step, 0, entry);
+        renderItemRules();
+      });
+      head.appendChild(move);
+    }
+
+    const toggle = document.createElement('button');
+    toggle.className = 'item-phase-btn' + (rank ? ' active' : '');
+    toggle.textContent = rank ? `Priority #${rank}` : 'Priority off';
+    toggle.title = 'Give this item extra weight. Higher enabled rows get more weight.';
+    toggle.setAttribute('aria-pressed', String(rank > 0));
+    toggle.addEventListener('click', () => {
+      entry.priority = !rank;
+      renderItemRules();
+    });
+    head.appendChild(toggle);
+  }
 
   const del = document.createElement('button');
   del.className = 'rules-del-btn';

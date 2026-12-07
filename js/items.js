@@ -85,6 +85,7 @@ let itemSoftUnits = 0;
 // live itemPlan doesn't contain would crash the very next render.
 function buildItemPlan(entries) {
   const plan = {};
+  let priorityRank = 0;
 
   for (const e of entries) {
     const def = itemDefOf(e.itemId);
@@ -131,8 +132,12 @@ function buildItemPlan(entries) {
       region = { kind: 'keepClear', need: Math.max(0, Math.min(n, scopeMax)) };
     }
 
+    // Only enabled rows consume a rank. Weight tapers from 2 towards the normal 1.
+    const prioritised = e.priority === true && !def.inert;
+    if (prioritised) priorityRank++;
     plan[itemTokenId(e.uid)] = {
       token:    itemTokenId(e.uid),
+      weight:   prioritised ? 1 + 1 / priorityRank : 1,
       itemId:   def.id,
       name:     def.name,
       sprite:   itemSpritePath(def),
@@ -170,9 +175,9 @@ function planSoftUnits(plan) {
   for (const t of Object.keys(plan)) {
     const c = plan[t];
     if (c.inert) continue;   // scores nothing, so it must not dilute the soft budget
-    if (!c.hard) n++;
-    for (const p of c.pins) if (!p.hard) n++;
-    if (c.region?.kind === 'entities' && !c.region.hard) n += c.region.entities.length;
+    if (!c.hard) n += c.weight;
+    for (const p of c.pins) if (!p.hard) n += c.weight;
+    if (c.region?.kind === 'entities' && !c.region.hard) n += c.weight * c.region.entities.length;
   }
   return n;
 }
@@ -187,7 +192,8 @@ function installItemPlan(entries) {
     return null;
   }
   itemPlan      = buildItemPlan(entries);
-  itemOrder     = Object.keys(itemPlan).sort();
+  // Keep the original token order among equally weighted items.
+  itemOrder     = Object.keys(itemPlan).sort().sort((a, b) => itemPlan[b].weight - itemPlan[a].weight);
   itemSoftUnits = planSoftUnits(itemPlan);
   return itemPlan;
 }
@@ -494,17 +500,17 @@ function itemEvaluate(bm, placements, maxRow) {
   // on the whole solve even with no items configured.
   if (!itemPlan) return { score: 0, reserved: EMPTY_RESERVED };
 
-  let hard = 0, soft = 0;
+  let hard = 0, soft = 0, weight = 1;
   let reserved = null, claimedGlobal = null;
 
   // Grade one cell against one want, in whichever tier the objective asked for.
   const grade = (v, want, isHard, full) => {
-    if (!isHard) { soft += tryUnit(v, full); return; }
+    if (!isHard) { soft += weight * tryUnit(v, full); return; }
     // Two independent steps. Without the activation one, an item at +3 (working)
     // and one at -5 (dead) differ only by a capped distance term, and the search
     // will trade a live item for a dead one to gain a point elsewhere.
-    hard += v >= 0    ? ITEM_W : -ITEM_MISS_W * Math.min(-v,       ITEM_MISS_CAP);
-    hard += v >= want ? ITEM_W : -ITEM_MISS_W * Math.min(want - v, ITEM_MISS_CAP);
+    hard += weight * (v >= 0 ? ITEM_W : -ITEM_MISS_W * Math.min(-v, ITEM_MISS_CAP));
+    hard += weight * (v >= want ? ITEM_W : -ITEM_MISS_W * Math.min(want - v, ITEM_MISS_CAP));
   };
 
   // Where each item ended up, resolved once. `for...in` rather than Object.entries:
@@ -529,6 +535,7 @@ function itemEvaluate(bm, placements, maxRow) {
     const ix = key.indexOf(',');
     const row = +key.slice(0, ix), col = +key.slice(ix + 1);
 
+    weight = cfg.weight;
     grade(bm[key] || 0, cfg.want, cfg.hard, cfg.full);
 
     for (const grp of cfg.pinGroups) {
@@ -550,10 +557,10 @@ function itemEvaluate(bm, placements, maxRow) {
       const res = claimGreedy(vals, wants);
       const anyHard = grp.some(i => cfg.pins[i].hard);
       if (anyHard) {
-        hard += res.met * ITEM_W;
-        hard -= ITEM_MISS_W * Math.min(res.dist, ITEM_MISS_CAP);
+        hard += weight * res.met * ITEM_W;
+        hard -= weight * ITEM_MISS_W * Math.min(res.dist, ITEM_MISS_CAP);
       } else {
-        for (const v of vals) soft += tryUnit(v, cfg.full);
+        for (const v of vals) soft += weight * tryUnit(v, cfg.full);
       }
     }
 
@@ -567,13 +574,13 @@ function itemEvaluate(bm, placements, maxRow) {
         reserved.add(cells[ci]);   // also the disjointness set — a claimed cell is spoken for
       }
       if (cfg.region.hard) {
-        hard += res.met * ITEM_W;
-        hard -= ITEM_MISS_W * Math.min(res.dist, ITEM_MISS_CAP);
-        hard -= ITEM_MISS_W * Math.max(0, wants.length - cells.length) * 2;  // no room at all
+        hard += weight * res.met * ITEM_W;
+        hard -= weight * ITEM_MISS_W * Math.min(res.dist, ITEM_MISS_CAP);
+        hard -= weight * ITEM_MISS_W * Math.max(0, wants.length - cells.length) * 2;  // no room at all
       } else {
         for (let i = 0; i < wants.length; i++) {
           const ci = res.claim[i];
-          soft += tryUnit(ci >= 0 ? vals[ci] : -1, wants[i] || 1);
+          soft += weight * tryUnit(ci >= 0 ? vals[ci] : -1, wants[i] || 1);
         }
       }
     }
