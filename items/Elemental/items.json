@@ -1,0 +1,75 @@
+{
+  "items": [
+    {
+      "id": "magic_carrot",
+      "name": "Magic Carrot",
+      "tags": [
+        "Elemental"
+      ],
+      "sprite": "sprites/magic-carrot.png",
+      "card": "cards/magic-carrot.png",
+      "value": 4
+    },
+    {
+      "id": "standards_of_magic",
+      "name": "Standards of Magic",
+      "tags": [
+        "Elemental"
+      ],
+      "sprite": "sprites/standards-of-magic.png",
+      "card": "cards/standards-of-magic.png",
+      "value": 4
+    },
+    {
+      "id": "sharp_flint",
+      "name": "Sharp Flint",
+      "tags": [
+        "Elemental"
+      ],
+      "sprite": "sprites/sharp-flint.png",
+      "card": "cards/sharp-flint.png",
+      "value": 3
+    },
+    {
+      "id": "captivating_lure",
+      "name": "Captivating Lure",
+      "tags": [
+        "Lake",
+        "Elemental"
+      ],
+      "sprite": "sprites/captivating-lure.png",
+      "card": "cards/captivating-lure.png",
+      "value": 2
+    },
+    {
+      "id": "multicolored_candy_glass_jar",
+      "name": "Multicolored Candy Glass Jar",
+      "tags": [
+        "Elemental"
+      ],
+      "sprite": "sprites/multicolored-candy-glass-jar.png",
+      "card": "cards/multicolored-candy-glass-jar.png",
+      "value": 3
+    },
+    {
+      "id": "dull_resonance_stone",
+      "name": "Dull Resonance Stone",
+      "tags": [
+        "Elemental"
+      ],
+      "sprite": "sprites/dull-resonance-stone.png",
+      "card": "cards/dull-resonance-stone.png",
+      "value": 3
+    },
+    {
+      "id": "resonance_stone",
+      "name": "Resonance Stone",
+      "tags": [
+        "Elemental"
+      ],
+      "sprite": "sprites/resonance-stone.png",
+      "card": "cards/resonance-stone.png",
+      "value": 3
+    }
+  ]
+}

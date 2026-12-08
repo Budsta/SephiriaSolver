@@ -1,0 +1,140 @@
+{
+  "items": [
+    {
+      "id": "simple_contract",
+      "name": "Simple Contract",
+      "tags": [
+        "Companion"
+      ],
+      "sprite": "sprites/simple-contract.png",
+      "card": "cards/simple-contract.png",
+      "value": 4
+    },
+    {
+      "id": "golden_handbell",
+      "name": "Golden Handbell",
+      "tags": [
+        "Companion"
+      ],
+      "sprite": "sprites/golden-handbell.png",
+      "card": "cards/golden-handbell.png",
+      "value": 4
+    },
+    {
+      "id": "mini_ballista",
+      "name": "Mini Ballista",
+      "tags": [
+        "Companion",
+        "Storm Cloud"
+      ],
+      "sprite": "sprites/mini-ballista.png",
+      "card": "cards/mini-ballista.png",
+      "value": 4
+    },
+    {
+      "id": "slim_cushion",
+      "name": "Slim Cushion",
+      "tags": [
+        "Companion"
+      ],
+      "sprite": "sprites/slim-cushion.png",
+      "card": "cards/slim-cushion.png",
+      "value": 6
+    },
+    {
+      "id": "alfonsos_horn",
+      "name": "Alfonso's Horn",
+      "tags": [
+        "Companion"
+      ],
+      "sprite": "sprites/alfonsos-horn.png",
+      "card": "cards/alfonsos-horn.png",
+      "value": 7
+    },
+    {
+      "id": "hiring_crest_collin",
+      "name": "Hiring Crest \"Collin\"",
+      "tags": [
+        "Companion"
+      ],
+      "sprite": "sprites/hiring-crest-collin.png",
+      "card": "cards/hiring-crest-collin.png",
+      "value": 2
+    },
+    {
+      "id": "ahmads_spirit_powder",
+      "name": "Ahmad's Spirit Powder",
+      "tags": [
+        "Companion",
+        "Magitech"
+      ],
+      "sprite": "sprites/ahmads-spirit-powder.png",
+      "card": "cards/ahmads-spirit-powder.png",
+      "value": 4
+    },
+    {
+      "id": "devotion_insignia",
+      "name": "Devotion Insignia",
+      "tags": [
+        "Companion"
+      ],
+      "sprite": "sprites/devotion-insignia.png",
+      "card": "cards/devotion-insignia.png",
+      "value": 3
+    },
+    {
+      "id": "teros_spirit_powder",
+      "name": "Tero's Spirit Powder",
+      "tags": [
+        "Companion",
+        "Ember"
+      ],
+      "sprite": "sprites/teros-spirit-powder.png",
+      "card": "cards/teros-spirit-powder.png",
+      "value": 5
+    },
+    {
+      "id": "tactical_manual",
+      "name": "Tactical Manual",
+      "tags": [
+        "Companion",
+        "Precision"
+      ],
+      "sprite": "sprites/tactical-manual.png",
+      "card": "cards/tactical-manual.png",
+      "value": 3
+    },
+    {
+      "id": "heitas_spirit_powder",
+      "name": "Heita's Spirit Powder",
+      "tags": [
+        "Companion",
+        "Glacier"
+      ],
+      "sprite": "sprites/heitas-spirit-powder.png",
+      "card": "cards/heitas-spirit-powder.png",
+      "value": 4
+    },
+    {
+      "id": "mining_supervisor_armband",
+      "name": "Mining Supervisor Armband",
+      "tags": [
+        "Companion"
+      ],
+      "sprite": "sprites/mining-supervisor-armband.png",
+      "card": "cards/mining-supervisor-armband.png",
+      "value": 4
+    },
+    {
+      "id": "flux_coupler_mk_2",
+      "name": "Flux Coupler Mk.2",
+      "tags": [
+        "Storm Cloud",
+        "Companion"
+      ],
+      "sprite": "sprites/flux-coupler-mk-2.png",
+      "card": "cards/flux-coupler-mk-2.png",
+      "value": 3
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "items": [
+    {
+      "id": "electro_chakram",
+      "name": "Electro Chakram",
+      "tags": [
+        "Magitech"
+      ],
+      "sprite": "sprites/electro-chakram.png",
+      "card": "cards/electro-chakram.png",
+      "value": 4
+    },
+    {
+      "id": "lightning_struck_branch",
+      "name": "Lightning-Struck Branch",
+      "tags": [
+        "Magitech"
+      ],
+      "sprite": "sprites/lightning-struck-branch.png",
+      "card": "cards/lightning-struck-branch.png",
+      "value": 2
+    },
+    {
+      "id": "thunders_earring",
+      "name": "Thunder's Earring",
+      "tags": [
+        "Magitech"
+      ],
+      "sprite": "sprites/thunders-earring.png",
+      "card": "cards/thunders-earring.png",
+      "value": 5
+    },
+    {
+      "id": "charm_of_lightning",
+      "name": "Charm of Lightning",
+      "tags": [
+        "Magitech"
+      ],
+      "sprite": "sprites/charm-of-lightning.png",
+      "card": "cards/charm-of-lightning.png",
+      "value": 3
+    },
+    {
+      "id": "thunderstorm_tracking_compass",
+      "name": "Thunderstorm Tracking Compass",
+      "tags": [
+        "Magitech"
+      ],
+      "sprite": "sprites/thunderstorm-tracking-compass.png",
+      "card": "cards/thunderstorm-tracking-compass.png",
+      "value": 3
+    },
+    {
+      "id": "lightning_bolt",
+      "name": "Lightning Bolt",
+      "tags": [
+        "Magitech"
+      ],
+      "sprite": "sprites/lightning-bolt.png",
+      "card": "cards/lightning-bolt.png",
+      "value": 1
+    },
+    {
+      "id": "lightning_boomerang",
+      "name": "Lightning Boomerang",
+      "tags": [
+        "Magitech"
+      ],
+      "sprite": "sprites/lightning-boomerang.png",
+      "card": "cards/lightning-boomerang.png",
+      "value": 4
+    },
+    {
+      "id": "kirins_horn",
+      "name": "Kirin's Horn",
+      "tags": [
+        "Magitech"
+      ],
+      "sprite": "sprites/kirins-horn.png",
+      "card": "cards/kirins-horn.png",
+      "value": 2
+    },
+    {
+      "id": "ahmads_spirit_powder",
+      "name": "Ahmad's Spirit Powder",
+      "tags": [
+        "Companion",
+        "Magitech"
+      ],
+      "sprite": "sprites/ahmads-spirit-powder.png",
+      "card": "cards/ahmads-spirit-powder.png",
+      "value": 4
+    },
+    {
+      "id": "zap_bug",
+      "name": "Zap Bug",
+      "tags": [
+        "Magitech"
+      ],
+      "sprite": "sprites/zap-bug.png",
+      "card": "cards/zap-bug.png",
+      "value": 5
+    },
+    {
+      "id": "firefly",
+      "name": "Firefly",
+      "tags": [
+        "Magitech"
+      ],
+      "sprite": "sprites/firefly.png",
+      "card": "cards/firefly.png",
+      "value": 2
+    },
+    {
+      "id": "guillotine_of_bitter_cold",
+      "name": "Guillotine of Bitter Cold",
+      "tags": [
+        "Frost Relic",
+        "Magitech"
+      ],
+      "sprite": "sprites/guillotine-of-bitter-cold.png",
+      "card": "cards/guillotine-of-bitter-cold.png",
+      "value": 2
+    },
+    {
+      "id": "plasma_helmet",
+      "name": "Plasma Helmet",
+      "tags": [
+        "Ember",
+        "Magitech"
+      ],
+      "sprite": "sprites/plasma-helmet.png",
+      "card": "cards/plasma-helmet.png",
+      "value": 4
+    },
+    {
+      "id": "judgment_of_thunder",
+      "name": "Judgment of Thunder",
+      "tags": [
+        "Magitech"
+      ],
+      "sprite": "sprites/judgment-of-thunder.png",
+      "card": "cards/judgment-of-thunder.png",
+      "value": 4
+    },
+    {
+      "id": "thunder_armor",
+      "name": "Thunder Armor",
+      "tags": [
+        "Magitech"
+      ],
+      "sprite": "sprites/thunder-armor.png",
+      "card": "cards/thunder-armor.png",
+      "value": 4
+    }
+  ]
+}

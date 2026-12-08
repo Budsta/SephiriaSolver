@@ -1,0 +1,210 @@
+{
+  "items": [
+    {
+      "id": "red_snake_eyes",
+      "name": "Red Snake Eyes",
+      "tags": [
+        "Ember"
+      ],
+      "sprite": "sprites/red-snake-eyes.png",
+      "card": "cards/red-snake-eyes.png",
+      "value": 5
+    },
+    {
+      "id": "oak_tree_coal",
+      "name": "Oak Tree Coal",
+      "tags": [
+        "Ember"
+      ],
+      "sprite": "sprites/oak-tree-coal.png",
+      "card": "cards/oak-tree-coal.png",
+      "value": 4
+    },
+    {
+      "id": "ohia_lehua",
+      "name": "Ohia Lehua",
+      "tags": [
+        "Ember"
+      ],
+      "sprite": "sprites/ohia-lehua.png",
+      "card": "cards/ohia-lehua.png",
+      "value": 2
+    },
+    {
+      "id": "ball_of_red_yarn",
+      "name": "Ball of Red Yarn",
+      "tags": [
+        "Ember"
+      ],
+      "sprite": "sprites/ball-of-red-yarn.png",
+      "card": "cards/ball-of-red-yarn.png",
+      "value": 4
+    },
+    {
+      "id": "flame_herb_root",
+      "name": "Flame Herb Root",
+      "tags": [
+        "Ember"
+      ],
+      "sprite": "sprites/flame-herb-root.png",
+      "card": "cards/flame-herb-root.png",
+      "value": 2
+    },
+    {
+      "id": "flaming_eye_patch",
+      "name": "Flaming Eye Patch",
+      "tags": [
+        "Ember"
+      ],
+      "sprite": "sprites/flaming-eye-patch.png",
+      "card": "cards/flaming-eye-patch.png",
+      "value": 2
+    },
+    {
+      "id": "magma_bead",
+      "name": "Magma Bead",
+      "tags": [
+        "Ember"
+      ],
+      "sprite": "sprites/magma-bead.png",
+      "card": "cards/magma-bead.png",
+      "value": 3
+    },
+    {
+      "id": "phoenix_wing",
+      "name": "Phoenix Wing",
+      "tags": [
+        "Ember"
+      ],
+      "sprite": "sprites/phoenix-wing.png",
+      "card": "cards/phoenix-wing.png",
+      "value": 2
+    },
+    {
+      "id": "blacksmiths_tongs",
+      "name": "Blacksmith's Tongs",
+      "tags": [
+        "Ember"
+      ],
+      "sprite": "sprites/blacksmiths-tongs.png",
+      "card": "cards/blacksmiths-tongs.png",
+      "value": 2
+    },
+    {
+      "id": "plasma_helmet",
+      "name": "Plasma Helmet",
+      "tags": [
+        "Ember",
+        "Magitech"
+      ],
+      "sprite": "sprites/plasma-helmet.png",
+      "card": "cards/plasma-helmet.png",
+      "value": 4
+    },
+    {
+      "id": "icebound_tejas",
+      "name": "Icebound Tejas",
+      "tags": [
+        "Ember",
+        "Glacier"
+      ],
+      "sprite": "sprites/icebound-tejas.png",
+      "card": "cards/icebound-tejas.png",
+      "value": 3
+    },
+    {
+      "id": "ruby_brooch",
+      "name": "Ruby Brooch",
+      "tags": [
+        "Storm Cloud",
+        "Ember"
+      ],
+      "sprite": "sprites/ruby-brooch.png",
+      "card": "cards/ruby-brooch.png",
+      "value": 3
+    },
+    {
+      "id": "scale_of_conflict",
+      "name": "Scale of Conflict",
+      "tags": [
+        "Ember",
+        "Glacier"
+      ],
+      "sprite": "sprites/scale-of-conflict.png",
+      "card": "cards/scale-of-conflict.png",
+      "value": 5
+    },
+    {
+      "id": "fire_circus",
+      "name": "Fire Circus",
+      "tags": [
+        "Ember"
+      ],
+      "sprite": "sprites/fire-circus.png",
+      "card": "cards/fire-circus.png",
+      "value": 3
+    },
+    {
+      "id": "teros_spirit_powder",
+      "name": "Tero's Spirit Powder",
+      "tags": [
+        "Companion",
+        "Ember"
+      ],
+      "sprite": "sprites/teros-spirit-powder.png",
+      "card": "cards/teros-spirit-powder.png",
+      "value": 5
+    },
+    {
+      "id": "flame_bug",
+      "name": "Flame Bug",
+      "tags": [
+        "Ember"
+      ],
+      "sprite": "sprites/flame-bug.png",
+      "card": "cards/flame-bug.png",
+      "value": 5
+    },
+    {
+      "id": "meteor_shower",
+      "name": "Meteor Shower",
+      "tags": [
+        "Ember"
+      ],
+      "sprite": "sprites/meteor-shower.png",
+      "card": "cards/meteor-shower.png",
+      "value": 3
+    },
+    {
+      "id": "fire_arrow",
+      "name": "Fire Arrow",
+      "tags": [
+        "Ember"
+      ],
+      "sprite": "sprites/fire-arrow.png",
+      "card": "cards/fire-arrow.png",
+      "value": 2
+    },
+    {
+      "id": "fire_bolt",
+      "name": "Fire Bolt",
+      "tags": [
+        "Ember"
+      ],
+      "sprite": "sprites/fire-bolt.png",
+      "card": "cards/fire-bolt.png",
+      "value": 1
+    },
+    {
+      "id": "red_planet_observation_log",
+      "name": "Red Planet Observation Log",
+      "tags": [
+        "Planet",
+        "Ember"
+      ],
+      "sprite": "sprites/red-planet-observation-log.png",
+      "card": "cards/red-planet-observation-log.png",
+      "value": 0
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "items": [
+    {
+      "id": "charm_of_intelligence",
+      "name": "Charm of Intelligence",
+      "tags": [
+        "Glacier"
+      ],
+      "sprite": "sprites/charm-of-intelligence.png",
+      "card": "cards/charm-of-intelligence.png",
+      "value": 3
+    },
+    {
+      "id": "frostium_ring",
+      "name": "Frostium Ring",
+      "tags": [
+        "Glacier"
+      ],
+      "sprite": "sprites/frostium-ring.png",
+      "card": "cards/frostium-ring.png",
+      "value": 2
+    },
+    {
+      "id": "snowflake_necklace",
+      "name": "Snowflake Necklace",
+      "tags": [
+        "Glacier"
+      ],
+      "sprite": "sprites/snowflake-necklace.png",
+      "card": "cards/snowflake-necklace.png",
+      "value": 2
+    },
+    {
+      "id": "fluffy_fur_gloves",
+      "name": "Fluffy Fur Gloves",
+      "tags": [
+        "Glacier"
+      ],
+      "sprite": "sprites/fluffy-fur-gloves.png",
+      "card": "cards/fluffy-fur-gloves.png",
+      "value": 4
+    },
+    {
+      "id": "echo_of_the_glacier",
+      "name": "Echo of the Glacier",
+      "tags": [
+        "Glacier"
+      ],
+      "sprite": "sprites/echo-of-the-glacier.png",
+      "card": "cards/echo-of-the-glacier.png",
+      "value": 3
+    },
+    {
+      "id": "feet_of_the_ice_gull",
+      "name": "Feet of the Ice Gull",
+      "tags": [
+        "Glacier"
+      ],
+      "sprite": "sprites/feet-of-the-ice-gull.png",
+      "card": "cards/feet-of-the-ice-gull.png",
+      "value": 3
+    },
+    {
+      "id": "frost_dagger",
+      "name": "Frost Dagger",
+      "tags": [
+        "Glacier"
+      ],
+      "sprite": "sprites/frost-dagger.png",
+      "card": "cards/frost-dagger.png",
+      "value": 4
+    },
+    {
+      "id": "rain_of_arrows",
+      "name": "Rain of Arrows",
+      "tags": [
+        "Glacier"
+      ],
+      "sprite": "sprites/rain-of-arrows.png",
+      "card": "cards/rain-of-arrows.png",
+      "value": 3
+    },
+    {
+      "id": "ice_bolt",
+      "name": "Ice Bolt",
+      "tags": [
+        "Glacier"
+      ],
+      "sprite": "sprites/ice-bolt.png",
+      "card": "cards/ice-bolt.png",
+      "value": 1
+    },
+    {
+      "id": "ice_vine",
+      "name": "Ice Vine",
+      "tags": [
+        "Glacier"
+      ],
+      "sprite": "sprites/ice-vine.png",
+      "card": "cards/ice-vine.png",
+      "value": 2
+    },
+    {
+      "id": "heitas_spirit_powder",
+      "name": "Heita's Spirit Powder",
+      "tags": [
+        "Companion",
+        "Glacier"
+      ],
+      "sprite": "sprites/heitas-spirit-powder.png",
+      "card": "cards/heitas-spirit-powder.png",
+      "value": 4
+    },
+    {
+      "id": "snow_mountain_long_eared_bat",
+      "name": "Snow Mountain Long-eared Bat",
+      "tags": [
+        "Glacier",
+        "Wind Song"
+      ],
+      "sprite": "sprites/snow-mountain-long-eared-bat.png",
+      "card": "cards/snow-mountain-long-eared-bat.png",
+      "value": 4
+    },
+    {
+      "id": "eternal_winter",
+      "name": "Eternal Winter",
+      "tags": [
+        "Glacier",
+        "Sturdy"
+      ],
+      "sprite": "sprites/eternal-winter.png",
+      "card": "cards/eternal-winter.png",
+      "value": 2
+    },
+    {
+      "id": "thunderfrost_butterfly",
+      "name": "Thunderfrost Butterfly",
+      "tags": [
+        "Storm Cloud",
+        "Glacier"
+      ],
+      "sprite": "sprites/thunderfrost-butterfly.png",
+      "card": "cards/thunderfrost-butterfly.png",
+      "value": 3
+    },
+    {
+      "id": "icebound_tejas",
+      "name": "Icebound Tejas",
+      "tags": [
+        "Ember",
+        "Glacier"
+      ],
+      "sprite": "sprites/icebound-tejas.png",
+      "card": "cards/icebound-tejas.png",
+      "value": 3
+    },
+    {
+      "id": "scale_of_conflict",
+      "name": "Scale of Conflict",
+      "tags": [
+        "Ember",
+        "Glacier"
+      ],
+      "sprite": "sprites/scale-of-conflict.png",
+      "card": "cards/scale-of-conflict.png",
+      "value": 5
+    },
+    {
+      "id": "ice_storm",
+      "name": "Ice Storm",
+      "tags": [
+        "Glacier"
+      ],
+      "sprite": "sprites/ice-storm.png",
+      "card": "cards/ice-storm.png",
+      "value": 4
+    },
+    {
+      "id": "ice_bug",
+      "name": "Ice Bug",
+      "tags": [
+        "Glacier"
+      ],
+      "sprite": "sprites/ice-bug.png",
+      "card": "cards/ice-bug.png",
+      "value": 5
+    },
+    {
+      "id": "frozen_egg",
+      "name": "Frozen Egg",
+      "tags": [
+        "Glacier"
+      ],
+      "sprite": "sprites/frozen-egg.png",
+      "card": "cards/frozen-egg.png",
+      "value": 3
+    },
+    {
+      "id": "blue_claw",
+      "name": "Blue Claw",
+      "tags": [
+        "Glacier"
+      ],
+      "sprite": "sprites/blue-claw.png",
+      "card": "cards/blue-claw.png",
+      "value": 3
+    }
+  ]
+}
