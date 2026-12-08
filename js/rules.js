@@ -88,7 +88,7 @@ function openRulesDialog() {
   addItemBtn.textContent = '+ Add Item Rule';
   addItemBtn.addEventListener('click', toggleItemPicker);
   addRow.appendChild(addItemBtn);
-  body.appendChild(addRow);
+  body.prepend(addRow);
 
   // The picker only appears while you're choosing, so the dialog stays a list of
   // rules rather than a permanent gallery.
@@ -154,7 +154,16 @@ function openRulesDialog() {
   footer.appendChild(btnRow);
   dialog.appendChild(footer);
 
-  overlay.appendChild(dialog);
+  const held = document.createElement('aside');
+  held.id = 'held-items';
+  held.setAttribute('aria-label', 'Held items');
+  const heldTitle = document.createElement('div');
+  heldTitle.className = 'rules-hdr';
+  heldTitle.textContent = 'Held items';
+  const heldList = document.createElement('div');
+  heldList.id = 'held-item-list';
+  held.append(heldTitle, heldList);
+  overlay.append(held, dialog);
   document.body.appendChild(overlay);
 
   renderRuleRows();
@@ -449,7 +458,7 @@ function buildItemFilters() {
       button.setAttribute('aria-pressed', 'false');
       button.disabled = kind === 'tag'
         ? label !== 'None' && !ITEMS_DATA.groups.includes(label)
-        : label !== 'Bond';
+        : true;
       if (kind === 'tag' && label !== 'None') {
         const icon = document.createElement('img');
         icon.src = `Guides/Assets/ComboIcons/${encodeURIComponent(label)}.png`;
@@ -474,7 +483,17 @@ function toggleItemPicker() {
   const picker = document.getElementById('item-picker');
   if (!picker) return;
   picker.hidden = !picker.hidden;
-  if (picker.hidden) return;
+  const overlay = document.getElementById('rules-overlay');
+  overlay.classList.toggle('picking-items', !picker.hidden);
+  const button = document.getElementById('add-item-rule-btn');
+  button.textContent = picker.hidden ? '+ Add Item Rule' : 'Done adding items';
+  button.setAttribute('aria-expanded', String(!picker.hidden));
+  if (picker.hidden) {
+    renderItemRules();
+    button.focus();
+    return;
+  }
+  renderHeldItems();
   const search = document.getElementById('item-picker-search');
   search.value = '';
   renderItemPicker();
@@ -486,13 +505,11 @@ function renderItemPicker() {
   if (!picker || !ITEMS_DATA) return;
   picker.innerHTML = '';
   const panel = document.getElementById('item-filter-panel');
-  const bond = panel.querySelector('[data-kind="rarity"][aria-pressed="true"]');
   const tag = panel.querySelector('[data-kind="tag"][aria-pressed="true"]')?.value;
   const query = document.getElementById('item-picker-search').value;
   const terms = query.toLowerCase().split(/\s+/).filter(Boolean);
   for (const def of ITEMS_DATA.items) {
     const tags = def.tags || [];
-    if (bond && tags.length !== 2) continue;
     if (tag === 'None' ? tags.length > 0 : tag && !tags.includes(tag)) continue;
     const text = [def.name, ...tags].join(' ').toLowerCase();
     if (!terms.every(term => text.includes(term))) continue;
@@ -538,8 +555,7 @@ function renderItemPicker() {
           : {}                                  // neighborBuff has nothing to configure
           : undefined,
       });
-      toggleItemPicker();
-      renderItemRules();
+      appendHeldItem(itemDraft[itemDraft.length - 1], def);
       updateRulesApply();
     });
     picker.appendChild(cell);
@@ -549,6 +565,32 @@ function renderItemPicker() {
     empty.className = 'rules-empty item-picker-empty';
     empty.textContent = 'No matching items.';
     picker.appendChild(empty);
+  }
+}
+
+function appendHeldItem(entry, def) {
+  const list = document.getElementById('held-item-list');
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.title = `Edit ${def.name}`;
+  const img = document.createElement('img');
+  img.src = itemSpritePath(def);
+  img.alt = '';
+  button.append(img, def.name);
+  button.addEventListener('click', () => {
+    toggleItemPicker();
+    const row = document.getElementById(`item-rule-${entry.uid}`);
+    row.scrollIntoView({ block: 'nearest' });
+    row.querySelector('.rules-handle').focus();
+  });
+  list.appendChild(button);
+}
+
+function renderHeldItems() {
+  document.getElementById('held-item-list').replaceChildren();
+  for (const entry of itemDraft) {
+    const def = itemDefOf(entry.itemId);
+    if (def) appendHeldItem(entry, def);
   }
 }
 
@@ -566,6 +608,7 @@ function renderItemRules() {
 function itemRuleRow(entry, def, idx, rank) {
   const wrap = document.createElement('div');
   wrap.className = 'rules-row item-rule';
+  wrap.id = `item-rule-${entry.uid}`;
 
   const head = document.createElement('div');
   head.className = 'item-rule-head';
@@ -588,8 +631,19 @@ function itemRuleRow(entry, def, idx, rank) {
   // all — offering one would promise a target the solver would never chase.
   if (!def.inert)
     head.appendChild(itemValueControl(
-      entry.self, 'its slot',
-      `Full potential at ${def.value}. Below 0 the item does nothing at all.`));
+      entry.self, 'item level',
+      `Full potential at ${def.value}. Self-levels and tablet boosts both count.`));
+
+  if (!def.inert && def.value > 0) {
+    const label = document.createElement('label');
+    label.className = 'self-level-control';
+    label.textContent = '★ ';
+    const options = Array.from({ length: def.value + 1 }, (_, level) => [level, level]);
+    label.appendChild(ruleSelect(Object.fromEntries(options), String(entry.selfLevel || 0), v => {
+      entry.selfLevel = Number(v);
+    }));
+    head.appendChild(label);
+  }
 
   if (!def.inert) {
     const toggle = document.createElement('button');

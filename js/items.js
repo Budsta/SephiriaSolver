@@ -146,6 +146,7 @@ function buildItemPlan(entries) {
       // full-potential bracket from items.json.
       want:     Number.isInteger(e.self?.value) ? Math.max(0, e.self.value) : def.value,
       full:     def.value,
+      selfLevel: Number.isInteger(e.selfLevel) ? Math.max(0, Math.min(def.value, e.selfLevel)) : 0,
       hard:     e.self?.mode !== 'soft',
       posClass: def.posClass || null,
       phase:    Number.isInteger(e.phase) ? e.phase : 0,
@@ -536,7 +537,7 @@ function itemEvaluate(bm, placements, maxRow) {
     const row = +key.slice(0, ix), col = +key.slice(ix + 1);
 
     weight = cfg.weight;
-    grade(bm[key] || 0, cfg.want, cfg.hard, cfg.full);
+    grade(cfg.selfLevel + (bm[key] || 0), cfg.want, cfg.hard, cfg.full);
 
     for (const grp of cfg.pinGroups) {
       if (grp.length === 1) {
@@ -692,7 +693,7 @@ function placePosthocItems(placements, maxRow) {
         if (ctx.blocked(key, true)) continue;
         if (!itemAllowedAt(cfg, c, r, maxRow, ctx)) continue;
 
-        const own = bm[key] || 0;
+        const own = cfg.selfLevel + (bm[key] || 0);
         const near = cfg.region?.kind === 'neighborBuff'
           ? neighborBuffSum(cfg, bm, placements, r, c, maxRow) : 0;
         // An item in a negative slot does nothing at all, so being alive outranks
@@ -751,7 +752,7 @@ function itemStats(bm, placements, maxRow) {
     if (cfg.inert) { if (!key) unplaced++; continue; }
     tot++;
     if (!key) { unplaced++; continue; }
-    const v = bm[key] || 0;
+    const v = cfg.selfLevel + (bm[key] || 0);
     if (v >= 0)        active++;
     if (v >= cfg.full) full++;
   }
@@ -780,7 +781,7 @@ function itemBreakdown(bm, placements, maxRow) {
       continue;
     }
     const [row, col] = key.split(',').map(Number);
-    const v = bm[key] || 0;
+    const v = cfg.selfLevel + (bm[key] || 0);
 
     // Nothing to be short of: an inert item is satisfied by existing on the board.
     // The slot value still travels, because whether it landed on a negative one is

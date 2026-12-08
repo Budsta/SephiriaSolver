@@ -494,7 +494,8 @@ function renderGrid() {
         if (isItem) {
           cell.classList.add('cell-item');
           const cfg  = itemPlan && itemPlan[placement.tabletId];
-          const v    = buffMap[key] || 0;
+          const slot = buffMap[key] || 0;
+          const v = slot + (cfg?.selfLevel || 0);
           const full = cfg ? cfg.full : null;
           // An item is only dead in a NEGATIVE slot. At 0 it works, just not to its
           // full potential — so the badge shows how far along it is instead of the
@@ -514,12 +515,12 @@ function renderGrid() {
             wrap.appendChild(badge);
           } else if (state === 'inactive') {
             cell.style.opacity = '0.45';
-            cell.title = `${td.name} — INACTIVE: this slot is at ${v} and anything below 0 does nothing.`;
+            cell.title = `${td.name} — INACTIVE: item level is ${v} and anything below 0 does nothing.`;
           } else {
             cell.title = full === null ? td.name
               : state === 'full'
-              ? `${td.name} — at full potential (slot ${v >= 0 ? '+' : ''}${v} / ${full})`
-              : `${td.name} — working at reduced power (slot ${v >= 0 ? '+' : ''}${v} / ${full})`;
+              ? `${td.name} — at full potential (level ${v >= 0 ? '+' : ''}${v} / ${full})`
+              : `${td.name} — working at reduced power (level ${v >= 0 ? '+' : ''}${v} / ${full})`;
           }
           // Always shown, not only when short: seeing 4/4 or 7/5 is how you know the
           // item is actually done, and a badge that appears only on failure reads as
@@ -528,6 +529,16 @@ function renderGrid() {
             const badge = document.createElement('span');
             badge.className = `item-slot-badge ${state}`;
             badge.textContent = `${v}/${full}`;
+            if (cfg.selfLevel) {
+              cell.title += ` (${cfg.selfLevel} self-level + tablet modifier ${slot})`;
+              const blue = document.createElement('span');
+              blue.className = 'self-level-control';
+              blue.textContent = `★${cfg.selfLevel} `;
+              const yellow = document.createElement('span');
+              yellow.className = 'tablet-level-stars';
+              yellow.textContent = `★${Math.max(0, Math.min(slot, full - cfg.selfLevel))}`;
+              badge.replaceChildren(blue, yellow, ` · ${Math.min(v, full)}/${full}`);
+            }
             wrap.appendChild(badge);
           }
         } else if (!checkActivation(td, col, row, maxRow)) {
@@ -1063,7 +1074,7 @@ function itemProblemText(b) {
     return `<b>${b.name}</b> couldn't be placed anywhere legal at all.`;
 
   if (b.self.state === 'inactive')
-    return `<b>${b.name}</b> is sitting in a slot at ${b.self.v}, and anything below 0 does nothing.`;
+    return `<b>${b.name}</b> has an item level of ${b.self.v}, and anything below 0 does nothing.`;
 
   if (!b.classOk && !b.exempted) {
     if (b.posClass === 'rowphase') {
@@ -1075,7 +1086,7 @@ function itemProblemText(b) {
   }
 
   if (b.self.hard && b.self.v < b.self.want)
-    return `<b>${b.name}</b>'s slot reached ${b.self.v >= 0 ? '+' : ''}${b.self.v}, short of the ${b.self.want} you asked for` +
+    return `<b>${b.name}</b>'s level reached ${b.self.v >= 0 ? '+' : ''}${b.self.v}, short of the ${b.self.want} you asked for` +
            (b.self.state === 'partial' ? ' — it still works, just not at full potential.' : '.');
 
   const pin = b.pins.find(p => p.hard && !p.met);
