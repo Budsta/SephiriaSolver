@@ -929,12 +929,47 @@ body {
 
 /* An item rule is a rule — same row language, just taller when it has sub-config. */
 .rules-row.item-rule { flex-direction: column; align-items: stretch; }
-.item-rule-head {
-  display: flex;
-  flex-wrap: wrap;
+.item-rule-head, .item-column-headings {
+  display: grid;
+  grid-template-columns: 16px clamp(18px,1.5vw,26px) minmax(0,1fr) clamp(46px,4vw,60px) clamp(80px,6.5vw,108px) 6ch 8ch 24px;
   align-items: center;
-  gap: clamp(5px,0.45vw,9px);
+  column-gap: clamp(3px,0.45vw,8px);
+  font-size: clamp(11px,0.8vw,14px);
 }
+.item-column-headings {
+  margin-top: 8px;
+  padding: 2px calc(clamp(6px,0.5vw,10px) + 1px);
+  color: var(--text-dim);
+}
+.item-column-headings > :first-child { grid-column: 2 / 4; }
+.picking-items .item-column-headings, .item-column-headings:has(+ :empty) { display: none; }
+.item-rule-head > * { grid-row: 1; }
+.item-rule-head .rules-handle { grid-column: 1; }
+.item-rule-head .item-rule-spr { grid-column: 2; }
+.item-rule-head .item-rule-nm { grid-column: 3; }
+.item-rule-head .item-target { grid-column: 4; width: 100%; }
+.item-rule-head .item-toggle { grid-column: 5; justify-self: start; }
+.item-rule-head .self-level-stepper { grid-column: 6; }
+.item-rule-head .item-phase-btn { grid-column: 7; }
+.item-rule-head .rules-del-btn { grid-column: 8; }
+.self-level-stepper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-left: 4px;
+  color: #83a5ff;
+}
+.self-level-stepper span { display: grid; }
+.self-level-stepper button {
+  background: var(--bg0);
+  color: inherit;
+  border: 1px solid var(--border);
+  padding: 1px 4px;
+  font: inherit;
+  font-size: 9px;
+  cursor: pointer;
+}
+.self-level-stepper button:disabled { opacity: .35; cursor: default; }
 .item-rule-spr {
   width: clamp(18px,1.5vw,26px);
   height: clamp(18px,1.5vw,26px);

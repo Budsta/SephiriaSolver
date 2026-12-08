@@ -65,7 +65,14 @@ function openRulesDialog() {
   const ilist = document.createElement('div');
   ilist.id = 'item-rules-list';
   ilist.className = 'rules-list';
-  body.appendChild(ilist);
+  const headings = document.createElement('div');
+  headings.className = 'item-column-headings';
+  for (const title of ['Item', 'Target ≥', 'Mode', 'Blue ★', 'Priority']) {
+    const heading = document.createElement('span');
+    heading.textContent = title;
+    headings.appendChild(heading);
+  }
+  body.append(headings, ilist);
 
   const addRow = document.createElement('div');
   addRow.className = 'rules-add-row';
@@ -605,6 +612,37 @@ function renderItemRules() {
   });
 }
 
+function selfLevelStepper(entry, def) {
+  const control = document.createElement('div');
+  control.className = 'self-level-stepper';
+  const value = document.createElement('output');
+  value.setAttribute('aria-label', `Self-level of ${def.name}`);
+  const arrows = document.createElement('span');
+  control.append(value, arrows);
+  const buttons = [1, -1].map(step => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.textContent = step > 0 ? '▲' : '▼';
+    button.title = `${step > 0 ? 'Increase' : 'Decrease'} self-level of ${def.name}`;
+    button.setAttribute('aria-label', button.title);
+    button.addEventListener('click', () => {
+      entry.selfLevel = (entry.selfLevel || 0) + step;
+      refresh();
+    });
+    arrows.appendChild(button);
+    return button;
+  });
+
+  function refresh() {
+    const level = entry.selfLevel || 0;
+    value.textContent = String(level);
+    buttons[0].disabled = level >= def.value;
+    buttons[1].disabled = level <= 0;
+  }
+  refresh();
+  return control;
+}
+
 function itemRuleRow(entry, def, idx, rank) {
   const wrap = document.createElement('div');
   wrap.className = 'rules-row item-rule';
@@ -627,28 +665,31 @@ function itemRuleRow(entry, def, idx, rank) {
   nm.textContent = def.name;
   head.appendChild(nm);
 
-  // An inert item has nothing to ask of its slot, so it gets no value control at
-  // all — offering one would promise a target the solver would never chase.
-  if (!def.inert)
-    head.appendChild(itemValueControl(
-      entry.self, 'item level',
-      `Full potential at ${def.value}. Self-levels and tablet boosts both count.`));
-
-  if (!def.inert && def.value > 0) {
-    const label = document.createElement('label');
-    label.className = 'self-level-control';
-    label.textContent = '★ ';
-    const options = Array.from({ length: def.value + 1 }, (_, level) => [level, level]);
-    label.appendChild(ruleSelect(Object.fromEntries(options), String(entry.selfLevel || 0), v => {
-      entry.selfLevel = Number(v);
-    }));
-    head.appendChild(label);
-  }
-
+  nm.title = def.name;
   if (!def.inert) {
+    if (entry.self.mode !== 'soft') {
+      const target = ruleNumber(entry.self.value ?? 0, -20, 20, v => {
+        entry.self.value = v;
+        updateRulesApply();
+      });
+      target.classList.add('item-target');
+      target.setAttribute('aria-label', `Target level for ${def.name}`);
+      target.title = `Full potential at ${def.value}. Self-levels and tablet boosts both count.`;
+      head.appendChild(target);
+    }
+
+    const mode = itemToggle({ hard: 'Enforce', soft: 'Try' }, entry.self.mode || 'hard', v => {
+      entry.self.mode = v;
+      renderItemRules();
+      updateRulesApply();
+    }, 'Try aims for the highest useful level.');
+    head.appendChild(mode);
+    if (def.value > 0) head.appendChild(selfLevelStepper(entry, def));
+
     const toggle = document.createElement('button');
     toggle.className = 'item-phase-btn' + (rank ? ' active' : '');
-    toggle.textContent = rank ? `Priority #${rank}` : 'Priority off';
+    toggle.textContent = rank ? `#${rank}` : '0';
+    toggle.setAttribute('aria-label', `Priority for ${def.name}: ${rank || 'off'}`);
     toggle.title = 'Give this item extra weight. Higher enabled rows get more weight.';
     toggle.setAttribute('aria-pressed', String(rank > 0));
     toggle.addEventListener('click', () => {
