@@ -168,7 +168,8 @@
           <button class="solve-cancel-btn" onclick="cancelSolve()" type="button">■ Cancel</button>
         </div>
       </div>
-      <button class="clear-btn" onclick="clearGrid()">Clear Grid</button>
+      <button class="clear-btn" onclick="clearGrid()" type="button">Clear Grid</button>
+      <button class="clear-btn" id="reset-build-btn" onclick="resetBuild()" type="button" title="Clear the grid, tablet collection, items and rules">Reset All</button>
       <button class="clear-btn preset-btn" id="btn-starter-grid" onclick="toggleStarterGrid()" type="button" title="Early-game 6×4 inventory">Starter Grid</button>
       <div class="solver-log" id="solver-log"></div>
       <div class="section-label" style="margin-bottom:clamp(5px,0.5vh,9px)">Results</div>
@@ -185,8 +186,8 @@
 <script src="js/state.js"></script>
 <script src="js/engine.js?v=2"></script>
 <script src="js/items.js?v=3"></script>
-<script src="js/solver.js?v=2"></script>
-<script src="js/ui.js?v=4"></script>
+<script src="js/solver.js?v=3"></script>
+<script src="js/ui.js?v=5"></script>
 <script src="js/merge.js?v=2"></script>
 <script src="js/rules.js?v=5"></script>
 <script src="js/results.js"></script>

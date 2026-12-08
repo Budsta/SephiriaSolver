@@ -847,6 +847,28 @@ function clearGrid() {
   setLog('');
 }
 
+function resetBuild() {
+  if (!window.confirm('Reset this build? This clears your grid, expansions, marks, tablets, merges, items and rules from the autosave.')) return;
+
+  for (const tablet of mergedTablets) delete TABLET_MAP[tablet.id];
+  mergedTablets = [];
+  collection = {};
+  solverItems = [];
+  itemNextUid = 1;
+  registerSolverItems(solverItems);
+  installItemPlan(solverItems);
+  rules = [];
+  restMode = 'maximize';
+  restTarget = 3;
+  x2Slots = {};
+  slotTargets = {};
+  markMode = null;
+
+  clearGrid();
+  updateRulesBtn();
+  setLog('Build reset.');
+}
+
 // Early-game inventory is 6×4; it grows to 6×5 with progression. Either way the grid
 // tops out at MAX_ROWS, so the starter grid just gets 6 extra expansion slots.
 function toggleStarterGrid() {

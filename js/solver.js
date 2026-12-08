@@ -30,7 +30,6 @@ async function runSolver() {
   solverResults    = [];
   appliedResultIdx = -1;
   renderResults();
-  await new Promise(r => setTimeout(r, 10)); // let UI repaint
 
   const maxRow = totalRows();
 
@@ -100,12 +99,13 @@ async function runSolver() {
   // yields a distinct layout, so time and options are interchangeable, but only
   // time is bounded no matter how big the grid or collection gets.
   const MIN_RUNS  = 3;                          // the panel always shows three cards
-  const startedAt = Date.now();
-  const deadline  = startedAt + searchBudgetMs;
   solverCancelled = false;
   showSolveProgress(true);
+  await new Promise(r => setTimeout(r, 10)); // let UI repaint before the first attempt
+  const startedAt = Date.now();
+  const deadline  = startedAt + searchBudgetMs;
 
-  for (let run = 0; ; run++) {
+  for (let run = 0; !solverCancelled; run++) {
     const placements = {};
     const remaining  = shuffle([...pool]);
     const ctx        = makeBoardCtx(maxRow, placements);
