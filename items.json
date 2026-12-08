@@ -75,7 +75,7 @@
       "value": 1,
       "scope": "neighbors8",
       "region": { "kind": "entities", "roster": "planets" },
-      "note": "Improves Planets in the 8 surrounding slots. Pick the Planets you mean to put there and that many slots are reserved and pushed to their values."
+      "note": "Improves Planets in the 8 surrounding slots. Pick the Planets you mean to put there. Held items use their own slots. Other selections reserve empty slots."
     },
     {
       "id": "warm_stone",
@@ -92,7 +92,7 @@
       "value": 3,
       "scope": "ownRow",
       "region": { "kind": "entities", "roster": "companions" },
-      "note": "Improves Companions in the same row. Pick the Companions you mean to put there and that many slots are reserved and pushed to their values."
+      "note": "Improves Companions in the same row. Pick the Companions you mean to put there. Held items use their own slots. Other selections reserve empty slots."
     },
     {
       "id": "magic_carrot",

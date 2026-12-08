@@ -85,6 +85,7 @@ let itemSoftUnits = 0;
 // live itemPlan doesn't contain would crash the very next render.
 function buildItemPlan(entries) {
   const plan = {};
+  const heldIds = new Set(entries.map(entry => entry.itemId));
   let priorityRank = 0;
 
   for (const e of entries) {
@@ -117,11 +118,16 @@ function buildItemPlan(entries) {
     let region = null;
     if (def.region && def.region.kind === 'entities') {
       const names = e.region?.entities || [];
+      // Roster names predate the catalogue. Its IDs omit punctuation (e.g. Hiring Crest "Collin").
+      const entities = names.map(name => {
+        const id = name.toLowerCase().replace(/['"]/g, '').replace(/[^a-z0-9]+/g, '_');
+        return { name, value: entityValue(def.region.roster, name), heldId: heldIds.has(id) ? id : null };
+      });
       region = {
         kind: 'entities',
         roster: def.region.roster,
-        entities: names.map(n => ({ name: n, value: entityValue(def.region.roster, n) })),
-        wants: names.map(n => entityValue(def.region.roster, n)),
+        entities,
+        ghostWants: entities.filter(e => !e.heldId).map(e => e.value),
         hard: e.region?.mode !== 'soft',
       };
     } else if (def.region && def.region.kind === 'neighborBuff') {
@@ -202,7 +208,7 @@ function installItemPlan(entries) {
 // How many cells an item reserves out of its scope.
 function itemNeed(cfg) {
   if (!cfg.region) return 0;
-  if (cfg.region.kind === 'entities')  return cfg.region.entities.length;
+  if (cfg.region.kind === 'entities')  return cfg.region.ghostWants.length;
   if (cfg.region.kind === 'keepClear') return cfg.region.need;
   return 0;   // neighborBuff holds nothing back — it only reads what's already there
 }
@@ -502,7 +508,7 @@ function itemEvaluate(bm, placements, maxRow) {
   if (!itemPlan) return { score: 0, reserved: EMPTY_RESERVED };
 
   let hard = 0, soft = 0, weight = 1;
-  let reserved = null, claimedGlobal = null;
+  let reserved = null;
 
   // Grade one cell against one want, in whichever tier the objective asked for.
   const grade = (v, want, isHard, full) => {
@@ -566,23 +572,14 @@ function itemEvaluate(bm, placements, maxRow) {
     }
 
     if (cfg.region?.kind === 'entities' && cfg.region.entities.length) {
-      if (!reserved) { reserved = new Set(); claimedGlobal = reserved; }
-      const { cells, vals, res } = claimRegion(cfg, bm, placements, row, col, maxRow, claimedGlobal);
-      const wants = cfg.region.wants;
-      for (let i = 0; i < wants.length; i++) {
-        const ci = res.claim[i];
-        if (ci < 0) continue;
-        reserved.add(cells[ci]);   // also the disjointness set — a claimed cell is spoken for
-      }
+      if (!reserved) reserved = new Set();
+      const match = claimRegion(cfg, bm, placements, row, col, maxRow, reserved);
       if (cfg.region.hard) {
-        hard += weight * res.met * ITEM_W;
-        hard -= weight * ITEM_MISS_W * Math.min(res.dist, ITEM_MISS_CAP);
-        hard -= weight * ITEM_MISS_W * Math.max(0, wants.length - cells.length) * 2;  // no room at all
+        hard += weight * match.met * ITEM_W;
+        hard -= weight * ITEM_MISS_W * (Math.min(match.dist, ITEM_MISS_CAP) + match.missing * 2);
       } else {
-        for (let i = 0; i < wants.length; i++) {
-          const ci = res.claim[i];
-          soft += weight * tryUnit(ci >= 0 ? vals[ci] : -1, wants[i] || 1);
-        }
+        for (let i = 0; i < cfg.region.entities.length; i++)
+          soft += weight * tryUnit(match.values[i] ?? -1, cfg.region.entities[i].value || 1);
       }
     }
     // keepClear regions score nothing at all — they are pure legality.
@@ -596,19 +593,57 @@ function itemScore(bm, placements, maxRow) {
   return itemEvaluate(bm, placements, maxRow).score;
 }
 
-// Which free scope cells this item's entities lay claim to. Shared by scoring, the
+// Match held copies to their own cells and reserve empty cells for the remaining
+// entities. Shared by scoring, the
 // breakdown and the grid ghosts, so the picture on screen is the one the solver
 // actually scored rather than a lookalike derived a second time.
 //
 // Returns shared scratch — read it before calling again.
-function claimRegion(cfg, bm, placements, row, col, maxRow, claimedGlobal) {
-  const cells = _rgCells, vals = _rgVals;
-  cells.length = 0; vals.length = 0;
-  for (const k of itemScopeCells(cfg, row, col, maxRow)) {
-    if (placements[k] || (claimedGlobal && claimedGlobal.has(k))) continue;  // disjoint across items
-    cells.push(k); vals.push(bm[k] || 0);
+const regionMatch = { keys: [], values: [], met: 0, dist: 0, missing: 0 };
+
+function claimRegion(cfg, bm, placements, row, col, maxRow, claimed) {
+  const scope = itemScopeCells(cfg, row, col, maxRow);
+  const { entities, ghostWants } = cfg.region;
+  const { keys, values } = regionMatch;
+  _rgCells.length = 0;
+  _rgVals.length = 0;
+  if (ghostWants.length) {
+    for (const key of scope) {
+      if (placements[key] || claimed.has(key)) continue;
+      _rgCells.push(key);
+      _rgVals.push(bm[key] || 0);
+    }
   }
-  return { cells, vals, res: claimGreedy(vals, cfg.region.wants) };
+  const ghosts = claimGreedy(_rgVals, ghostWants);
+  let ghostIndex = 0, met = 0, dist = 0, missing = 0;
+  for (let i = 0; i < entities.length; i++) {
+    const entity = entities[i];
+    let key = null, value = null;
+    if (entity.heldId) {
+      for (const k of scope) {
+        const copy = itemPlan[placements[k]?.tabletId];
+        if (copy?.itemId !== entity.heldId) continue;
+        const level = copy.selfLevel + (bm[k] || 0);
+        if (value === null || level > value) { key = k; value = level; }
+      }
+    } else {
+      const ci = ghosts.claim[ghostIndex++];
+      if (ci >= 0) {
+        key = _rgCells[ci];
+        value = _rgVals[ci];
+        claimed.add(key);
+      }
+    }
+    keys[i] = key;
+    values[i] = value;
+    if (key === null) { missing++; dist += ITEM_MISS_CAP; }
+    else if (value >= entity.value) met++;
+    else dist += entity.value - value;
+  }
+  regionMatch.met = met;
+  regionMatch.dist = dist;
+  regionMatch.missing = missing;
+  return regionMatch;
 }
 
 // Cell -> the name of the thing the user said they'd put there, for the grid to draw
@@ -640,12 +675,9 @@ function itemGhostCells(bm, placements, maxRow) {
     }
 
     if (cfg.region?.kind === 'entities' && cfg.region.entities.length) {
-      const { cells, res } = claimRegion(cfg, bm, placements, row, col, maxRow, claimed);
+      const match = claimRegion(cfg, bm, placements, row, col, maxRow, claimed);
       cfg.region.entities.forEach((e, i) => {
-        const ci = res.claim[i];
-        if (ci < 0) return;
-        claimed.add(cells[ci]);
-        out[cells[ci]] = e.name;
+        if (!e.heldId && match.keys[i]) out[match.keys[i]] = e.name;
       });
     }
   }
@@ -771,6 +803,7 @@ function itemBreakdown(bm, placements, maxRow) {
 
   const ctx = makeBoardCtx(maxRow, placements).rebuild(placements);
   const out = [];
+  const claimed = new Set();
 
   for (const token of itemOrder) {
     const cfg = itemPlan[token];
@@ -821,10 +854,9 @@ function itemBreakdown(bm, placements, maxRow) {
 
     let region = null;
     if (cfg.region?.kind === 'entities') {
-      const ghosts = itemGhostCells(bm, placements, maxRow);
-      const ents = cfg.region.entities.map(e => {
-        const cell = Object.keys(ghosts).find(k => ghosts[k] === e.name) || null;
-        const cv = cell ? (bm[cell] || 0) : null;
+      const match = claimRegion(cfg, bm, placements, row, col, maxRow, claimed);
+      const ents = cfg.region.entities.map((e, i) => {
+        const cell = match.keys[i], cv = match.values[i];
         return { name: e.name, want: e.value, cell, v: cv, met: cv !== null && cv >= e.value };
       });
       region = { kind: 'entities', entities: ents, need: ents.length,

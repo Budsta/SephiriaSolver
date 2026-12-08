@@ -1097,7 +1097,7 @@ function itemProblemText(b) {
     const miss = b.region.entities.filter(e => !e.met);
     if (miss.length)
       return `<b>${b.name}</b>: no room or not enough buff for ` +
-             miss.map(e => `${e.name} (needs ${e.want}${e.v === null ? ', got no slot' : `, slot at ${e.v}`})`).join(', ') + '.';
+             miss.map(e => `${e.name} (needs ${e.want}${e.v === null ? ', none in range' : `, level ${e.v}`})`).join(', ') + '.';
   }
   if (b.region && b.region.kind === 'keepClear' && !b.region.met)
     return `<b>${b.name}</b>: only ${b.region.free} of the ${b.region.need} slots it needs are free of tablets.`;

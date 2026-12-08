@@ -834,7 +834,7 @@ function itemRuleRow(entry, def, idx, rank) {
     hint.className = 'item-hint';
     const n = entry.region.entities.length;
     hint.textContent = n
-      ? `${n} slot${n === 1 ? '' : 's'} kept free of everything and pushed to their values. The rest stays open for tablets.`
+      ? 'Selected items in your build use their own cells here. Each other selection reserves one empty cell.'
       : 'Pick at least one — without it there is nothing for the solver to aim at.';
     sub.appendChild(hint);
   } else if (def.region?.kind === 'neighborBuff') {

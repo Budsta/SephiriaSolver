@@ -156,7 +156,8 @@
         <button class="budget-btn active" id="btn-budget-1000"  onclick="setBudget(1000)"  type="button">Quick<br>1s</button>
         <button class="budget-btn"        id="btn-budget-5000"  onclick="setBudget(5000)"  type="button">Standard<br>5s</button>
         <button class="budget-btn"        id="btn-budget-15000" onclick="setBudget(15000)" type="button">Deep<br>15s</button>
-        <button class="budget-btn"        id="btn-budget-30000" onclick="setBudget(30000)" type="button">Max<br>30s</button>
+        <button class="budget-btn"        id="btn-budget-30000" onclick="setBudget(30000)" type="button">Extended<br>30s</button>
+        <button class="budget-btn"        id="btn-budget-60000" onclick="setBudget(60000)" type="button">Max<br>60s</button>
       </div>
       <div class="budget-hint">Longer searches find better layouts, not just more of them. Large grids may overshoot slightly — the budget is checked between attempts.</div>
       <button class="solve-btn" id="solve-btn" onclick="runSolver()">◆ Solve ◆</button>
@@ -182,12 +183,12 @@
 <div class="tooltip" id="tooltip"></div>
 
 <script src="js/state.js"></script>
-<script src="js/engine.js"></script>
-<script src="js/items.js?v=2"></script>
-<script src="js/solver.js"></script>
-<script src="js/ui.js?v=3"></script>
+<script src="js/engine.js?v=2"></script>
+<script src="js/items.js?v=3"></script>
+<script src="js/solver.js?v=2"></script>
+<script src="js/ui.js?v=4"></script>
 <script src="js/merge.js?v=2"></script>
-<script src="js/rules.js?v=4"></script>
+<script src="js/rules.js?v=5"></script>
 <script src="js/results.js"></script>
 <script src="js/about.js"></script>
 <script src="js/persistence.js"></script>

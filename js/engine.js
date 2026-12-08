@@ -289,7 +289,7 @@ function itemAllowedAt(cfg, col, row, maxRow, ctx) {
   // Same argument for a scope too small to hold what the item reserves: a Telescope
   // in a corner has three neighbours and can never host five planets. Purely
   // geometric — no occupancy — so baseLegalCells stays precomputable per solve.
-  const need = itemNeed(cfg);
+  const need = cfg.region?.kind === 'entities' ? cfg.region.entities.length : itemNeed(cfg);
   if (need && itemScopeCells(cfg, row, col, maxRow).length < need) return false;
 
   if (!cfg.posClass) return true;

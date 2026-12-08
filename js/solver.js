@@ -710,9 +710,8 @@ function validateItems(list = solverItems) {
     const legal = legalCellsFor(cfg, maxRow);
     if (!legal.length) {
       const where = cfg.posClass ? POS_CLASS_LABEL[cfg.posClass] || 'that position' : 'the grid';
-      const need  = itemNeed(cfg);
-      if (need && cfg.region?.kind === 'entities')
-        return `${cfg.name} has nowhere to go — it needs ${need} free slot(s) around it and no position on this grid offers that many. Pick fewer, or expand the grid.`;
+      if (cfg.region?.kind === 'entities')
+        return `${cfg.name} has nowhere to go — it needs ${cfg.region.entities.length} slot(s) in range and no position on this grid offers that many. Pick fewer, or expand the grid.`;
       return cfg.pins.length
         ? `${cfg.name} has nowhere to go — it needs ${where} with every neighbour it buffs still on the grid. Expand the grid or free up a marked slot.`
         : `${cfg.name} has nowhere to go — it needs ${where}, and your grid has none free.`;
