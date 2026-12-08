@@ -38,7 +38,7 @@ async function loadItemCatalogue() {
       }
     }
   }
-  return { ...base, items: [...byId.values()] };
+  return { ...base, groups: folders, items: [...byId.values()] };
 }
 
 async function bootstrap() {

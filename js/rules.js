@@ -101,11 +101,26 @@ function openRulesDialog() {
   search.type = 'search';
   search.placeholder = 'Search by item name or tag';
   search.setAttribute('aria-label', search.placeholder);
-  search.addEventListener('input', () => renderItemPicker(search.value));
+  search.addEventListener('input', renderItemPicker);
+  const toolbar = document.createElement('div');
+  toolbar.className = 'item-picker-toolbar';
+  const filters = buildItemFilters();
+  const cog = document.createElement('button');
+  cog.type = 'button';
+  cog.className = 'item-filter-cog';
+  cog.title = 'Filter items';
+  cog.setAttribute('aria-label', cog.title);
+  cog.setAttribute('aria-controls', filters.id);
+  cog.setAttribute('aria-expanded', 'false');
+  cog.addEventListener('click', () => {
+    filters.hidden = !filters.hidden;
+    cog.setAttribute('aria-expanded', String(!filters.hidden));
+  });
+  toolbar.append(search, cog);
   const results = document.createElement('div');
   results.id = 'item-picker-results';
   results.className = 'item-picker-grid';
-  picker.append(search, results);
+  picker.append(toolbar, filters, results);
   body.appendChild(picker);
 
   dialog.appendChild(body);
@@ -412,6 +427,49 @@ function cloneItemEntry(e) {
 
 const PHASE_ICONS = ['Sturdy', 'Ember', 'Glacier', 'Magitech'];
 
+function buildItemFilters() {
+  const panel = document.createElement('div');
+  panel.id = 'item-filter-panel';
+  panel.hidden = true;
+  const tags = ['None', 'Sturdy', 'Shadow', 'Glacier', 'Lake', 'Wind Song', 'Mystic',
+    'Magitech', 'Frost Relic', 'Planet', 'Precision', 'Companion', 'Ember', 'Storm Cloud',
+    'Elemental', 'Guardian', 'Negotiation', 'Curse', 'Academy', 'Alchemy', 'Solar Blade'];
+  const groups = { rarity: ['Common', 'Advanced', 'Rare', 'Legendary', 'Bond', 'Favorites'], tag: tags };
+  for (const [kind, labels] of Object.entries(groups)) {
+    const row = document.createElement('div');
+    row.className = 'item-filter-row';
+    row.setAttribute('role', 'group');
+    row.setAttribute('aria-label', kind === 'tag' ? 'Item tag' : 'Item rarity');
+    for (const label of labels) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.value = label;
+      button.className = 'item-filter-option';
+      button.dataset.kind = kind;
+      button.setAttribute('aria-pressed', 'false');
+      button.disabled = kind === 'tag'
+        ? label !== 'None' && !ITEMS_DATA.groups.includes(label)
+        : label !== 'Bond';
+      if (kind === 'tag' && label !== 'None') {
+        const icon = document.createElement('img');
+        icon.src = `Guides/Assets/ComboIcons/${encodeURIComponent(label)}.png`;
+        icon.alt = '';
+        button.appendChild(icon);
+      }
+      button.append(label);
+      button.addEventListener('click', () => {
+        const previous = row.querySelector('[aria-pressed="true"]');
+        if (previous) previous.setAttribute('aria-pressed', 'false');
+        if (previous !== button) button.setAttribute('aria-pressed', 'true');
+        renderItemPicker();
+      });
+      row.appendChild(button);
+    }
+    panel.appendChild(row);
+  }
+  return panel;
+}
+
 function toggleItemPicker() {
   const picker = document.getElementById('item-picker');
   if (!picker) return;
@@ -423,13 +481,20 @@ function toggleItemPicker() {
   search.focus();
 }
 
-function renderItemPicker(query = '') {
+function renderItemPicker() {
   const picker = document.getElementById('item-picker-results');
   if (!picker || !ITEMS_DATA) return;
   picker.innerHTML = '';
+  const panel = document.getElementById('item-filter-panel');
+  const bond = panel.querySelector('[data-kind="rarity"][aria-pressed="true"]');
+  const tag = panel.querySelector('[data-kind="tag"][aria-pressed="true"]')?.value;
+  const query = document.getElementById('item-picker-search').value;
   const terms = query.toLowerCase().split(/\s+/).filter(Boolean);
   for (const def of ITEMS_DATA.items) {
-    const text = [def.name, ...(def.tags || [])].join(' ').toLowerCase();
+    const tags = def.tags || [];
+    if (bond && tags.length !== 2) continue;
+    if (tag === 'None' ? tags.length > 0 : tag && !tags.includes(tag)) continue;
+    const text = [def.name, ...tags].join(' ').toLowerCase();
     if (!terms.every(term => text.includes(term))) continue;
 
     const cell = document.createElement('div');

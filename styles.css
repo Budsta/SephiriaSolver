@@ -650,7 +650,7 @@ body {
   display: flex;
   flex-direction: column;
   width: clamp(520px, 62vw, 780px);
-  max-height: 84vh;
+  height: 84vh;
   overflow: hidden;
   box-shadow: 0 8px 40px rgba(0,0,0,0.6);
 }
@@ -790,7 +790,42 @@ body {
 
 /* Picker — same tile language as the tablet picker, with the bracket value in the
    badge slot the tablet id occupies there. */
-#item-picker-search { margin-top: 8px; }
+.item-picker-toolbar { display: flex; align-items: stretch; gap: 5px; margin-top: 8px; }
+.item-picker-toolbar input { min-width: 0; flex: 1; }
+.item-filter-cog, .item-filter-option {
+  cursor: pointer;
+  border: 1px solid var(--border);
+  background: var(--bg2);
+  color: var(--text);
+}
+.item-filter-cog {
+  width: 33px;
+  min-height: 26px;
+  background: var(--bg2) url('assets/item-filter-cog.png') center / 25px auto no-repeat;
+  image-rendering: pixelated;
+}
+.item-filter-cog[aria-expanded="true"] { border-color: var(--gold); }
+#item-filter-panel { margin-top: 5px; padding: 8px; background: #222034; }
+.item-filter-row { display: flex; flex-wrap: wrap; gap: 5px; }
+.item-filter-row + .item-filter-row { margin-top: 8px; }
+.item-filter-option {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 3px 6px;
+  background: #3b3949;
+  font: inherit;
+}
+.item-filter-option img { width: 15px; height: 15px; object-fit: contain; image-rendering: pixelated; }
+.item-filter-option[value="Common"] { background: #666; }
+.item-filter-option[value="Advanced"] { background: #49688e; }
+.item-filter-option[value="Rare"] { background: #a96820; }
+.item-filter-option[value="Legendary"] { background: #b84449; }
+.item-filter-option[value="Bond"] { background: #08744c; }
+.item-filter-option[value="Favorites"] { background: #9152a5; }
+.item-filter-option:disabled { opacity: .38; cursor: default; }
+.item-filter-option[aria-pressed="true"] { border-color: var(--gold); box-shadow: inset 0 0 0 1px var(--gold); }
+.item-filter-option:focus-visible, .item-filter-cog:focus-visible { outline: 2px solid var(--gold); }
 .item-picker-empty { grid-column: 1 / -1; }
 .item-picker-grid {
   display: grid;
