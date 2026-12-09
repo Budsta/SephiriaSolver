@@ -3,10 +3,11 @@
     {
       "id": "electro_chakram",
       "name": "Electro Chakram",
+      "rarity": "Advanced",
       "tags": [
         "Magitech"
       ],
-      "sprite": "sprites/electro-chakram.png",
+      "sprite": "journal/electro-chakram.png",
       "card": "cards/electro-chakram.png",
       "value": 4
     },
@@ -24,10 +25,11 @@
     {
       "id": "thunders_earring",
       "name": "Thunder's Earring",
+      "rarity": "Advanced",
       "tags": [
         "Magitech"
       ],
-      "sprite": "sprites/thunders-earring.png",
+      "sprite": "journal/thunders-earring.png",
       "card": "cards/thunders-earring.png",
       "value": 5
     },
@@ -66,10 +68,11 @@
     {
       "id": "lightning_boomerang",
       "name": "Lightning Boomerang",
+      "rarity": "Advanced",
       "tags": [
         "Magitech"
       ],
-      "sprite": "sprites/lightning-boomerang.png",
+      "sprite": "journal/lightning-boomerang.png",
       "card": "cards/lightning-boomerang.png",
       "value": 4
     },
@@ -86,11 +89,12 @@
     {
       "id": "ahmads_spirit_powder",
       "name": "Ahmad's Spirit Powder",
+      "rarity": "Advanced",
       "tags": [
         "Companion",
         "Magitech"
       ],
-      "sprite": "sprites/ahmads-spirit-powder.png",
+      "sprite": "journal/ahmads-spirit-powder.png",
       "card": "cards/ahmads-spirit-powder.png",
       "value": 4
     },
@@ -107,10 +111,11 @@
     {
       "id": "firefly",
       "name": "Firefly",
+      "rarity": "Advanced",
       "tags": [
         "Magitech"
       ],
-      "sprite": "sprites/firefly.png",
+      "sprite": "journal/firefly.png",
       "card": "cards/firefly.png",
       "value": 2
     },

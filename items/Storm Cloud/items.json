@@ -3,10 +3,11 @@
     {
       "id": "cloud_bottle",
       "name": "Cloud Bottle",
+      "rarity": "Advanced",
       "tags": [
         "Storm Cloud"
       ],
-      "sprite": "sprites/cloud-bottle.png",
+      "sprite": "journal/cloud-bottle.png",
       "card": "cards/cloud-bottle.png",
       "value": 5
     },
@@ -35,41 +36,45 @@
     {
       "id": "sapote_fruit",
       "name": "Sapote Fruit",
+      "rarity": "Advanced",
       "tags": [
         "Storm Cloud"
       ],
-      "sprite": "sprites/sapote-fruit.png",
+      "sprite": "journal/sapote-fruit.png",
       "card": "cards/sapote-fruit.png",
       "value": 3
     },
     {
       "id": "sharp_acorn",
       "name": "Sharp Acorn",
+      "rarity": "Advanced",
       "tags": [
         "Storm Cloud"
       ],
-      "sprite": "sprites/sharp-acorn.png",
+      "sprite": "journal/sharp-acorn.png",
       "card": "cards/sharp-acorn.png",
       "value": 3
     },
     {
       "id": "mini_ballista",
       "name": "Mini Ballista",
+      "rarity": "Advanced",
       "tags": [
         "Companion",
         "Storm Cloud"
       ],
-      "sprite": "sprites/mini-ballista.png",
+      "sprite": "journal/mini-ballista.png",
       "card": "cards/mini-ballista.png",
       "value": 4
     },
     {
       "id": "leaf_bird_leather",
       "name": "Leaf Bird Leather",
+      "rarity": "Advanced",
       "tags": [
         "Storm Cloud"
       ],
-      "sprite": "sprites/leaf-bird-leather.png",
+      "sprite": "journal/leaf-bird-leather.png",
       "card": "cards/leaf-bird-leather.png",
       "value": 3
     },
@@ -161,10 +166,11 @@
     {
       "id": "cloud_seed_arrowhead",
       "name": "Cloud Seed Arrowhead",
+      "rarity": "Advanced",
       "tags": [
         "Storm Cloud"
       ],
-      "sprite": "sprites/cloud-seed-arrowhead.png",
+      "sprite": "journal/cloud-seed-arrowhead.png",
       "card": "cards/cloud-seed-arrowhead.png",
       "value": 5
     }

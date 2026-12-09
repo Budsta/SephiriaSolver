@@ -24,20 +24,22 @@
     {
       "id": "rays_star_fragment",
       "name": "Ray's Star Fragment",
+      "rarity": "Advanced",
       "tags": [
         "Academy"
       ],
-      "sprite": "sprites/rays-star-fragment.png",
+      "sprite": "journal/rays-star-fragment.png",
       "card": "cards/rays-star-fragment.png",
       "value": 3
     },
     {
       "id": "mouse_mages_pendant",
       "name": "Mouse Mage's Pendant",
+      "rarity": "Advanced",
       "tags": [
         "Academy"
       ],
-      "sprite": "sprites/mouse-mages-pendant.png",
+      "sprite": "journal/mouse-mages-pendant.png",
       "card": "cards/mouse-mages-pendant.png",
       "value": 1
     },
@@ -54,10 +56,11 @@
     {
       "id": "crabapple_fruit",
       "name": "Crabapple Fruit",
+      "rarity": "Advanced",
       "tags": [
         "Academy"
       ],
-      "sprite": "sprites/crabapple-fruit.png",
+      "sprite": "journal/crabapple-fruit.png",
       "card": "cards/crabapple-fruit.png",
       "value": 2
     },
@@ -94,10 +97,11 @@
     {
       "id": "pearl_dust",
       "name": "Pearl Dust",
+      "rarity": "Advanced",
       "tags": [
         "Academy"
       ],
-      "sprite": "sprites/pearl-dust.png",
+      "sprite": "journal/pearl-dust.png",
       "card": "cards/pearl-dust.png",
       "value": 2
     },
@@ -190,10 +194,11 @@
     {
       "id": "orb_of_yearning",
       "name": "Orb of Yearning",
+      "rarity": "Advanced",
       "tags": [
         "Academy"
       ],
-      "sprite": "sprites/orb-of-yearning.png",
+      "sprite": "journal/orb-of-yearning.png",
       "card": "cards/orb-of-yearning.png",
       "value": 3
     }

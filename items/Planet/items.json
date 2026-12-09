@@ -3,40 +3,44 @@
     {
       "id": "blue_planet",
       "name": "Blue Planet",
+      "rarity": "Advanced",
       "tags": [
         "Planet"
       ],
-      "sprite": "sprites/blue-planet.png",
+      "sprite": "journal/blue-planet.png",
       "card": "cards/blue-planet.png",
       "value": 5
     },
     {
       "id": "yellow_planet",
       "name": "Yellow Planet",
+      "rarity": "Advanced",
       "tags": [
         "Planet"
       ],
-      "sprite": "sprites/yellow-planet.png",
+      "sprite": "journal/yellow-planet.png",
       "card": "cards/yellow-planet.png",
       "value": 6
     },
     {
       "id": "red_planet",
       "name": "Red Planet",
+      "rarity": "Advanced",
       "tags": [
         "Planet"
       ],
-      "sprite": "sprites/red-planet.png",
+      "sprite": "journal/red-planet.png",
       "card": "cards/red-planet.png",
       "value": 6
     },
     {
       "id": "sky_blue_planet",
       "name": "Sky Blue Planet",
+      "rarity": "Advanced",
       "tags": [
         "Planet"
       ],
-      "sprite": "sprites/sky-blue-planet.png",
+      "sprite": "journal/sky-blue-planet.png",
       "card": "cards/sky-blue-planet.png",
       "value": 5
     },

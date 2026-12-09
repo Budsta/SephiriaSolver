@@ -3,20 +3,22 @@
     {
       "id": "scabbard_of_exorcism",
       "name": "Scabbard of Exorcism",
+      "rarity": "Advanced",
       "tags": [
         "Frost Relic"
       ],
-      "sprite": "sprites/scabbard-of-exorcism.png",
+      "sprite": "journal/scabbard-of-exorcism.png",
       "card": "cards/scabbard-of-exorcism.png",
       "value": 6
     },
     {
       "id": "tiny_magic_conch",
       "name": "Tiny Magic Conch",
+      "rarity": "Advanced",
       "tags": [
         "Frost Relic"
       ],
-      "sprite": "sprites/tiny-magic-conch.png",
+      "sprite": "journal/tiny-magic-conch.png",
       "card": "cards/tiny-magic-conch.png",
       "value": 2
     },
@@ -33,10 +35,11 @@
     {
       "id": "blizzard_hammer",
       "name": "Blizzard Hammer",
+      "rarity": "Advanced",
       "tags": [
         "Frost Relic"
       ],
-      "sprite": "sprites/blizzard-hammer.png",
+      "sprite": "journal/blizzard-hammer.png",
       "card": "cards/blizzard-hammer.png",
       "value": 5
     },
@@ -53,10 +56,11 @@
     {
       "id": "ice_star",
       "name": "Ice Star",
+      "rarity": "Advanced",
       "tags": [
         "Frost Relic"
       ],
-      "sprite": "sprites/ice-star.png",
+      "sprite": "journal/ice-star.png",
       "card": "cards/ice-star.png",
       "value": 5
     },

@@ -3,16 +3,18 @@
     {
       "id": "cold_lock",
       "name": "Cold Lock",
+      "rarity": "Advanced",
       "tags": [],
-      "sprite": "sprites/cold-lock.png",
+      "sprite": "journal/cold-lock.png",
       "card": "cards/cold-lock.png",
       "value": 4
     },
     {
       "id": "chalcedony_key",
       "name": "Chalcedony Key",
+      "rarity": "Advanced",
       "tags": [],
-      "sprite": "sprites/chalcedony-key.png",
+      "sprite": "journal/chalcedony-key.png",
       "card": "cards/chalcedony-key.png",
       "value": 3
     },
@@ -44,16 +46,18 @@
     {
       "id": "whirlwind_stone",
       "name": "Whirlwind Stone",
+      "rarity": "Advanced",
       "tags": [],
-      "sprite": "sprites/whirlwind-stone.png",
+      "sprite": "journal/whirlwind-stone.png",
       "card": "cards/whirlwind-stone.png",
       "value": 3
     },
     {
       "id": "white_paper",
       "name": "White Paper",
+      "rarity": "Advanced",
       "tags": [],
-      "sprite": "sprites/white-paper.png",
+      "sprite": "journal/white-paper.png",
       "card": "cards/white-paper.png",
       "value": 1
     },

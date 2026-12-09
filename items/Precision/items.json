@@ -77,10 +77,11 @@
     {
       "id": "balisong",
       "name": "Balisong",
+      "rarity": "Advanced",
       "tags": [
         "Precision"
       ],
-      "sprite": "sprites/balisong.png",
+      "sprite": "journal/balisong.png",
       "card": "cards/balisong.png",
       "value": 3
     },
@@ -97,20 +98,22 @@
     {
       "id": "kaleidoscope",
       "name": "Kaleidoscope",
+      "rarity": "Advanced",
       "tags": [
         "Precision"
       ],
-      "sprite": "sprites/kaleidoscope.png",
+      "sprite": "journal/kaleidoscope.png",
       "card": "cards/kaleidoscope.png",
       "value": 4
     },
     {
       "id": "kunai",
       "name": "Kunai",
+      "rarity": "Advanced",
       "tags": [
         "Precision"
       ],
-      "sprite": "sprites/kunai.png",
+      "sprite": "journal/kunai.png",
       "card": "cards/kunai.png",
       "value": 2
     },
@@ -200,10 +203,11 @@
     {
       "id": "sharp_eye",
       "name": "Sharp Eye",
+      "rarity": "Advanced",
       "tags": [
         "Precision"
       ],
-      "sprite": "sprites/sharp-eye.png",
+      "sprite": "journal/sharp-eye.png",
       "card": "cards/sharp-eye.png",
       "value": 2
     }

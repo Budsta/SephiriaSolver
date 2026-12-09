@@ -14,21 +14,23 @@
     {
       "id": "golden_handbell",
       "name": "Golden Handbell",
+      "rarity": "Advanced",
       "tags": [
         "Companion"
       ],
-      "sprite": "sprites/golden-handbell.png",
+      "sprite": "journal/golden-handbell.png",
       "card": "cards/golden-handbell.png",
       "value": 4
     },
     {
       "id": "mini_ballista",
       "name": "Mini Ballista",
+      "rarity": "Advanced",
       "tags": [
         "Companion",
         "Storm Cloud"
       ],
-      "sprite": "sprites/mini-ballista.png",
+      "sprite": "journal/mini-ballista.png",
       "card": "cards/mini-ballista.png",
       "value": 4
     },
@@ -65,32 +67,35 @@
     {
       "id": "ahmads_spirit_powder",
       "name": "Ahmad's Spirit Powder",
+      "rarity": "Advanced",
       "tags": [
         "Companion",
         "Magitech"
       ],
-      "sprite": "sprites/ahmads-spirit-powder.png",
+      "sprite": "journal/ahmads-spirit-powder.png",
       "card": "cards/ahmads-spirit-powder.png",
       "value": 4
     },
     {
       "id": "devotion_insignia",
       "name": "Devotion Insignia",
+      "rarity": "Advanced",
       "tags": [
         "Companion"
       ],
-      "sprite": "sprites/devotion-insignia.png",
+      "sprite": "journal/devotion-insignia.png",
       "card": "cards/devotion-insignia.png",
       "value": 3
     },
     {
       "id": "teros_spirit_powder",
       "name": "Tero's Spirit Powder",
+      "rarity": "Advanced",
       "tags": [
         "Companion",
         "Ember"
       ],
-      "sprite": "sprites/teros-spirit-powder.png",
+      "sprite": "journal/teros-spirit-powder.png",
       "card": "cards/teros-spirit-powder.png",
       "value": 5
     },
@@ -108,11 +113,12 @@
     {
       "id": "heitas_spirit_powder",
       "name": "Heita's Spirit Powder",
+      "rarity": "Advanced",
       "tags": [
         "Companion",
         "Glacier"
       ],
-      "sprite": "sprites/heitas-spirit-powder.png",
+      "sprite": "journal/heitas-spirit-powder.png",
       "card": "cards/heitas-spirit-powder.png",
       "value": 4
     },

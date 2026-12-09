@@ -14,10 +14,11 @@
     {
       "id": "amber",
       "name": "Amber",
+      "rarity": "Advanced",
       "tags": [
         "Mystic"
       ],
-      "sprite": "sprites/amber.png",
+      "sprite": "journal/amber.png",
       "card": "cards/amber.png",
       "value": 3
     },
@@ -44,10 +45,11 @@
     {
       "id": "white_cape",
       "name": "White Cape",
+      "rarity": "Advanced",
       "tags": [
         "Mystic"
       ],
-      "sprite": "sprites/white-cape.png",
+      "sprite": "journal/white-cape.png",
       "card": "cards/white-cape.png",
       "value": 5
     },
@@ -74,10 +76,11 @@
     {
       "id": "great_blessing",
       "name": "Great Blessing",
+      "rarity": "Advanced",
       "tags": [
         "Mystic"
       ],
-      "sprite": "sprites/great-blessing.png",
+      "sprite": "journal/great-blessing.png",
       "card": "cards/great-blessing.png",
       "value": 2
     },

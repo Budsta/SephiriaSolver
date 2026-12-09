@@ -33,10 +33,11 @@
     {
       "id": "spiny_shell",
       "name": "Spiny Shell",
+      "rarity": "Advanced",
       "tags": [
         "Guardian"
       ],
-      "sprite": "sprites/spiny-shell.png",
+      "sprite": "journal/spiny-shell.png",
       "card": "cards/spiny-shell.png",
       "value": 2
     },
@@ -65,20 +66,22 @@
     {
       "id": "shield_earrings",
       "name": "Shield Earrings",
+      "rarity": "Advanced",
       "tags": [
         "Guardian"
       ],
-      "sprite": "sprites/shield-earrings.png",
+      "sprite": "journal/shield-earrings.png",
       "card": "cards/shield-earrings.png",
       "value": 3
     },
     {
       "id": "broken_mirror",
       "name": "Broken Mirror",
+      "rarity": "Advanced",
       "tags": [
         "Guardian"
       ],
-      "sprite": "sprites/broken-mirror.png",
+      "sprite": "journal/broken-mirror.png",
       "card": "cards/broken-mirror.png",
       "value": 1
     },

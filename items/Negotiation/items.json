@@ -25,10 +25,11 @@
     {
       "id": "lucky_medal",
       "name": "Lucky Medal",
+      "rarity": "Advanced",
       "tags": [
         "Negotiation"
       ],
-      "sprite": "sprites/lucky-medal.png",
+      "sprite": "journal/lucky-medal.png",
       "card": "cards/lucky-medal.png",
       "value": 2
     }

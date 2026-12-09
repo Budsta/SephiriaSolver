@@ -35,10 +35,11 @@
     {
       "id": "meteorite_mirror",
       "name": "Meteorite Mirror",
+      "rarity": "Advanced",
       "tags": [
         "Solar Blade"
       ],
-      "sprite": "sprites/meteorite-mirror.png",
+      "sprite": "journal/meteorite-mirror.png",
       "card": "cards/meteorite-mirror.png",
       "value": 3
     },
@@ -56,10 +57,11 @@
     {
       "id": "ancient_anvil",
       "name": "Ancient Anvil",
+      "rarity": "Advanced",
       "tags": [
         "Solar Blade"
       ],
-      "sprite": "sprites/ancient-anvil.png",
+      "sprite": "journal/ancient-anvil.png",
       "card": "cards/ancient-anvil.png",
       "value": 3
     },
@@ -87,20 +89,22 @@
     {
       "id": "solis_parvo",
       "name": "Solis Parvo",
+      "rarity": "Advanced",
       "tags": [
         "Solar Blade"
       ],
-      "sprite": "sprites/solis-parvo.png",
+      "sprite": "journal/solis-parvo.png",
       "card": "cards/solis-parvo.png",
       "value": 4
     },
     {
       "id": "solis_decussa",
       "name": "Solis Decussa",
+      "rarity": "Advanced",
       "tags": [
         "Solar Blade"
       ],
-      "sprite": "sprites/solis-decussa.png",
+      "sprite": "journal/solis-decussa.png",
       "card": "cards/solis-decussa.png",
       "value": 3
     },
@@ -117,10 +121,11 @@
     {
       "id": "meteorite_pauldrons",
       "name": "Meteorite Pauldrons",
+      "rarity": "Advanced",
       "tags": [
         "Solar Blade"
       ],
-      "sprite": "sprites/meteorite-pauldrons.png",
+      "sprite": "journal/meteorite-pauldrons.png",
       "card": "cards/meteorite-pauldrons.png",
       "value": 4
     },

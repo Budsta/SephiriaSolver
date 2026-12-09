@@ -3,30 +3,33 @@
     {
       "id": "neutralizer_noir",
       "name": "Neutralizer Noir",
+      "rarity": "Advanced",
       "tags": [
         "Curse"
       ],
-      "sprite": "sprites/neutralizer-noir.png",
+      "sprite": "journal/neutralizer-noir.png",
       "card": "cards/neutralizer-noir.png",
       "value": 3
     },
     {
       "id": "green_ink_bottle",
       "name": "Green Ink Bottle",
+      "rarity": "Advanced",
       "tags": [
         "Curse"
       ],
-      "sprite": "sprites/green-ink-bottle.png",
+      "sprite": "journal/green-ink-bottle.png",
       "card": "cards/green-ink-bottle.png",
       "value": 3
     },
     {
       "id": "scrap_of_red_cloth",
       "name": "Scrap of Red Cloth",
+      "rarity": "Advanced",
       "tags": [
         "Curse"
       ],
-      "sprite": "sprites/scrap-of-red-cloth.png",
+      "sprite": "journal/scrap-of-red-cloth.png",
       "card": "cards/scrap-of-red-cloth.png",
       "value": 3
     },

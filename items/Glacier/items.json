@@ -46,10 +46,11 @@
     {
       "id": "echo_of_the_glacier",
       "name": "Echo of the Glacier",
+      "rarity": "Advanced",
       "tags": [
         "Glacier"
       ],
-      "sprite": "sprites/echo-of-the-glacier.png",
+      "sprite": "journal/echo-of-the-glacier.png",
       "card": "cards/echo-of-the-glacier.png",
       "value": 3
     },
@@ -66,10 +67,11 @@
     {
       "id": "frost_dagger",
       "name": "Frost Dagger",
+      "rarity": "Advanced",
       "tags": [
         "Glacier"
       ],
-      "sprite": "sprites/frost-dagger.png",
+      "sprite": "journal/frost-dagger.png",
       "card": "cards/frost-dagger.png",
       "value": 4
     },
@@ -107,11 +109,12 @@
     {
       "id": "heitas_spirit_powder",
       "name": "Heita's Spirit Powder",
+      "rarity": "Advanced",
       "tags": [
         "Companion",
         "Glacier"
       ],
-      "sprite": "sprites/heitas-spirit-powder.png",
+      "sprite": "journal/heitas-spirit-powder.png",
       "card": "cards/heitas-spirit-powder.png",
       "value": 4
     },

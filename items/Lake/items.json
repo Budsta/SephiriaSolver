@@ -65,11 +65,12 @@
     {
       "id": "captivating_lure",
       "name": "Captivating Lure",
+      "rarity": "Advanced",
       "tags": [
         "Lake",
         "Elemental"
       ],
-      "sprite": "sprites/captivating-lure.png",
+      "sprite": "journal/captivating-lure.png",
       "card": "cards/captivating-lure.png",
       "value": 2
     },
@@ -97,10 +98,11 @@
     {
       "id": "star_aquamarine",
       "name": "Star Aquamarine",
+      "rarity": "Advanced",
       "tags": [
         "Lake"
       ],
-      "sprite": "sprites/star-aquamarine.png",
+      "sprite": "journal/star-aquamarine.png",
       "card": "cards/star-aquamarine.png",
       "value": 2
     },
@@ -150,30 +152,33 @@
     {
       "id": "blood_of_obrus",
       "name": "Blood of Obrus",
+      "rarity": "Advanced",
       "tags": [
         "Lake"
       ],
-      "sprite": "sprites/blood-of-obrus.png",
+      "sprite": "journal/blood-of-obrus.png",
       "card": "cards/blood-of-obrus.png",
       "value": 3
     },
     {
       "id": "star_ruby",
       "name": "Star Ruby",
+      "rarity": "Advanced",
       "tags": [
         "Lake"
       ],
-      "sprite": "sprites/star-ruby.png",
+      "sprite": "journal/star-ruby.png",
       "card": "cards/star-ruby.png",
       "value": 2
     },
     {
       "id": "water_bag",
       "name": "Water Bag",
+      "rarity": "Advanced",
       "tags": [
         "Lake"
       ],
-      "sprite": "sprites/water-bag.png",
+      "sprite": "journal/water-bag.png",
       "card": "cards/water-bag.png",
       "value": 3
     }

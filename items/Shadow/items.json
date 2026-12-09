@@ -44,21 +44,23 @@
     {
       "id": "cloak_of_verdant_spirit",
       "name": "Cloak of Verdant Spirit",
+      "rarity": "Advanced",
       "tags": [
         "Shadow"
       ],
-      "sprite": "sprites/cloak-of-verdant-spirit.png",
+      "sprite": "journal/cloak-of-verdant-spirit.png",
       "card": "cards/cloak-of-verdant-spirit.png",
       "value": 2
     },
     {
       "id": "pinwheel",
       "name": "Pinwheel",
+      "rarity": "Advanced",
       "tags": [
         "Wind Song",
         "Shadow"
       ],
-      "sprite": "sprites/pinwheel.png",
+      "sprite": "journal/pinwheel.png",
       "card": "cards/pinwheel.png",
       "value": 2
     },
@@ -86,10 +88,11 @@
     {
       "id": "elastic_band",
       "name": "Elastic Band",
+      "rarity": "Advanced",
       "tags": [
         "Shadow"
       ],
-      "sprite": "sprites/elastic-band.png",
+      "sprite": "journal/elastic-band.png",
       "card": "cards/elastic-band.png",
       "value": 2
     },

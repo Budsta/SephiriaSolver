@@ -3,20 +3,22 @@
     {
       "id": "red_snake_eyes",
       "name": "Red Snake Eyes",
+      "rarity": "Advanced",
       "tags": [
         "Ember"
       ],
-      "sprite": "sprites/red-snake-eyes.png",
+      "sprite": "journal/red-snake-eyes.png",
       "card": "cards/red-snake-eyes.png",
       "value": 5
     },
     {
       "id": "oak_tree_coal",
       "name": "Oak Tree Coal",
+      "rarity": "Advanced",
       "tags": [
         "Ember"
       ],
-      "sprite": "sprites/oak-tree-coal.png",
+      "sprite": "journal/oak-tree-coal.png",
       "card": "cards/oak-tree-coal.png",
       "value": 4
     },
@@ -54,10 +56,11 @@
     {
       "id": "flaming_eye_patch",
       "name": "Flaming Eye Patch",
+      "rarity": "Advanced",
       "tags": [
         "Ember"
       ],
-      "sprite": "sprites/flaming-eye-patch.png",
+      "sprite": "journal/flaming-eye-patch.png",
       "card": "cards/flaming-eye-patch.png",
       "value": 2
     },
@@ -74,20 +77,22 @@
     {
       "id": "phoenix_wing",
       "name": "Phoenix Wing",
+      "rarity": "Advanced",
       "tags": [
         "Ember"
       ],
-      "sprite": "sprites/phoenix-wing.png",
+      "sprite": "journal/phoenix-wing.png",
       "card": "cards/phoenix-wing.png",
       "value": 2
     },
     {
       "id": "blacksmiths_tongs",
       "name": "Blacksmith's Tongs",
+      "rarity": "Advanced",
       "tags": [
         "Ember"
       ],
-      "sprite": "sprites/blacksmiths-tongs.png",
+      "sprite": "journal/blacksmiths-tongs.png",
       "card": "cards/blacksmiths-tongs.png",
       "value": 2
     },
@@ -148,11 +153,12 @@
     {
       "id": "teros_spirit_powder",
       "name": "Tero's Spirit Powder",
+      "rarity": "Advanced",
       "tags": [
         "Companion",
         "Ember"
       ],
-      "sprite": "sprites/teros-spirit-powder.png",
+      "sprite": "journal/teros-spirit-powder.png",
       "card": "cards/teros-spirit-powder.png",
       "value": 5
     },
@@ -179,10 +185,11 @@
     {
       "id": "fire_arrow",
       "name": "Fire Arrow",
+      "rarity": "Advanced",
       "tags": [
         "Ember"
       ],
-      "sprite": "sprites/fire-arrow.png",
+      "sprite": "journal/fire-arrow.png",
       "card": "cards/fire-arrow.png",
       "value": 2
     },

@@ -3,10 +3,11 @@
     {
       "id": "wind_sheet_music",
       "name": "Wind Sheet Music",
+      "rarity": "Advanced",
       "tags": [
         "Wind Song"
       ],
-      "sprite": "sprites/wind-sheet-music.png",
+      "sprite": "journal/wind-sheet-music.png",
       "card": "cards/wind-sheet-music.png",
       "value": 4
     },
@@ -45,20 +46,22 @@
     {
       "id": "helenas_model_stairway",
       "name": "Helena's Model Stairway",
+      "rarity": "Advanced",
       "tags": [
         "Wind Song"
       ],
-      "sprite": "sprites/helenas-model-stairway.png",
+      "sprite": "journal/helenas-model-stairway.png",
       "card": "cards/helenas-model-stairway.png",
       "value": 5
     },
     {
       "id": "golden_cloak",
       "name": "Golden Cloak",
+      "rarity": "Advanced",
       "tags": [
         "Wind Song"
       ],
-      "sprite": "sprites/golden-cloak.png",
+      "sprite": "journal/golden-cloak.png",
       "card": "cards/golden-cloak.png",
       "value": 2
     },
@@ -75,41 +78,45 @@
     {
       "id": "silver_bracelet",
       "name": "Silver Bracelet",
+      "rarity": "Advanced",
       "tags": [
         "Wind Song"
       ],
-      "sprite": "sprites/silver-bracelet.png",
+      "sprite": "journal/silver-bracelet.png",
       "card": "cards/silver-bracelet.png",
       "value": 3
     },
     {
       "id": "haste",
       "name": "Haste",
+      "rarity": "Advanced",
       "tags": [
         "Wind Song"
       ],
-      "sprite": "sprites/haste.png",
+      "sprite": "journal/haste.png",
       "card": "cards/haste.png",
       "value": 2
     },
     {
       "id": "pinwheel",
       "name": "Pinwheel",
+      "rarity": "Advanced",
       "tags": [
         "Wind Song",
         "Shadow"
       ],
-      "sprite": "sprites/pinwheel.png",
+      "sprite": "journal/pinwheel.png",
       "card": "cards/pinwheel.png",
       "value": 2
     },
     {
       "id": "pallass_cards",
       "name": "Pallas's Cards",
+      "rarity": "Advanced",
       "tags": [
         "Wind Song"
       ],
-      "sprite": "sprites/pallass-cards.png",
+      "sprite": "journal/pallass-cards.png",
       "card": "cards/pallass-cards.png",
       "value": 4
     },
@@ -200,10 +207,11 @@
     {
       "id": "thorn_bush",
       "name": "Thorn Bush",
+      "rarity": "Advanced",
       "tags": [
         "Wind Song"
       ],
-      "sprite": "sprites/thorn-bush.png",
+      "sprite": "journal/thorn-bush.png",
       "card": "cards/thorn-bush.png",
       "value": 4
     }

@@ -35,30 +35,33 @@
     {
       "id": "warrior_seal",
       "name": "Warrior Seal",
+      "rarity": "Advanced",
       "tags": [
         "Sturdy"
       ],
-      "sprite": "sprites/warrior-seal.png",
+      "sprite": "journal/warrior-seal.png",
       "card": "cards/warrior-seal.png",
       "value": 5
     },
     {
       "id": "radiating_charm",
       "name": "Radiating Charm",
+      "rarity": "Advanced",
       "tags": [
         "Sturdy"
       ],
-      "sprite": "sprites/radiating-charm.png",
+      "sprite": "journal/radiating-charm.png",
       "card": "cards/radiating-charm.png",
       "value": 4
     },
     {
       "id": "riposte_blade_fragment",
       "name": "Riposte Blade Fragment",
+      "rarity": "Advanced",
       "tags": [
         "Sturdy"
       ],
-      "sprite": "sprites/riposte-blade-fragment.png",
+      "sprite": "journal/riposte-blade-fragment.png",
       "card": "cards/riposte-blade-fragment.png",
       "value": 5
     },
@@ -96,60 +99,66 @@
     {
       "id": "discarded_golden_ring",
       "name": "Discarded Golden Ring",
+      "rarity": "Advanced",
       "tags": [
         "Sturdy"
       ],
-      "sprite": "sprites/discarded-golden-ring.png",
+      "sprite": "journal/discarded-golden-ring.png",
       "card": "cards/discarded-golden-ring.png",
       "value": 2
     },
     {
       "id": "faded_shield_crest",
       "name": "Faded Shield Crest",
+      "rarity": "Advanced",
       "tags": [
         "Sturdy"
       ],
-      "sprite": "sprites/faded-shield-crest.png",
+      "sprite": "journal/faded-shield-crest.png",
       "card": "cards/faded-shield-crest.png",
       "value": 2
     },
     {
       "id": "riposte_staff_fragment",
       "name": "Riposte Staff Fragment",
+      "rarity": "Advanced",
       "tags": [
         "Sturdy"
       ],
-      "sprite": "sprites/riposte-staff-fragment.png",
+      "sprite": "journal/riposte-staff-fragment.png",
       "card": "cards/riposte-staff-fragment.png",
       "value": 5
     },
     {
       "id": "counterattack_bracelet",
       "name": "Counterattack Bracelet",
+      "rarity": "Advanced",
       "tags": [
         "Sturdy"
       ],
-      "sprite": "sprites/counterattack-bracelet.png",
+      "sprite": "journal/counterattack-bracelet.png",
       "card": "cards/counterattack-bracelet.png",
       "value": 2
     },
     {
       "id": "amulet_of_courage",
       "name": "Amulet of Courage",
+      "rarity": "Advanced",
       "tags": [
         "Sturdy"
       ],
-      "sprite": "sprites/amulet-of-courage.png",
+      "sprite": "journal/amulet-of-courage.png",
       "card": "cards/amulet-of-courage.png",
       "value": 2
     },
     {
       "id": "thrust_manual",
       "name": "Thrust Manual",
+      "rarity": "Advanced",
       "tags": [
         "Sturdy"
       ],
-      "sprite": "sprites/thrust-manual.png",
+      "sprite": "journal/thrust-manual.png",
       "card": "cards/thrust-manual.png",
       "value": 0
     },
@@ -176,10 +185,11 @@
     {
       "id": "crossbow_quiver",
       "name": "Crossbow Quiver",
+      "rarity": "Advanced",
       "tags": [
         "Sturdy"
       ],
-      "sprite": "sprites/crossbow-quiver.png",
+      "sprite": "journal/crossbow-quiver.png",
       "card": "cards/crossbow-quiver.png",
       "value": 3
     },
@@ -217,10 +227,11 @@
     {
       "id": "rusty_tsuba",
       "name": "Rusty Tsuba",
+      "rarity": "Advanced",
       "tags": [
         "Sturdy"
       ],
-      "sprite": "sprites/rusty-tsuba.png",
+      "sprite": "journal/rusty-tsuba.png",
       "card": "cards/rusty-tsuba.png",
       "value": 2
     },
@@ -248,20 +259,22 @@
     {
       "id": "duelists_epaulette",
       "name": "Duelist's Epaulette",
+      "rarity": "Advanced",
       "tags": [
         "Sturdy"
       ],
-      "sprite": "sprites/duelists-epaulette.png",
+      "sprite": "journal/duelists-epaulette.png",
       "card": "cards/duelists-epaulette.png",
       "value": 0
     },
     {
       "id": "stiff_crank",
       "name": "Stiff Crank",
+      "rarity": "Advanced",
       "tags": [
         "Sturdy"
       ],
-      "sprite": "sprites/stiff-crank.png",
+      "sprite": "journal/stiff-crank.png",
       "card": "cards/stiff-crank.png",
       "value": 1
     },
@@ -278,10 +291,11 @@
     {
       "id": "thorn_charm",
       "name": "Thorn Charm",
+      "rarity": "Advanced",
       "tags": [
         "Sturdy"
       ],
-      "sprite": "sprites/thorn-charm.png",
+      "sprite": "journal/thorn-charm.png",
       "card": "cards/thorn-charm.png",
       "value": 3
     },
@@ -359,10 +373,11 @@
     {
       "id": "glass_hammer",
       "name": "Glass Hammer",
+      "rarity": "Advanced",
       "tags": [
         "Sturdy"
       ],
-      "sprite": "sprites/glass-hammer.png",
+      "sprite": "journal/glass-hammer.png",
       "card": "cards/glass-hammer.png",
       "value": 3
     },

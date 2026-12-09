@@ -34,10 +34,11 @@
     {
       "id": "alchemists_flask",
       "name": "Alchemist's Flask",
+      "rarity": "Advanced",
       "tags": [
         "Alchemy"
       ],
-      "sprite": "sprites/alchemists-flask.png",
+      "sprite": "journal/alchemists-flask.png",
       "card": "cards/alchemists-flask.png",
       "value": 2
     },

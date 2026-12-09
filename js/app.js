@@ -32,6 +32,7 @@ async function loadItemCatalogue() {
       if (existing) {
         // Keep the original solver rules and saved-build ID for overlapping items.
         existing.tags = [...new Set([...(existing.tags || []), ...(item.tags || [])])];
+        if (item.sprite.startsWith('journal/')) existing.spritePath ??= item.spritePath;
         existing.card ??= item.card;
       } else {
         byId.set(item.id, item);
