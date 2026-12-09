@@ -7,7 +7,7 @@
       "tags": [
         "Negotiation"
       ],
-      "sprite": "sprites/kritons-seal.png",
+      "sprite": "journal/kritons-seal.png",
       "card": "cards/kritons-seal.png",
       "value": 2
     },
@@ -18,7 +18,7 @@
       "tags": [
         "Negotiation"
       ],
-      "sprite": "sprites/golden-maple-leaf.png",
+      "sprite": "journal/golden-maple-leaf.png",
       "card": "cards/golden-maple-leaf.png",
       "value": 0
     },

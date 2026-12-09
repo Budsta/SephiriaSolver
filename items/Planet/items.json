@@ -67,7 +67,7 @@
       "tags": [
         "Planet"
       ],
-      "sprite": "sprites/ashen-planet.png",
+      "sprite": "journal/ashen-planet.png",
       "card": "cards/ashen-planet.png",
       "value": 5
     },

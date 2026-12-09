@@ -49,7 +49,7 @@
       "tags": [
         "Solar Blade"
       ],
-      "sprite": "sprites/solis-fracto.png",
+      "sprite": "journal/solis-fracto.png",
       "card": "cards/solis-fracto.png",
       "value": 2
     },
@@ -80,7 +80,7 @@
       "tags": [
         "Solar Blade"
       ],
-      "sprite": "sprites/eternal-furnace.png",
+      "sprite": "journal/eternal-furnace.png",
       "card": "cards/eternal-furnace.png",
       "value": 2
     },

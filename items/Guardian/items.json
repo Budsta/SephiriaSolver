@@ -47,7 +47,7 @@
       "tags": [
         "Guardian"
       ],
-      "sprite": "sprites/cloth-armor.png",
+      "sprite": "journal/cloth-armor.png",
       "card": "cards/cloth-armor.png",
       "value": 1
     },
@@ -58,7 +58,7 @@
       "tags": [
         "Guardian"
       ],
-      "sprite": "sprites/shield.png",
+      "sprite": "journal/shield.png",
       "card": "cards/shield.png",
       "value": 1
     },

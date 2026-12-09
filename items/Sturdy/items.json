@@ -7,7 +7,7 @@
       "tags": [
         "Sturdy"
       ],
-      "sprite": "sprites/charm-of-strength.png",
+      "sprite": "journal/charm-of-strength.png",
       "card": "cards/charm-of-strength.png",
       "value": 3
     },
@@ -18,7 +18,7 @@
       "tags": [
         "Sturdy"
       ],
-      "sprite": "sprites/shield-training-manual.png",
+      "sprite": "journal/shield-training-manual.png",
       "card": "cards/shield-training-manual.png",
       "value": 1
     },
@@ -89,7 +89,7 @@
       "tags": [
         "Sturdy"
       ],
-      "sprite": "sprites/silver-plate.png",
+      "sprite": "journal/silver-plate.png",
       "card": "cards/silver-plate.png",
       "value": 2
     },
@@ -190,7 +190,7 @@
       "tags": [
         "Sturdy"
       ],
-      "sprite": "sprites/begonia-sachet.png",
+      "sprite": "journal/begonia-sachet.png",
       "card": "cards/begonia-sachet.png",
       "value": 1
     },
@@ -241,7 +241,7 @@
       "tags": [
         "Sturdy"
       ],
-      "sprite": "sprites/trainee-duelists-epaulette.png",
+      "sprite": "journal/trainee-duelists-epaulette.png",
       "card": "cards/trainee-duelists-epaulette.png",
       "value": 0
     },

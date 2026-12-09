@@ -7,7 +7,7 @@
       "tags": [
         "Mystic"
       ],
-      "sprite": "sprites/keel-fragment.png",
+      "sprite": "journal/keel-fragment.png",
       "card": "cards/keel-fragment.png",
       "value": 3
     },

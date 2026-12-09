@@ -17,7 +17,7 @@
       "tags": [
         "Magitech"
       ],
-      "sprite": "sprites/lightning-struck-branch.png",
+      "sprite": "journal/lightning-struck-branch.png",
       "card": "cards/lightning-struck-branch.png",
       "value": 2
     },
@@ -38,7 +38,7 @@
       "tags": [
         "Magitech"
       ],
-      "sprite": "sprites/charm-of-lightning.png",
+      "sprite": "journal/charm-of-lightning.png",
       "card": "cards/charm-of-lightning.png",
       "value": 3
     },
@@ -59,7 +59,7 @@
       "tags": [
         "Magitech"
       ],
-      "sprite": "sprites/lightning-bolt.png",
+      "sprite": "journal/lightning-bolt.png",
       "card": "cards/lightning-bolt.png",
       "value": 1
     },

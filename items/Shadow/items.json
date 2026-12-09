@@ -7,7 +7,7 @@
       "tags": [
         "Shadow"
       ],
-      "sprite": "sprites/charm-of-skill.png",
+      "sprite": "journal/charm-of-skill.png",
       "card": "cards/charm-of-skill.png",
       "value": 1
     },
@@ -69,7 +69,7 @@
       "tags": [
         "Shadow"
       ],
-      "sprite": "sprites/smoke-screen.png",
+      "sprite": "journal/smoke-screen.png",
       "card": "cards/smoke-screen.png",
       "value": 0
     },

@@ -7,7 +7,7 @@
       "tags": [
         "Companion"
       ],
-      "sprite": "sprites/simple-contract.png",
+      "sprite": "journal/simple-contract.png",
       "card": "cards/simple-contract.png",
       "value": 4
     },

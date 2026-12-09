@@ -27,7 +27,7 @@
       "tags": [
         "Ember"
       ],
-      "sprite": "sprites/ohia-lehua.png",
+      "sprite": "journal/ohia-lehua.png",
       "card": "cards/ohia-lehua.png",
       "value": 2
     },
@@ -193,7 +193,7 @@
       "tags": [
         "Ember"
       ],
-      "sprite": "sprites/fire-bolt.png",
+      "sprite": "journal/fire-bolt.png",
       "card": "cards/fire-bolt.png",
       "value": 1
     },

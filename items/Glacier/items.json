@@ -7,7 +7,7 @@
       "tags": [
         "Glacier"
       ],
-      "sprite": "sprites/charm-of-intelligence.png",
+      "sprite": "journal/charm-of-intelligence.png",
       "card": "cards/charm-of-intelligence.png",
       "value": 3
     },
@@ -18,7 +18,7 @@
       "tags": [
         "Glacier"
       ],
-      "sprite": "sprites/frostium-ring.png",
+      "sprite": "journal/frostium-ring.png",
       "card": "cards/frostium-ring.png",
       "value": 2
     },
@@ -29,7 +29,7 @@
       "tags": [
         "Glacier"
       ],
-      "sprite": "sprites/snowflake-necklace.png",
+      "sprite": "journal/snowflake-necklace.png",
       "card": "cards/snowflake-necklace.png",
       "value": 2
     },
@@ -90,7 +90,7 @@
       "tags": [
         "Glacier"
       ],
-      "sprite": "sprites/ice-bolt.png",
+      "sprite": "journal/ice-bolt.png",
       "card": "cards/ice-bolt.png",
       "value": 1
     },

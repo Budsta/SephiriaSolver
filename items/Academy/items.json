@@ -17,7 +17,7 @@
       "tags": [
         "Academy"
       ],
-      "sprite": "sprites/mages-coin.png",
+      "sprite": "journal/mages-coin.png",
       "card": "cards/mages-coin.png",
       "value": 2
     },

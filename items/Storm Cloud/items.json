@@ -17,7 +17,7 @@
       "tags": [
         "Storm Cloud"
       ],
-      "sprite": "sprites/model-mast.png",
+      "sprite": "journal/model-mast.png",
       "card": "cards/model-mast.png",
       "value": 2
     },
@@ -28,7 +28,7 @@
       "tags": [
         "Storm Cloud"
       ],
-      "sprite": "sprites/stone-flower.png",
+      "sprite": "journal/stone-flower.png",
       "card": "cards/stone-flower.png",
       "value": 1
     },
@@ -80,7 +80,7 @@
       "tags": [
         "Storm Cloud"
       ],
-      "sprite": "sprites/zappy-custard-pastry.png",
+      "sprite": "journal/zappy-custard-pastry.png",
       "card": "cards/zappy-custard-pastry.png",
       "value": 2
     },

@@ -29,7 +29,7 @@
       "name": "Blessing",
       "rarity": "Common",
       "tags": [],
-      "sprite": "sprites/blessing.png",
+      "sprite": "journal/blessing.png",
       "card": "cards/blessing.png",
       "value": 2
     },

@@ -27,7 +27,7 @@
       "tags": [
         "Lake"
       ],
-      "sprite": "sprites/dried-flower.png",
+      "sprite": "journal/dried-flower.png",
       "card": "cards/dried-flower.png",
       "value": 2
     },
@@ -38,7 +38,7 @@
       "tags": [
         "Lake"
       ],
-      "sprite": "sprites/endodittes-paperweight.png",
+      "sprite": "journal/endodittes-paperweight.png",
       "card": "cards/endodittes-paperweight.png",
       "value": 2
     },
@@ -80,7 +80,7 @@
       "tags": [
         "Lake"
       ],
-      "sprite": "sprites/straw-doll.png",
+      "sprite": "journal/straw-doll.png",
       "card": "cards/straw-doll.png",
       "value": 2
     },

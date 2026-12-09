@@ -7,7 +7,7 @@
       "tags": [
         "Alchemy"
       ],
-      "sprite": "sprites/enhancement-potion-cap.png",
+      "sprite": "journal/enhancement-potion-cap.png",
       "card": "cards/enhancement-potion-cap.png",
       "value": 0
     },

@@ -27,7 +27,7 @@
       "tags": [
         "Wind Song"
       ],
-      "sprite": "sprites/windgrass-scarf.png",
+      "sprite": "journal/windgrass-scarf.png",
       "card": "cards/windgrass-scarf.png",
       "value": 3
     },
@@ -38,7 +38,7 @@
       "tags": [
         "Wind Song"
       ],
-      "sprite": "sprites/compression-bandage.png",
+      "sprite": "journal/compression-bandage.png",
       "card": "cards/compression-bandage.png",
       "value": 2
     },
