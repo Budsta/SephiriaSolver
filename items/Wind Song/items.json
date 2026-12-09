@@ -125,10 +125,11 @@
     {
       "id": "rainbow_feather",
       "name": "Rainbow Feather",
+      "rarity": "Legendary",
       "tags": [
         "Wind Song"
       ],
-      "sprite": "sprites/rainbow-feather.png",
+      "sprite": "journal/rainbow-feather.png",
       "card": "cards/rainbow-feather.png",
       "value": 2
     },
@@ -198,10 +199,11 @@
     {
       "id": "wings",
       "name": "Wings",
+      "rarity": "Legendary",
       "tags": [
         "Wind Song"
       ],
-      "sprite": "sprites/wings.png",
+      "sprite": "journal/wings.png",
       "card": "cards/wings.png",
       "value": 5
     },

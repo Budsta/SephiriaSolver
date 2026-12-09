@@ -69,6 +69,7 @@
     {
       "id": "rylies_pocket_watch",
       "name": "Rylie's Pocket Watch",
+      "rarity": "Legendary",
       "sprite": "Rylie's Pocket Watch",
       "value": 2,
       "posClass": "bottom",
@@ -151,6 +152,7 @@
     {
       "id": "crystal_of_harmony",
       "name": "Crystal of Harmony",
+      "rarity": "Legendary",
       "sprite": "Crystal of Harmony",
       "value": 1,
       "scope": "neighbors8",

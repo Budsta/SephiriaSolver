@@ -58,10 +58,11 @@
     {
       "id": "dark_planet",
       "name": "Dark Planet",
+      "rarity": "Legendary",
       "tags": [
         "Planet"
       ],
-      "sprite": "sprites/dark-planet.png",
+      "sprite": "journal/dark-planet.png",
       "card": "cards/dark-planet.png",
       "value": 4
     },

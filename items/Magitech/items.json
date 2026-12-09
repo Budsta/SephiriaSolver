@@ -47,10 +47,11 @@
     {
       "id": "thunderstorm_tracking_compass",
       "name": "Thunderstorm Tracking Compass",
+      "rarity": "Legendary",
       "tags": [
         "Magitech"
       ],
-      "sprite": "sprites/thunderstorm-tracking-compass.png",
+      "sprite": "journal/thunderstorm-tracking-compass.png",
       "card": "cards/thunderstorm-tracking-compass.png",
       "value": 3
     },
@@ -150,10 +151,11 @@
     {
       "id": "judgment_of_thunder",
       "name": "Judgment of Thunder",
+      "rarity": "Legendary",
       "tags": [
         "Magitech"
       ],
-      "sprite": "sprites/judgment-of-thunder.png",
+      "sprite": "journal/judgment-of-thunder.png",
       "card": "cards/judgment-of-thunder.png",
       "value": 4
     },

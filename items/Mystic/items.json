@@ -58,20 +58,22 @@
     {
       "id": "crystal_of_harmony",
       "name": "Crystal of Harmony",
+      "rarity": "Legendary",
       "tags": [
         "Mystic"
       ],
-      "sprite": "sprites/crystal-of-harmony.png",
+      "sprite": "journal/crystal-of-harmony.png",
       "card": "cards/crystal-of-harmony.png",
       "value": 1
     },
     {
       "id": "cintamani_stone",
       "name": "Cintamani Stone",
+      "rarity": "Legendary",
       "tags": [
         "Mystic"
       ],
-      "sprite": "sprites/cintamani-stone.png",
+      "sprite": "journal/cintamani-stone.png",
       "card": "cards/cintamani-stone.png",
       "value": 0
     },
@@ -111,10 +113,11 @@
     {
       "id": "impact_amplifier",
       "name": "Impact Amplifier",
+      "rarity": "Legendary",
       "tags": [
         "Mystic"
       ],
-      "sprite": "sprites/impact-amplifier.png",
+      "sprite": "journal/impact-amplifier.png",
       "card": "cards/impact-amplifier.png",
       "value": 14
     }

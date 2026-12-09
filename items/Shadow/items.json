@@ -127,10 +127,11 @@
     {
       "id": "six_leaf_clover",
       "name": "Six-leaf Clover",
+      "rarity": "Legendary",
       "tags": [
         "Shadow"
       ],
-      "sprite": "sprites/six-leaf-clover.png",
+      "sprite": "journal/six-leaf-clover.png",
       "card": "cards/six-leaf-clover.png",
       "value": 3
     },

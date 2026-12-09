@@ -91,10 +91,11 @@
     {
       "id": "valters_work_monocle",
       "name": "Valter's Work Monocle",
+      "rarity": "Legendary",
       "tags": [
         "Precision"
       ],
-      "sprite": "sprites/valters-work-monocle.png",
+      "sprite": "journal/valters-work-monocle.png",
       "card": "cards/valters-work-monocle.png",
       "value": 4
     },
@@ -123,10 +124,11 @@
     {
       "id": "scythe_of_berut",
       "name": "Scythe of Berut",
+      "rarity": "Legendary",
       "tags": [
         "Precision"
       ],
-      "sprite": "sprites/scythe-of-berut.png",
+      "sprite": "journal/scythe-of-berut.png",
       "card": "cards/scythe-of-berut.png",
       "value": 3
     },
@@ -194,10 +196,11 @@
     {
       "id": "ebony_scale",
       "name": "Ebony Scale",
+      "rarity": "Legendary",
       "tags": [
         "Precision"
       ],
-      "sprite": "sprites/ebony-scale.png",
+      "sprite": "journal/ebony-scale.png",
       "card": "cards/ebony-scale.png",
       "value": 3
     },

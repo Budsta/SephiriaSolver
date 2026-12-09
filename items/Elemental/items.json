@@ -70,10 +70,11 @@
     {
       "id": "resonance_stone",
       "name": "Resonance Stone",
+      "rarity": "Legendary",
       "tags": [
         "Elemental"
       ],
-      "sprite": "sprites/resonance-stone.png",
+      "sprite": "journal/resonance-stone.png",
       "card": "cards/resonance-stone.png",
       "value": 3
     }

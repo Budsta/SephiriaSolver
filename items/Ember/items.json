@@ -69,10 +69,11 @@
     {
       "id": "magma_bead",
       "name": "Magma Bead",
+      "rarity": "Legendary",
       "tags": [
         "Ember"
       ],
-      "sprite": "sprites/magma-bead.png",
+      "sprite": "journal/magma-bead.png",
       "card": "cards/magma-bead.png",
       "value": 3
     },
@@ -187,10 +188,11 @@
     {
       "id": "meteor_shower",
       "name": "Meteor Shower",
+      "rarity": "Legendary",
       "tags": [
         "Ember"
       ],
-      "sprite": "sprites/meteor-shower.png",
+      "sprite": "journal/meteor-shower.png",
       "card": "cards/meteor-shower.png",
       "value": 3
     },

@@ -14,10 +14,11 @@
     {
       "id": "white_crust_bread",
       "name": "White Crust Bread",
+      "rarity": "Legendary",
       "tags": [
         "Guardian"
       ],
-      "sprite": "sprites/white-crust-bread.png",
+      "sprite": "journal/white-crust-bread.png",
       "card": "cards/white-crust-bread.png",
       "value": 2
     },
@@ -150,10 +151,11 @@
     {
       "id": "beasts_heart",
       "name": "Beast's Heart",
+      "rarity": "Legendary",
       "tags": [
         "Guardian"
       ],
-      "sprite": "sprites/beasts-heart.png",
+      "sprite": "journal/beasts-heart.png",
       "card": "cards/beasts-heart.png",
       "value": 4
     }

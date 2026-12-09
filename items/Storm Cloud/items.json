@@ -92,20 +92,22 @@
     {
       "id": "fretted_clay_tablet",
       "name": "Fretted Clay Tablet",
+      "rarity": "Legendary",
       "tags": [
         "Storm Cloud"
       ],
-      "sprite": "sprites/fretted-clay-tablet.png",
+      "sprite": "journal/fretted-clay-tablet.png",
       "card": "cards/fretted-clay-tablet.png",
       "value": 4
     },
     {
       "id": "lightning_rod",
       "name": "Lightning Rod",
+      "rarity": "Legendary",
       "tags": [
         "Storm Cloud"
       ],
-      "sprite": "sprites/lightning-rod.png",
+      "sprite": "journal/lightning-rod.png",
       "card": "cards/lightning-rod.png",
       "value": 4
     },

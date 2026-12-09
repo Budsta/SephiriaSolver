@@ -29,10 +29,11 @@
     {
       "id": "midday_whetstone",
       "name": "Midday Whetstone",
+      "rarity": "Legendary",
       "tags": [
         "Solar Blade"
       ],
-      "sprite": "sprites/midday-whetstone.png",
+      "sprite": "journal/midday-whetstone.png",
       "card": "cards/midday-whetstone.png",
       "value": 4
     },
@@ -116,10 +117,11 @@
     {
       "id": "solis_dekri",
       "name": "Solis Dekri",
+      "rarity": "Legendary",
       "tags": [
         "Solar Blade"
       ],
-      "sprite": "sprites/solis-dekri.png",
+      "sprite": "journal/solis-dekri.png",
       "card": "cards/solis-dekri.png",
       "value": 6
     },

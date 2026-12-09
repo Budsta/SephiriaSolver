@@ -75,16 +75,18 @@
     {
       "id": "compass_of_breakthrough",
       "name": "Compass of Breakthrough",
+      "rarity": "Legendary",
       "tags": [],
-      "sprite": "sprites/compass-of-breakthrough.png",
+      "sprite": "journal/compass-of-breakthrough.png",
       "card": "cards/compass-of-breakthrough.png",
       "value": 0
     },
     {
       "id": "bloodstone_earrings",
       "name": "Bloodstone Earrings",
+      "rarity": "Legendary",
       "tags": [],
-      "sprite": "sprites/bloodstone-earrings.png",
+      "sprite": "journal/bloodstone-earrings.png",
       "card": "cards/bloodstone-earrings.png",
       "value": 3
     }

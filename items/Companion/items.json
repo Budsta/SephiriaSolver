@@ -130,10 +130,11 @@
     {
       "id": "mining_supervisor_armband",
       "name": "Mining Supervisor Armband",
+      "rarity": "Legendary",
       "tags": [
         "Companion"
       ],
-      "sprite": "sprites/mining-supervisor-armband.png",
+      "sprite": "journal/mining-supervisor-armband.png",
       "card": "cards/mining-supervisor-armband.png",
       "value": 4
     },

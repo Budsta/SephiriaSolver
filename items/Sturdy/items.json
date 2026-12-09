@@ -25,10 +25,11 @@
     {
       "id": "shieldmate",
       "name": "Shieldmate",
+      "rarity": "Legendary",
       "tags": [
         "Sturdy"
       ],
-      "sprite": "sprites/shieldmate.png",
+      "sprite": "journal/shieldmate.png",
       "card": "cards/shieldmate.png",
       "value": 6
     },
@@ -79,10 +80,11 @@
     {
       "id": "crown_of_humility",
       "name": "Crown of Humility",
+      "rarity": "Legendary",
       "tags": [
         "Sturdy"
       ],
-      "sprite": "sprites/crown-of-humility.png",
+      "sprite": "journal/crown-of-humility.png",
       "card": "cards/crown-of-humility.png",
       "value": 4
     },
@@ -210,20 +212,22 @@
     {
       "id": "absolute_ring",
       "name": "Absolute Ring",
+      "rarity": "Legendary",
       "tags": [
         "Sturdy"
       ],
-      "sprite": "sprites/absolute-ring.png",
+      "sprite": "journal/absolute-ring.png",
       "card": "cards/absolute-ring.png",
       "value": 2
     },
     {
       "id": "crest_of_the_iron_wall",
       "name": "Crest of the Iron Wall",
+      "rarity": "Legendary",
       "tags": [
         "Sturdy"
       ],
-      "sprite": "sprites/crest-of-the-iron-wall.png",
+      "sprite": "journal/crest-of-the-iron-wall.png",
       "card": "cards/crest-of-the-iron-wall.png",
       "value": 2
     },
@@ -241,10 +245,11 @@
     {
       "id": "masters_tsuba",
       "name": "Master's Tsuba",
+      "rarity": "Legendary",
       "tags": [
         "Sturdy"
       ],
-      "sprite": "sprites/masters-tsuba.png",
+      "sprite": "journal/masters-tsuba.png",
       "card": "cards/masters-tsuba.png",
       "value": 2
     },
@@ -284,10 +289,11 @@
     {
       "id": "marksmans_crank",
       "name": "Marksman's Crank",
+      "rarity": "Legendary",
       "tags": [
         "Sturdy"
       ],
-      "sprite": "sprites/marksmans-crank.png",
+      "sprite": "journal/marksmans-crank.png",
       "card": "cards/marksmans-crank.png",
       "value": 1
     },
@@ -329,10 +335,11 @@
     {
       "id": "blue_wrist_guard",
       "name": "Blue Wrist Guard",
+      "rarity": "Legendary",
       "tags": [
         "Sturdy"
       ],
-      "sprite": "sprites/blue-wrist-guard.png",
+      "sprite": "journal/blue-wrist-guard.png",
       "card": "cards/blue-wrist-guard.png",
       "value": 5
     },
@@ -361,10 +368,11 @@
     {
       "id": "mystical_pendulum",
       "name": "Mystical Pendulum",
+      "rarity": "Legendary",
       "tags": [
         "Sturdy"
       ],
-      "sprite": "sprites/mystical-pendulum.png",
+      "sprite": "journal/mystical-pendulum.png",
       "card": "cards/mystical-pendulum.png",
       "value": 4
     },

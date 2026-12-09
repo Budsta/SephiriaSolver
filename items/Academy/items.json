@@ -47,10 +47,11 @@
     {
       "id": "empty_hilt",
       "name": "Empty Hilt",
+      "rarity": "Legendary",
       "tags": [
         "Academy"
       ],
-      "sprite": "sprites/empty-hilt.png",
+      "sprite": "journal/empty-hilt.png",
       "card": "cards/empty-hilt.png",
       "value": 5
     },
@@ -68,10 +69,11 @@
     {
       "id": "rylies_pocket_watch",
       "name": "Rylie's Pocket Watch",
+      "rarity": "Legendary",
       "tags": [
         "Academy"
       ],
-      "sprite": "sprites/rylies-pocket-watch.png",
+      "sprite": "journal/rylies-pocket-watch.png",
       "card": "cards/rylies-pocket-watch.png",
       "value": 2
     },

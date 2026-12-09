@@ -69,10 +69,11 @@
     {
       "id": "frozen_bow",
       "name": "Frozen Bow",
+      "rarity": "Legendary",
       "tags": [
         "Frost Relic"
       ],
-      "sprite": "sprites/frozen-bow.png",
+      "sprite": "journal/frozen-bow.png",
       "card": "cards/frozen-bow.png",
       "value": 5
     },
@@ -118,10 +119,11 @@
     {
       "id": "ice_wings",
       "name": "Ice Wings",
+      "rarity": "Legendary",
       "tags": [
         "Frost Relic"
       ],
-      "sprite": "sprites/ice-wings.png",
+      "sprite": "journal/ice-wings.png",
       "card": "cards/ice-wings.png",
       "value": 6
     }
