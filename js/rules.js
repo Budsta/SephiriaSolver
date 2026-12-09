@@ -170,7 +170,8 @@ function openRulesDialog() {
   const heldList = document.createElement('div');
   heldList.id = 'held-item-list';
   held.append(heldTitle, heldList);
-  overlay.append(held, dialog);
+  dialog.insertBefore(held, body);
+  overlay.appendChild(dialog);
   document.body.appendChild(overlay);
 
   renderRuleRows();
@@ -516,12 +517,14 @@ function renderItemPicker() {
   const rarity = panel.querySelector('[data-kind="rarity"][aria-pressed="true"]')?.value;
   const query = document.getElementById('item-picker-search').value;
   const terms = query.toLowerCase().split(/\s+/).filter(Boolean);
-  for (const def of ITEMS_DATA.items) {
+  const matches = ITEMS_DATA.items.filter(def => {
     const tags = def.tags || [];
-    if (rarity && def.rarity !== rarity) continue;
-    if (tag === 'None' ? tags.length > 0 : tag && !tags.includes(tag)) continue;
+    if (rarity && def.rarity !== rarity) return false;
+    if (tag === 'None' ? tags.length > 0 : tag && !tags.includes(tag)) return false;
     const text = [def.name, ...tags].join(' ').toLowerCase();
-    if (!terms.every(term => text.includes(term))) continue;
+    return terms.every(term => text.includes(term));
+  });
+  renderRarityGroups(picker, matches, (a, b) => a.name.localeCompare(b.name), def => {
 
     const cell = document.createElement('div');
     cell.className = 'item-picker-cell';
@@ -567,8 +570,8 @@ function renderItemPicker() {
       appendHeldItem(itemDraft[itemDraft.length - 1], def);
       updateRulesApply();
     });
-    picker.appendChild(cell);
-  }
+    return cell;
+  });
   if (!picker.childElementCount) {
     const empty = document.createElement('div');
     empty.className = 'rules-empty item-picker-empty';

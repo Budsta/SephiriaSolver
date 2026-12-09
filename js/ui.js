@@ -89,18 +89,29 @@ function renderPicker() {
   });
 }
 
-const TABLET_RARITIES = ['Common', 'Advanced', 'Rare', 'Legendary', 'Eternal'];
+const RARITIES = ['Common', 'Advanced', 'Rare', 'Legendary', 'Eternal', 'Bond'];
 
 function renderTabletGroups(grid, items, sortMode, makeCell) {
-  for (const rarity of TABLET_RARITIES) {
-    const group = items.filter(t => t.rarity === rarity);
-    if (!group.length) continue;
-    group.sort(sortMode === 'name' ? (a, b) => a.name.localeCompare(b.name) : (a, b) => a.id - b.id);
+  const compare = sortMode === 'name' ? (a, b) => a.name.localeCompare(b.name) : (a, b) => a.id - b.id;
+  renderRarityGroups(grid, items, compare, makeCell);
+}
+
+function renderRarityGroups(grid, items, compare, makeCell) {
+  const groups = new Map();
+  for (const item of items) {
+    const rarity = item.rarity || 'Unclassified';
+    if (!groups.has(rarity)) groups.set(rarity, []);
+    groups.get(rarity).push(item);
+  }
+  for (const rarity of new Set([...RARITIES, ...groups.keys()])) {
+    const group = groups.get(rarity);
+    if (!group) continue;
     const heading = document.createElement('h3');
-    heading.className = 'tablet-rarity-heading';
+    heading.className = 'rarity-heading';
+    heading.dataset.rarity = rarity;
     heading.textContent = rarity;
     grid.appendChild(heading);
-    for (const tablet of group) grid.appendChild(makeCell(tablet));
+    for (const item of group.sort(compare)) grid.appendChild(makeCell(item));
   }
 }
 

@@ -178,10 +178,13 @@ body {
   gap: clamp(3px, 0.3vw, 6px);
 }
 
-.tablet-rarity-heading {
+.rarity-heading {
+  justify-self: start;
+  padding: 2px 6px;
+  background: var(--rarity-colour, var(--bg2));
   grid-column: 1 / -1;
   margin: 0;
-  color: var(--gold);
+  color: var(--rarity-text, var(--text));
   font: inherit;
 }
 
@@ -634,6 +637,7 @@ body {
 
 /* ── Rules Dialog ────────────────────────────────────────────────── */
 .rules-overlay {
+  --manage-width: min(96vw, clamp(520px, 62vw, 780px));
   position: fixed;
   inset: 0;
   background: rgba(0,0,0,0.72);
@@ -648,11 +652,13 @@ body {
   display: flex;
   flex-direction: column;
   height: 84vh;
-  width: min(22vw, 230px);
+  position: absolute;
+  right: calc(50% + var(--manage-width) / 2 + 8px);
+  width: min(230px, calc((100% - var(--manage-width)) / 2 - 16px));
+  top: 8vh;
   background: var(--bg1);
   border: 1px solid var(--border-bright);
   border-radius: 6px;
-  margin-right: 8px;
 }
 #held-item-list { min-height: 0; padding: 6px; overflow-y: auto; }
 #held-item-list button {
@@ -673,10 +679,15 @@ body {
 .picking-items :is(#item-rules-list, #rules-list, #rules-rest, .rules-add-row > :first-child) { display: none; }
 .tablet-level-stars { color: var(--gold-bright); }
 .self-level-control { color: #83a5ff; }
-@media (max-width: 680px) {
-  .rules-overlay.picking-items { flex-direction: column; }
-  .picking-items #held-items { width: 96vw; height: 12vh; margin: 0 0 4px; }
-  .picking-items .rules-dialog { width: 96vw; }
+#rules-overlay .rules-dialog { width: var(--manage-width); }
+@media (max-width: 800px) {
+  .rules-overlay { --manage-width: 96vw; }
+  .picking-items #held-items {
+    position: static;
+    width: 100%;
+    height: 14vh;
+    flex-shrink: 0;
+  }
 }
 
 .rules-dialog {
@@ -849,15 +860,17 @@ body {
   align-items: center;
   gap: 3px;
   padding: 3px 6px;
-  background: #3b3949;
+  background: var(--rarity-colour, #3b3949);
+  color: var(--rarity-text, var(--text));
   font: inherit;
 }
 .item-filter-option img { width: 15px; height: 15px; object-fit: contain; image-rendering: pixelated; }
-.item-filter-option[value="Common"] { background: #666; }
-.item-filter-option[value="Advanced"] { background: #49688e; }
-.item-filter-option[value="Rare"] { background: #a96820; }
-.item-filter-option[value="Legendary"] { background: #b84449; }
-.item-filter-option[value="Bond"] { background: #08744c; }
+[data-rarity="Common"], .item-filter-option[value="Common"] { --rarity-colour: #8d8d8d; --rarity-text: #16141e; }
+[data-rarity="Advanced"], .item-filter-option[value="Advanced"] { --rarity-colour: #6688b2; --rarity-text: #16141e; }
+[data-rarity="Rare"], .item-filter-option[value="Rare"] { --rarity-colour: #f5a446; --rarity-text: #16141e; }
+[data-rarity="Legendary"], .item-filter-option[value="Legendary"] { --rarity-colour: #ff6d67; --rarity-text: #16141e; }
+[data-rarity="Eternal"], .item-filter-option[value="Eternal"] { --rarity-colour: #ffa5ca; --rarity-text: #16141e; }
+[data-rarity="Bond"], .item-filter-option[value="Bond"] { --rarity-colour: #00c36e; --rarity-text: #16141e; }
 .item-filter-option[value="Favorites"] { background: #9152a5; }
 .item-filter-option:disabled { opacity: .38; cursor: default; }
 .item-filter-option[aria-pressed="true"] { border-color: var(--gold); box-shadow: inset 0 0 0 1px var(--gold); }

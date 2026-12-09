@@ -6,7 +6,7 @@
 <title>Tablet Optimizer</title>
 <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Cinzel:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="theme.css">
-<link rel="stylesheet" href="styles.css?v=4">
+<link rel="stylesheet" href="styles.css?v=5">
 <script data-goatcounter="https://forestsquirrel.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
 </head>
@@ -169,8 +169,8 @@
         </div>
       </div>
       <button class="clear-btn" onclick="clearGrid()" type="button">Clear Grid</button>
-      <button class="clear-btn" id="reset-build-btn" onclick="resetBuild()" type="button" title="Clear the grid, tablet collection, items and rules">Reset All</button>
       <button class="clear-btn preset-btn" id="btn-starter-grid" onclick="toggleStarterGrid()" type="button" title="Early-game 6×4 inventory">Starter Grid</button>
+      <button class="clear-btn" id="reset-build-btn" onclick="resetBuild()" type="button" title="Clear the grid, tablet collection, items and rules"><span aria-hidden="true">⚠</span> Reset Grid <span aria-hidden="true">⚠</span></button>
       <div class="solver-log" id="solver-log"></div>
       <div class="section-label" style="margin-bottom:clamp(5px,0.5vh,9px)">Results</div>
       <div class="results-section" id="results-section">
@@ -187,9 +187,9 @@
 <script src="js/engine.js?v=2"></script>
 <script src="js/items.js?v=3"></script>
 <script src="js/solver.js?v=3"></script>
-<script src="js/ui.js?v=5"></script>
+<script src="js/ui.js?v=6"></script>
 <script src="js/merge.js?v=2"></script>
-<script src="js/rules.js?v=6"></script>
+<script src="js/rules.js?v=7"></script>
 <script src="js/results.js"></script>
 <script src="js/about.js"></script>
 <script src="js/persistence.js"></script>
