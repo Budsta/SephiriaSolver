@@ -214,6 +214,17 @@
       "sprite": "sprites/red-planet-observation-log.png",
       "card": "cards/red-planet-observation-log.png",
       "value": 0
+    },
+    {
+      "id": "dragoncense",
+      "name": "Dragoncense",
+      "rarity": "Advanced",
+      "tags": [
+        "Ember"
+      ],
+      "sprite": "journal/dragoncense.png",
+      "card": "cards/dragoncense.png",
+      "value": 4
     }
   ]
 }
