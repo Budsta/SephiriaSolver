@@ -2,6 +2,7 @@
   "items": [
     {
       "id": "eternal_eclipse",
+      "unique": true,
       "name": "Eternal Eclipse",
       "rarity": "Rare",
       "bond": true,
@@ -15,6 +16,7 @@
     },
     {
       "id": "sun_of_the_archives",
+      "unique": true,
       "name": "Sun of the Archives",
       "rarity": "Rare",
       "bond": true,
@@ -28,6 +30,7 @@
     },
     {
       "id": "midday_whetstone",
+      "unique": true,
       "name": "Midday Whetstone",
       "rarity": "Legendary",
       "tags": [
@@ -39,6 +42,7 @@
     },
     {
       "id": "meteorite_mirror",
+      "unique": true,
       "name": "Meteorite Mirror",
       "rarity": "Advanced",
       "tags": [
@@ -61,6 +65,7 @@
     },
     {
       "id": "ancient_anvil",
+      "unique": true,
       "name": "Ancient Anvil",
       "rarity": "Advanced",
       "tags": [
@@ -72,6 +77,7 @@
     },
     {
       "id": "crimson_sunset",
+      "unique": true,
       "name": "Crimson Sunset",
       "rarity": "Rare",
       "tags": [
@@ -83,6 +89,7 @@
     },
     {
       "id": "eternal_furnace",
+      "unique": true,
       "name": "Eternal Furnace",
       "rarity": "Common",
       "tags": [
@@ -94,6 +101,7 @@
     },
     {
       "id": "solis_parvo",
+      "unique": true,
       "name": "Solis Parvo",
       "rarity": "Advanced",
       "tags": [
@@ -105,6 +113,7 @@
     },
     {
       "id": "solis_decussa",
+      "unique": true,
       "name": "Solis Decussa",
       "rarity": "Advanced",
       "tags": [
@@ -116,6 +125,7 @@
     },
     {
       "id": "solis_dekri",
+      "unique": true,
       "name": "Solis Dekri",
       "rarity": "Legendary",
       "tags": [
@@ -127,6 +137,7 @@
     },
     {
       "id": "meteorite_pauldrons",
+      "unique": true,
       "name": "Meteorite Pauldrons",
       "rarity": "Advanced",
       "tags": [
@@ -138,6 +149,7 @@
     },
     {
       "id": "meteorite_earrings",
+      "unique": true,
       "name": "Meteorite Earrings",
       "rarity": "Rare",
       "tags": [

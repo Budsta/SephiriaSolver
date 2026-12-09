@@ -17,6 +17,7 @@
     },
     {
       "id": "chalcedony_key",
+      "unique": true,
       "name": "Chalcedony Key",
       "rarity": "Advanced",
       "sprite": "Chalcedony Key",
@@ -27,6 +28,7 @@
     },
     {
       "id": "white_paper",
+      "unique": true,
       "name": "White Paper",
       "rarity": "Advanced",
       "sprite": "White Paper",
@@ -48,6 +50,7 @@
     },
     {
       "id": "multipurpose_belt",
+      "unique": true,
       "name": "Multipurpose Belt",
       "rarity": "Rare",
       "sprite": "Multipurpose Belt",
@@ -59,6 +62,7 @@
     },
     {
       "id": "scabbard_of_exorcism",
+      "unique": true,
       "name": "Scabbard of Exorcism",
       "rarity": "Advanced",
       "sprite": "Scabbard of Exorcism",
@@ -68,6 +72,7 @@
     },
     {
       "id": "rylies_pocket_watch",
+      "unique": true,
       "name": "Rylie's Pocket Watch",
       "rarity": "Legendary",
       "sprite": "Rylie's Pocket Watch",
@@ -87,6 +92,7 @@
     },
     {
       "id": "warm_stone",
+      "unique": true,
       "name": "Warm Stone",
       "rarity": "Rare",
       "sprite": "Warm Stone",
@@ -96,6 +102,7 @@
     },
     {
       "id": "devotion_insignia",
+      "unique": true,
       "name": "Devotion Insignia",
       "rarity": "Advanced",
       "sprite": "Devotion Insignia",
@@ -106,6 +113,7 @@
     },
     {
       "id": "magic_carrot",
+      "unique": true,
       "name": "Magic Carrot",
       "rarity": "Advanced",
       "sprite": "Magic Carrot",
@@ -124,6 +132,7 @@
     },
     {
       "id": "silver_plate",
+      "unique": true,
       "name": "Silver Plate",
       "rarity": "Common",
       "sprite": "Silver Plate",
@@ -133,6 +142,7 @@
     },
     {
       "id": "sword_training_manual",
+      "unique": true,
       "name": "Sword Training Manual",
       "rarity": "Rare",
       "sprite": "Sword Training Manual",
@@ -142,6 +152,7 @@
     },
     {
       "id": "keel_fragment",
+      "unique": true,
       "name": "Keel Fragment",
       "rarity": "Common",
       "sprite": "Keel Fragment",

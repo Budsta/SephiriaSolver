@@ -24,6 +24,7 @@
     },
     {
       "id": "scrap_of_red_cloth",
+      "unique": true,
       "name": "Scrap of Red Cloth",
       "rarity": "Advanced",
       "tags": [
@@ -35,6 +36,7 @@
     },
     {
       "id": "dull_bell",
+      "unique": true,
       "name": "Dull Bell",
       "rarity": "Rare",
       "tags": [

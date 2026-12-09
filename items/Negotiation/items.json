@@ -13,6 +13,7 @@
     },
     {
       "id": "golden_maple_leaf",
+      "unique": true,
       "name": "Golden Maple Leaf",
       "rarity": "Common",
       "tags": [
@@ -24,6 +25,7 @@
     },
     {
       "id": "lucky_medal",
+      "unique": true,
       "name": "Lucky Medal",
       "rarity": "Advanced",
       "tags": [

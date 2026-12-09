@@ -2,6 +2,7 @@
   "items": [
     {
       "id": "magic_carrot",
+      "unique": true,
       "name": "Magic Carrot",
       "rarity": "Advanced",
       "tags": [
@@ -13,6 +14,7 @@
     },
     {
       "id": "standards_of_magic",
+      "unique": true,
       "name": "Standards of Magic",
       "rarity": "Rare",
       "tags": [
@@ -24,6 +26,7 @@
     },
     {
       "id": "sharp_flint",
+      "unique": true,
       "name": "Sharp Flint",
       "rarity": "Advanced",
       "tags": [
@@ -35,6 +38,7 @@
     },
     {
       "id": "captivating_lure",
+      "unique": true,
       "name": "Captivating Lure",
       "rarity": "Advanced",
       "tags": [
@@ -47,6 +51,7 @@
     },
     {
       "id": "multicolored_candy_glass_jar",
+      "unique": true,
       "name": "Multicolored Candy Glass Jar",
       "rarity": "Advanced",
       "tags": [
@@ -58,6 +63,7 @@
     },
     {
       "id": "dull_resonance_stone",
+      "unique": true,
       "name": "Dull Resonance Stone",
       "rarity": "Advanced",
       "tags": [
@@ -69,6 +75,7 @@
     },
     {
       "id": "resonance_stone",
+      "unique": true,
       "name": "Resonance Stone",
       "rarity": "Legendary",
       "tags": [

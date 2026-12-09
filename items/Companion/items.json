@@ -2,6 +2,7 @@
   "items": [
     {
       "id": "simple_contract",
+      "unique": true,
       "name": "Simple Contract",
       "rarity": "Common",
       "tags": [
@@ -13,6 +14,7 @@
     },
     {
       "id": "golden_handbell",
+      "unique": true,
       "name": "Golden Handbell",
       "rarity": "Advanced",
       "tags": [
@@ -24,6 +26,7 @@
     },
     {
       "id": "mini_ballista",
+      "unique": true,
       "name": "Mini Ballista",
       "rarity": "Advanced",
       "tags": [
@@ -36,6 +39,7 @@
     },
     {
       "id": "slim_cushion",
+      "unique": true,
       "name": "Slim Cushion",
       "rarity": "Rare",
       "tags": [
@@ -47,6 +51,7 @@
     },
     {
       "id": "alfonsos_horn",
+      "unique": true,
       "name": "Alfonso's Horn",
       "rarity": "Rare",
       "tags": [
@@ -58,6 +63,7 @@
     },
     {
       "id": "hiring_crest_collin",
+      "unique": true,
       "name": "Hiring Crest \"Collin\"",
       "rarity": "Rare",
       "tags": [
@@ -69,6 +75,7 @@
     },
     {
       "id": "ahmads_spirit_powder",
+      "unique": true,
       "name": "Ahmad's Spirit Powder",
       "rarity": "Advanced",
       "tags": [
@@ -81,6 +88,7 @@
     },
     {
       "id": "devotion_insignia",
+      "unique": true,
       "name": "Devotion Insignia",
       "rarity": "Advanced",
       "tags": [
@@ -92,6 +100,7 @@
     },
     {
       "id": "teros_spirit_powder",
+      "unique": true,
       "name": "Tero's Spirit Powder",
       "rarity": "Advanced",
       "tags": [
@@ -104,6 +113,7 @@
     },
     {
       "id": "tactical_manual",
+      "unique": true,
       "name": "Tactical Manual",
       "rarity": "Rare",
       "bond": true,
@@ -117,6 +127,7 @@
     },
     {
       "id": "heitas_spirit_powder",
+      "unique": true,
       "name": "Heita's Spirit Powder",
       "rarity": "Advanced",
       "tags": [
@@ -129,6 +140,7 @@
     },
     {
       "id": "mining_supervisor_armband",
+      "unique": true,
       "name": "Mining Supervisor Armband",
       "rarity": "Legendary",
       "tags": [
@@ -140,6 +152,7 @@
     },
     {
       "id": "flux_coupler_mk_2",
+      "unique": true,
       "name": "Flux Coupler Mk.2",
       "rarity": "Rare",
       "bond": true,

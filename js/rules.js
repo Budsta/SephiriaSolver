@@ -569,7 +569,8 @@ function renderItemPicker() {
   });
   renderRarityGroups(picker, matches, (a, b) => a.name.localeCompare(b.name), def => {
 
-    const cell = document.createElement('div');
+    const cell = document.createElement('button');
+    cell.type = 'button';
     cell.className = 'item-picker-cell';
     cell.dataset.cardItem = def.id;
     cell.title = (def.inert ? `${def.name} — no slot value to reach`
@@ -599,7 +600,14 @@ function renderItemPicker() {
     nm.textContent = def.name;
     cell.appendChild(nm);
 
+    function markUniqueHeld() {
+      cell.setAttribute('aria-disabled', 'true');
+      cell.title = def.name + ' — Unique item already held';
+    }
+    if (def.unique && itemDraft.some(entry => entry.itemId === def.id)) markUniqueHeld();
+
     cell.addEventListener('click', () => {
+      if (cell.getAttribute('aria-disabled') === 'true') return;
       itemDraft.push({
         uid: itemDraftUid++, itemId: def.id,
         self: { value: def.value, mode: 'hard' },
@@ -611,6 +619,7 @@ function renderItemPicker() {
           : {}                                  // neighborBuff has nothing to configure
           : undefined,
       });
+      if (def.unique) markUniqueHeld();
       appendHeldItem(itemDraft[itemDraft.length - 1], def);
       updateRulesApply();
     });

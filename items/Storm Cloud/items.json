@@ -13,6 +13,7 @@
     },
     {
       "id": "model_mast",
+      "unique": true,
       "name": "Model Mast",
       "rarity": "Common",
       "tags": [
@@ -46,6 +47,7 @@
     },
     {
       "id": "sharp_acorn",
+      "unique": true,
       "name": "Sharp Acorn",
       "rarity": "Advanced",
       "tags": [
@@ -57,6 +59,7 @@
     },
     {
       "id": "mini_ballista",
+      "unique": true,
       "name": "Mini Ballista",
       "rarity": "Advanced",
       "tags": [
@@ -80,6 +83,7 @@
     },
     {
       "id": "zappy_custard_pastry",
+      "unique": true,
       "name": "Zappy Custard Pastry",
       "rarity": "Common",
       "tags": [
@@ -91,6 +95,7 @@
     },
     {
       "id": "fretted_clay_tablet",
+      "unique": true,
       "name": "Fretted Clay Tablet",
       "rarity": "Legendary",
       "tags": [
@@ -102,6 +107,7 @@
     },
     {
       "id": "lightning_rod",
+      "unique": true,
       "name": "Lightning Rod",
       "rarity": "Legendary",
       "tags": [
@@ -124,6 +130,7 @@
     },
     {
       "id": "flux_coupler_mk_2",
+      "unique": true,
       "name": "Flux Coupler Mk.2",
       "rarity": "Rare",
       "bond": true,
@@ -137,6 +144,7 @@
     },
     {
       "id": "sheet_music_the_typhoon",
+      "unique": true,
       "name": "Sheet Music 'The Typhoon'",
       "rarity": "Rare",
       "bond": true,
@@ -150,6 +158,7 @@
     },
     {
       "id": "thunderfrost_butterfly",
+      "unique": true,
       "name": "Thunderfrost Butterfly",
       "rarity": "Rare",
       "bond": true,
@@ -163,6 +172,7 @@
     },
     {
       "id": "ruby_brooch",
+      "unique": true,
       "name": "Ruby Brooch",
       "rarity": "Rare",
       "bond": true,

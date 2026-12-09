@@ -2,6 +2,7 @@
   "items": [
     {
       "id": "charm_of_strength",
+      "unique": true,
       "name": "Charm of Strength",
       "rarity": "Common",
       "tags": [
@@ -24,6 +25,7 @@
     },
     {
       "id": "shieldmate",
+      "unique": true,
       "name": "Shieldmate",
       "rarity": "Legendary",
       "tags": [
@@ -35,6 +37,7 @@
     },
     {
       "id": "warrior_seal",
+      "unique": true,
       "name": "Warrior Seal",
       "rarity": "Advanced",
       "tags": [
@@ -46,6 +49,7 @@
     },
     {
       "id": "radiating_charm",
+      "unique": true,
       "name": "Radiating Charm",
       "rarity": "Advanced",
       "tags": [
@@ -57,6 +61,7 @@
     },
     {
       "id": "riposte_blade_fragment",
+      "unique": true,
       "name": "Riposte Blade Fragment",
       "rarity": "Advanced",
       "tags": [
@@ -79,6 +84,7 @@
     },
     {
       "id": "crown_of_humility",
+      "unique": true,
       "name": "Crown of Humility",
       "rarity": "Legendary",
       "tags": [
@@ -90,6 +96,7 @@
     },
     {
       "id": "silver_plate",
+      "unique": true,
       "name": "Silver Plate",
       "rarity": "Common",
       "tags": [
@@ -101,6 +108,7 @@
     },
     {
       "id": "discarded_golden_ring",
+      "unique": true,
       "name": "Discarded Golden Ring",
       "rarity": "Advanced",
       "tags": [
@@ -112,6 +120,7 @@
     },
     {
       "id": "faded_shield_crest",
+      "unique": true,
       "name": "Faded Shield Crest",
       "rarity": "Advanced",
       "tags": [
@@ -123,6 +132,7 @@
     },
     {
       "id": "riposte_staff_fragment",
+      "unique": true,
       "name": "Riposte Staff Fragment",
       "rarity": "Advanced",
       "tags": [
@@ -134,6 +144,7 @@
     },
     {
       "id": "counterattack_bracelet",
+      "unique": true,
       "name": "Counterattack Bracelet",
       "rarity": "Advanced",
       "tags": [
@@ -145,6 +156,7 @@
     },
     {
       "id": "amulet_of_courage",
+      "unique": true,
       "name": "Amulet of Courage",
       "rarity": "Advanced",
       "tags": [
@@ -156,6 +168,7 @@
     },
     {
       "id": "thrust_manual",
+      "unique": true,
       "name": "Thrust Manual",
       "rarity": "Advanced",
       "tags": [
@@ -167,6 +180,7 @@
     },
     {
       "id": "brass_mirror_fragment",
+      "unique": true,
       "name": "Brass Mirror Fragment",
       "rarity": "Rare",
       "tags": [
@@ -178,6 +192,7 @@
     },
     {
       "id": "reloading_wooden_crate",
+      "unique": true,
       "name": "Reloading Wooden Crate",
       "rarity": "Rare",
       "tags": [
@@ -189,6 +204,7 @@
     },
     {
       "id": "crossbow_quiver",
+      "unique": true,
       "name": "Crossbow Quiver",
       "rarity": "Advanced",
       "tags": [
@@ -211,6 +227,7 @@
     },
     {
       "id": "absolute_ring",
+      "unique": true,
       "name": "Absolute Ring",
       "rarity": "Legendary",
       "tags": [
@@ -222,6 +239,7 @@
     },
     {
       "id": "crest_of_the_iron_wall",
+      "unique": true,
       "name": "Crest of the Iron Wall",
       "rarity": "Legendary",
       "tags": [
@@ -233,6 +251,7 @@
     },
     {
       "id": "rusty_tsuba",
+      "unique": true,
       "name": "Rusty Tsuba",
       "rarity": "Advanced",
       "tags": [
@@ -244,6 +263,7 @@
     },
     {
       "id": "masters_tsuba",
+      "unique": true,
       "name": "Master's Tsuba",
       "rarity": "Legendary",
       "tags": [
@@ -255,6 +275,7 @@
     },
     {
       "id": "trainee_duelists_epaulette",
+      "unique": true,
       "name": "Trainee Duelist's Epaulette",
       "rarity": "Common",
       "tags": [
@@ -266,6 +287,7 @@
     },
     {
       "id": "duelists_epaulette",
+      "unique": true,
       "name": "Duelist's Epaulette",
       "rarity": "Advanced",
       "tags": [
@@ -277,6 +299,7 @@
     },
     {
       "id": "stiff_crank",
+      "unique": true,
       "name": "Stiff Crank",
       "rarity": "Advanced",
       "tags": [
@@ -288,6 +311,7 @@
     },
     {
       "id": "marksmans_crank",
+      "unique": true,
       "name": "Marksman's Crank",
       "rarity": "Legendary",
       "tags": [
@@ -299,6 +323,7 @@
     },
     {
       "id": "thorn_charm",
+      "unique": true,
       "name": "Thorn Charm",
       "rarity": "Advanced",
       "tags": [
@@ -310,6 +335,7 @@
     },
     {
       "id": "vital_touch",
+      "unique": true,
       "name": "Vital Touch",
       "rarity": "Rare",
       "tags": [
@@ -321,6 +347,7 @@
     },
     {
       "id": "tuning_fork",
+      "unique": true,
       "name": "Tuning Fork",
       "rarity": "Rare",
       "bond": true,
@@ -334,6 +361,7 @@
     },
     {
       "id": "blue_wrist_guard",
+      "unique": true,
       "name": "Blue Wrist Guard",
       "rarity": "Legendary",
       "tags": [
@@ -356,6 +384,7 @@
     },
     {
       "id": "bunnyville_guard_helmet",
+      "unique": true,
       "name": "Bunnyville Guard Helmet",
       "rarity": "Rare",
       "tags": [
@@ -367,6 +396,7 @@
     },
     {
       "id": "mystical_pendulum",
+      "unique": true,
       "name": "Mystical Pendulum",
       "rarity": "Legendary",
       "tags": [
@@ -378,6 +408,7 @@
     },
     {
       "id": "agma_projection_sword_no_190_191",
+      "unique": true,
       "name": "Agma Projection Sword No. 190, 191",
       "rarity": "Rare",
       "tags": [
@@ -389,6 +420,7 @@
     },
     {
       "id": "glass_hammer",
+      "unique": true,
       "name": "Glass Hammer",
       "rarity": "Advanced",
       "tags": [
@@ -400,6 +432,7 @@
     },
     {
       "id": "eternal_winter",
+      "unique": true,
       "name": "Eternal Winter",
       "rarity": "Rare",
       "bond": true,

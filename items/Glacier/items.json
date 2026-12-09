@@ -2,6 +2,7 @@
   "items": [
     {
       "id": "charm_of_intelligence",
+      "unique": true,
       "name": "Charm of Intelligence",
       "rarity": "Common",
       "tags": [
@@ -13,6 +14,7 @@
     },
     {
       "id": "frostium_ring",
+      "unique": true,
       "name": "Frostium Ring",
       "rarity": "Common",
       "tags": [
@@ -24,6 +26,7 @@
     },
     {
       "id": "snowflake_necklace",
+      "unique": true,
       "name": "Snowflake Necklace",
       "rarity": "Common",
       "tags": [
@@ -35,6 +38,7 @@
     },
     {
       "id": "fluffy_fur_gloves",
+      "unique": true,
       "name": "Fluffy Fur Gloves",
       "rarity": "Rare",
       "tags": [
@@ -46,6 +50,7 @@
     },
     {
       "id": "echo_of_the_glacier",
+      "unique": true,
       "name": "Echo of the Glacier",
       "rarity": "Advanced",
       "tags": [
@@ -57,6 +62,7 @@
     },
     {
       "id": "feet_of_the_ice_gull",
+      "unique": true,
       "name": "Feet of the Ice Gull",
       "rarity": "Rare",
       "tags": [
@@ -68,6 +74,7 @@
     },
     {
       "id": "frost_dagger",
+      "unique": true,
       "name": "Frost Dagger",
       "rarity": "Advanced",
       "tags": [
@@ -79,6 +86,7 @@
     },
     {
       "id": "rain_of_arrows",
+      "unique": true,
       "name": "Rain of Arrows",
       "rarity": "Rare",
       "tags": [
@@ -90,6 +98,7 @@
     },
     {
       "id": "ice_bolt",
+      "unique": true,
       "name": "Ice Bolt",
       "rarity": "Common",
       "tags": [
@@ -101,6 +110,7 @@
     },
     {
       "id": "ice_vine",
+      "unique": true,
       "name": "Ice Vine",
       "rarity": "Rare",
       "tags": [
@@ -112,6 +122,7 @@
     },
     {
       "id": "heitas_spirit_powder",
+      "unique": true,
       "name": "Heita's Spirit Powder",
       "rarity": "Advanced",
       "tags": [
@@ -124,6 +135,7 @@
     },
     {
       "id": "snow_mountain_long_eared_bat",
+      "unique": true,
       "name": "Snow Mountain Long-eared Bat",
       "rarity": "Rare",
       "bond": true,
@@ -137,6 +149,7 @@
     },
     {
       "id": "eternal_winter",
+      "unique": true,
       "name": "Eternal Winter",
       "rarity": "Rare",
       "bond": true,
@@ -150,6 +163,7 @@
     },
     {
       "id": "thunderfrost_butterfly",
+      "unique": true,
       "name": "Thunderfrost Butterfly",
       "rarity": "Rare",
       "bond": true,
@@ -163,6 +177,7 @@
     },
     {
       "id": "icebound_tejas",
+      "unique": true,
       "name": "Icebound Tejas",
       "rarity": "Rare",
       "bond": true,
@@ -176,6 +191,7 @@
     },
     {
       "id": "scale_of_conflict",
+      "unique": true,
       "name": "Scale of Conflict",
       "rarity": "Rare",
       "bond": true,
@@ -189,6 +205,7 @@
     },
     {
       "id": "ice_storm",
+      "unique": true,
       "name": "Ice Storm",
       "rarity": "Legendary",
       "tags": [
@@ -200,6 +217,7 @@
     },
     {
       "id": "ice_bug",
+      "unique": true,
       "name": "Ice Bug",
       "rarity": "Rare",
       "tags": [
@@ -211,6 +229,7 @@
     },
     {
       "id": "frozen_egg",
+      "unique": true,
       "name": "Frozen Egg",
       "rarity": "Rare",
       "tags": [
@@ -222,6 +241,7 @@
     },
     {
       "id": "blue_claw",
+      "unique": true,
       "name": "Blue Claw",
       "rarity": "Legendary",
       "tags": [

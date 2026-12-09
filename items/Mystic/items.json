@@ -2,6 +2,7 @@
   "items": [
     {
       "id": "keel_fragment",
+      "unique": true,
       "name": "Keel Fragment",
       "rarity": "Common",
       "tags": [
@@ -13,6 +14,7 @@
     },
     {
       "id": "amber",
+      "unique": true,
       "name": "Amber",
       "rarity": "Advanced",
       "tags": [
@@ -24,6 +26,7 @@
     },
     {
       "id": "white_eggshell",
+      "unique": true,
       "name": "White Eggshell",
       "rarity": "Rare",
       "tags": [
@@ -35,6 +38,7 @@
     },
     {
       "id": "blood_stone_ring",
+      "unique": true,
       "name": "Blood Stone Ring",
       "rarity": "Rare",
       "tags": [
@@ -79,6 +83,7 @@
     },
     {
       "id": "great_blessing",
+      "unique": true,
       "name": "Great Blessing",
       "rarity": "Advanced",
       "tags": [
@@ -90,6 +95,7 @@
     },
     {
       "id": "multipurpose_belt",
+      "unique": true,
       "name": "Multipurpose Belt",
       "rarity": "Rare",
       "tags": [
@@ -101,6 +107,7 @@
     },
     {
       "id": "blue_ring",
+      "unique": true,
       "name": "Blue Ring",
       "rarity": "Rare",
       "tags": [
@@ -112,6 +119,7 @@
     },
     {
       "id": "impact_amplifier",
+      "unique": true,
       "name": "Impact Amplifier",
       "rarity": "Legendary",
       "tags": [

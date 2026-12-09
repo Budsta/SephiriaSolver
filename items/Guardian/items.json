@@ -2,6 +2,7 @@
   "items": [
     {
       "id": "serens_rushed_letter",
+      "unique": true,
       "name": "Seren's Rushed Letter",
       "rarity": "Rare",
       "tags": [
@@ -13,6 +14,7 @@
     },
     {
       "id": "white_crust_bread",
+      "unique": true,
       "name": "White Crust Bread",
       "rarity": "Legendary",
       "tags": [
@@ -24,6 +26,7 @@
     },
     {
       "id": "pan_lid",
+      "unique": true,
       "name": "Pan Lid",
       "rarity": "Rare",
       "tags": [
@@ -35,6 +38,7 @@
     },
     {
       "id": "spiny_shell",
+      "unique": true,
       "name": "Spiny Shell",
       "rarity": "Advanced",
       "tags": [
@@ -57,6 +61,7 @@
     },
     {
       "id": "shield",
+      "unique": true,
       "name": "Shield",
       "rarity": "Common",
       "tags": [
@@ -68,6 +73,7 @@
     },
     {
       "id": "shield_earrings",
+      "unique": true,
       "name": "Shield Earrings",
       "rarity": "Advanced",
       "tags": [
@@ -79,6 +85,7 @@
     },
     {
       "id": "broken_mirror",
+      "unique": true,
       "name": "Broken Mirror",
       "rarity": "Advanced",
       "tags": [
@@ -90,6 +97,7 @@
     },
     {
       "id": "hand_mirror",
+      "unique": true,
       "name": "Hand Mirror",
       "rarity": "Rare",
       "tags": [
@@ -101,6 +109,7 @@
     },
     {
       "id": "academy_brigandine",
+      "unique": true,
       "name": "Academy Brigandine",
       "rarity": "Rare",
       "tags": [
@@ -113,6 +122,7 @@
     },
     {
       "id": "lizard_plate_armor",
+      "unique": true,
       "name": "Lizard Plate Armor",
       "rarity": "Rare",
       "tags": [
@@ -124,6 +134,7 @@
     },
     {
       "id": "rock_elephant",
+      "unique": true,
       "name": "Rock Elephant",
       "rarity": "Rare",
       "bond": true,
@@ -137,6 +148,7 @@
     },
     {
       "id": "shield_bag",
+      "unique": true,
       "name": "Shield Bag",
       "rarity": "Rare",
       "bond": true,
@@ -150,6 +162,7 @@
     },
     {
       "id": "beasts_heart",
+      "unique": true,
       "name": "Beast's Heart",
       "rarity": "Legendary",
       "tags": [

@@ -2,6 +2,7 @@
   "items": [
     {
       "id": "enhancement_potion_cap",
+      "unique": true,
       "name": "Enhancement Potion Cap",
       "rarity": "Common",
       "tags": [
@@ -13,6 +14,7 @@
     },
     {
       "id": "angry_potato",
+      "unique": true,
       "name": "Angry Potato",
       "rarity": "Rare",
       "tags": [
@@ -24,6 +26,7 @@
     },
     {
       "id": "travelers_blessing",
+      "unique": true,
       "name": "Traveler's Blessing",
       "rarity": "Rare",
       "tags": [
@@ -35,6 +38,7 @@
     },
     {
       "id": "alchemists_flask",
+      "unique": true,
       "name": "Alchemist's Flask",
       "rarity": "Advanced",
       "tags": [
@@ -46,6 +50,7 @@
     },
     {
       "id": "wagners_glass_bottle",
+      "unique": true,
       "name": "Wagner's Glass Bottle",
       "rarity": "Rare",
       "tags": [

@@ -11,6 +11,7 @@
     },
     {
       "id": "chalcedony_key",
+      "unique": true,
       "name": "Chalcedony Key",
       "rarity": "Advanced",
       "tags": [],
@@ -20,6 +21,7 @@
     },
     {
       "id": "pouch_of_black_tea",
+      "unique": true,
       "name": "Pouch of Black Tea",
       "rarity": "Rare",
       "tags": [],
@@ -29,6 +31,7 @@
     },
     {
       "id": "blessing",
+      "unique": true,
       "name": "Blessing",
       "rarity": "Common",
       "tags": [],
@@ -38,6 +41,7 @@
     },
     {
       "id": "toxic_spore_pouch",
+      "unique": true,
       "name": "Toxic Spore Pouch",
       "rarity": "Rare",
       "tags": [],
@@ -47,6 +51,7 @@
     },
     {
       "id": "whirlwind_stone",
+      "unique": true,
       "name": "Whirlwind Stone",
       "rarity": "Advanced",
       "tags": [],
@@ -56,6 +61,7 @@
     },
     {
       "id": "white_paper",
+      "unique": true,
       "name": "White Paper",
       "rarity": "Advanced",
       "tags": [],
@@ -83,6 +89,7 @@
     },
     {
       "id": "bloodstone_earrings",
+      "unique": true,
       "name": "Bloodstone Earrings",
       "rarity": "Legendary",
       "tags": [],

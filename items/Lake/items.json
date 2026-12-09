@@ -2,6 +2,7 @@
   "items": [
     {
       "id": "broken_root",
+      "unique": true,
       "name": "Broken Root",
       "rarity": "Rare",
       "tags": [
@@ -13,6 +14,7 @@
     },
     {
       "id": "heart_shaped_carrot",
+      "unique": true,
       "name": "Heart-Shaped Carrot",
       "rarity": "Rare",
       "tags": [
@@ -46,6 +48,7 @@
     },
     {
       "id": "white_branch",
+      "unique": true,
       "name": "White Branch",
       "rarity": "Rare",
       "tags": [
@@ -57,6 +60,7 @@
     },
     {
       "id": "artificial_fairy_iphiel",
+      "unique": true,
       "name": "Artificial Fairy, Iphiel",
       "rarity": "Rare",
       "tags": [
@@ -68,6 +72,7 @@
     },
     {
       "id": "captivating_lure",
+      "unique": true,
       "name": "Captivating Lure",
       "rarity": "Advanced",
       "tags": [
@@ -91,6 +96,7 @@
     },
     {
       "id": "bucket_of_plump_berries",
+      "unique": true,
       "name": "Bucket of Plump Berries",
       "rarity": "Rare",
       "tags": [
@@ -113,6 +119,7 @@
     },
     {
       "id": "water_spirit",
+      "unique": true,
       "name": "Water Spirit",
       "rarity": "Rare",
       "bond": true,
@@ -126,6 +133,7 @@
     },
     {
       "id": "jolows_watering_can",
+      "unique": true,
       "name": "Jolow's Watering Can",
       "rarity": "Rare",
       "bond": true,
@@ -139,6 +147,7 @@
     },
     {
       "id": "droplet_of_plitvice",
+      "unique": true,
       "name": "Droplet of Plitvice",
       "rarity": "Rare",
       "bond": true,
@@ -152,6 +161,7 @@
     },
     {
       "id": "stone_spindle_whorl",
+      "unique": true,
       "name": "Stone Spindle Whorl",
       "rarity": "Rare",
       "tags": [
@@ -163,6 +173,7 @@
     },
     {
       "id": "blood_of_obrus",
+      "unique": true,
       "name": "Blood of Obrus",
       "rarity": "Advanced",
       "tags": [
@@ -185,6 +196,7 @@
     },
     {
       "id": "water_bag",
+      "unique": true,
       "name": "Water Bag",
       "rarity": "Advanced",
       "tags": [

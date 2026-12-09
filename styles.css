@@ -908,6 +908,8 @@ body {
   border-top: 1px solid var(--border);
 }
 .item-picker-cell {
+  font: inherit;
+  color: inherit;
   position: relative;
   aspect-ratio: 1;
   background: var(--bg2);
@@ -921,7 +923,12 @@ body {
   justify-content: flex-start;
   transition: border-color 0.15s, background 0.15s;
 }
-.item-picker-cell:hover { border-color: var(--gold); background: var(--bg3); }
+.item-picker-cell[aria-disabled="true"] {
+  filter: grayscale(1);
+  opacity: .5;
+  cursor: not-allowed;
+}
+.item-picker-cell:not([aria-disabled="true"]):hover { border-color: var(--gold); background: var(--bg3); }
 .item-picker-cell img {
   width: 100%;
   flex: 1;

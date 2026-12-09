@@ -2,6 +2,7 @@
   "items": [
     {
       "id": "wind_sheet_music",
+      "unique": true,
       "name": "Wind Sheet Music",
       "rarity": "Advanced",
       "tags": [
@@ -13,6 +14,7 @@
     },
     {
       "id": "sword_training_manual",
+      "unique": true,
       "name": "Sword Training Manual",
       "rarity": "Rare",
       "tags": [
@@ -24,6 +26,7 @@
     },
     {
       "id": "windgrass_scarf",
+      "unique": true,
       "name": "Windgrass Scarf",
       "rarity": "Common",
       "tags": [
@@ -35,6 +38,7 @@
     },
     {
       "id": "compression_bandage",
+      "unique": true,
       "name": "Compression Bandage",
       "rarity": "Common",
       "tags": [
@@ -46,6 +50,7 @@
     },
     {
       "id": "helenas_model_stairway",
+      "unique": true,
       "name": "Helena's Model Stairway",
       "rarity": "Advanced",
       "tags": [
@@ -57,6 +62,7 @@
     },
     {
       "id": "golden_cloak",
+      "unique": true,
       "name": "Golden Cloak",
       "rarity": "Advanced",
       "tags": [
@@ -90,6 +96,7 @@
     },
     {
       "id": "haste",
+      "unique": true,
       "name": "Haste",
       "rarity": "Advanced",
       "tags": [
@@ -101,6 +108,7 @@
     },
     {
       "id": "pinwheel",
+      "unique": true,
       "name": "Pinwheel",
       "rarity": "Advanced",
       "tags": [
@@ -113,6 +121,7 @@
     },
     {
       "id": "pallass_cards",
+      "unique": true,
       "name": "Pallas's Cards",
       "rarity": "Advanced",
       "tags": [
@@ -124,6 +133,7 @@
     },
     {
       "id": "rainbow_feather",
+      "unique": true,
       "name": "Rainbow Feather",
       "rarity": "Legendary",
       "tags": [
@@ -135,6 +145,7 @@
     },
     {
       "id": "snow_mountain_long_eared_bat",
+      "unique": true,
       "name": "Snow Mountain Long-eared Bat",
       "rarity": "Rare",
       "bond": true,
@@ -148,6 +159,7 @@
     },
     {
       "id": "sheet_music_galaxy",
+      "unique": true,
       "name": "Sheet Music 'Galaxy'",
       "rarity": "Rare",
       "bond": true,
@@ -161,6 +173,7 @@
     },
     {
       "id": "rock_elephant",
+      "unique": true,
       "name": "Rock Elephant",
       "rarity": "Rare",
       "bond": true,
@@ -174,6 +187,7 @@
     },
     {
       "id": "sheet_music_the_typhoon",
+      "unique": true,
       "name": "Sheet Music 'The Typhoon'",
       "rarity": "Rare",
       "bond": true,
@@ -187,6 +201,7 @@
     },
     {
       "id": "wanderers_necklace",
+      "unique": true,
       "name": "Wanderer's Necklace",
       "rarity": "Rare",
       "tags": [
@@ -198,6 +213,7 @@
     },
     {
       "id": "wings",
+      "unique": true,
       "name": "Wings",
       "rarity": "Legendary",
       "tags": [
@@ -220,6 +236,7 @@
     },
     {
       "id": "thorn_bush",
+      "unique": true,
       "name": "Thorn Bush",
       "rarity": "Advanced",
       "tags": [

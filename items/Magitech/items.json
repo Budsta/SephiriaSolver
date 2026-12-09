@@ -2,6 +2,7 @@
   "items": [
     {
       "id": "electro_chakram",
+      "unique": true,
       "name": "Electro Chakram",
       "rarity": "Advanced",
       "tags": [
@@ -13,6 +14,7 @@
     },
     {
       "id": "lightning_struck_branch",
+      "unique": true,
       "name": "Lightning-Struck Branch",
       "rarity": "Common",
       "tags": [
@@ -24,6 +26,7 @@
     },
     {
       "id": "thunders_earring",
+      "unique": true,
       "name": "Thunder's Earring",
       "rarity": "Advanced",
       "tags": [
@@ -46,6 +49,7 @@
     },
     {
       "id": "thunderstorm_tracking_compass",
+      "unique": true,
       "name": "Thunderstorm Tracking Compass",
       "rarity": "Legendary",
       "tags": [
@@ -57,6 +61,7 @@
     },
     {
       "id": "lightning_bolt",
+      "unique": true,
       "name": "Lightning Bolt",
       "rarity": "Common",
       "tags": [
@@ -68,6 +73,7 @@
     },
     {
       "id": "lightning_boomerang",
+      "unique": true,
       "name": "Lightning Boomerang",
       "rarity": "Advanced",
       "tags": [
@@ -79,6 +85,7 @@
     },
     {
       "id": "kirins_horn",
+      "unique": true,
       "name": "Kirin's Horn",
       "rarity": "Rare",
       "tags": [
@@ -90,6 +97,7 @@
     },
     {
       "id": "ahmads_spirit_powder",
+      "unique": true,
       "name": "Ahmad's Spirit Powder",
       "rarity": "Advanced",
       "tags": [
@@ -102,6 +110,7 @@
     },
     {
       "id": "zap_bug",
+      "unique": true,
       "name": "Zap Bug",
       "rarity": "Rare",
       "tags": [
@@ -113,6 +122,7 @@
     },
     {
       "id": "firefly",
+      "unique": true,
       "name": "Firefly",
       "rarity": "Advanced",
       "tags": [
@@ -124,6 +134,7 @@
     },
     {
       "id": "guillotine_of_bitter_cold",
+      "unique": true,
       "name": "Guillotine of Bitter Cold",
       "rarity": "Rare",
       "bond": true,
@@ -137,6 +148,7 @@
     },
     {
       "id": "plasma_helmet",
+      "unique": true,
       "name": "Plasma Helmet",
       "rarity": "Rare",
       "bond": true,
@@ -150,6 +162,7 @@
     },
     {
       "id": "judgment_of_thunder",
+      "unique": true,
       "name": "Judgment of Thunder",
       "rarity": "Legendary",
       "tags": [
@@ -161,6 +174,7 @@
     },
     {
       "id": "thunder_armor",
+      "unique": true,
       "name": "Thunder Armor",
       "rarity": "Rare",
       "tags": [

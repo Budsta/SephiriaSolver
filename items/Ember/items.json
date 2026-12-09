@@ -2,6 +2,7 @@
   "items": [
     {
       "id": "red_snake_eyes",
+      "unique": true,
       "name": "Red Snake Eyes",
       "rarity": "Advanced",
       "tags": [
@@ -24,6 +25,7 @@
     },
     {
       "id": "ohia_lehua",
+      "unique": true,
       "name": "Ohia Lehua",
       "rarity": "Common",
       "tags": [
@@ -35,6 +37,7 @@
     },
     {
       "id": "ball_of_red_yarn",
+      "unique": true,
       "name": "Ball of Red Yarn",
       "rarity": "Rare",
       "tags": [
@@ -46,6 +49,7 @@
     },
     {
       "id": "flame_herb_root",
+      "unique": true,
       "name": "Flame Herb Root",
       "rarity": "Rare",
       "tags": [
@@ -57,6 +61,7 @@
     },
     {
       "id": "flaming_eye_patch",
+      "unique": true,
       "name": "Flaming Eye Patch",
       "rarity": "Advanced",
       "tags": [
@@ -68,6 +73,7 @@
     },
     {
       "id": "magma_bead",
+      "unique": true,
       "name": "Magma Bead",
       "rarity": "Legendary",
       "tags": [
@@ -101,6 +107,7 @@
     },
     {
       "id": "plasma_helmet",
+      "unique": true,
       "name": "Plasma Helmet",
       "rarity": "Rare",
       "bond": true,
@@ -114,6 +121,7 @@
     },
     {
       "id": "icebound_tejas",
+      "unique": true,
       "name": "Icebound Tejas",
       "rarity": "Rare",
       "bond": true,
@@ -127,6 +135,7 @@
     },
     {
       "id": "ruby_brooch",
+      "unique": true,
       "name": "Ruby Brooch",
       "rarity": "Rare",
       "bond": true,
@@ -140,6 +149,7 @@
     },
     {
       "id": "scale_of_conflict",
+      "unique": true,
       "name": "Scale of Conflict",
       "rarity": "Rare",
       "bond": true,
@@ -153,6 +163,7 @@
     },
     {
       "id": "fire_circus",
+      "unique": true,
       "name": "Fire Circus",
       "rarity": "Rare",
       "tags": [
@@ -164,6 +175,7 @@
     },
     {
       "id": "teros_spirit_powder",
+      "unique": true,
       "name": "Tero's Spirit Powder",
       "rarity": "Advanced",
       "tags": [
@@ -176,6 +188,7 @@
     },
     {
       "id": "flame_bug",
+      "unique": true,
       "name": "Flame Bug",
       "rarity": "Rare",
       "tags": [
@@ -187,6 +200,7 @@
     },
     {
       "id": "meteor_shower",
+      "unique": true,
       "name": "Meteor Shower",
       "rarity": "Legendary",
       "tags": [
@@ -198,6 +212,7 @@
     },
     {
       "id": "fire_arrow",
+      "unique": true,
       "name": "Fire Arrow",
       "rarity": "Advanced",
       "tags": [
@@ -209,6 +224,7 @@
     },
     {
       "id": "fire_bolt",
+      "unique": true,
       "name": "Fire Bolt",
       "rarity": "Common",
       "tags": [
@@ -220,6 +236,7 @@
     },
     {
       "id": "red_planet_observation_log",
+      "unique": true,
       "name": "Red Planet Observation Log",
       "rarity": "Rare",
       "bond": true,

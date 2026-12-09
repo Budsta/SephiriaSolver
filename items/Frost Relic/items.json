@@ -2,6 +2,7 @@
   "items": [
     {
       "id": "scabbard_of_exorcism",
+      "unique": true,
       "name": "Scabbard of Exorcism",
       "rarity": "Advanced",
       "tags": [
@@ -24,6 +25,7 @@
     },
     {
       "id": "voluspa",
+      "unique": true,
       "name": "Voluspa",
       "rarity": "Rare",
       "tags": [
@@ -35,6 +37,7 @@
     },
     {
       "id": "blizzard_hammer",
+      "unique": true,
       "name": "Blizzard Hammer",
       "rarity": "Advanced",
       "tags": [
@@ -57,6 +60,7 @@
     },
     {
       "id": "ice_star",
+      "unique": true,
       "name": "Ice Star",
       "rarity": "Advanced",
       "tags": [
@@ -68,6 +72,7 @@
     },
     {
       "id": "frozen_bow",
+      "unique": true,
       "name": "Frozen Bow",
       "rarity": "Legendary",
       "tags": [
@@ -79,6 +84,7 @@
     },
     {
       "id": "droplet_of_plitvice",
+      "unique": true,
       "name": "Droplet of Plitvice",
       "rarity": "Rare",
       "bond": true,
@@ -92,6 +98,7 @@
     },
     {
       "id": "eternal_eclipse",
+      "unique": true,
       "name": "Eternal Eclipse",
       "rarity": "Rare",
       "bond": true,
@@ -105,6 +112,7 @@
     },
     {
       "id": "guillotine_of_bitter_cold",
+      "unique": true,
       "name": "Guillotine of Bitter Cold",
       "rarity": "Rare",
       "bond": true,
@@ -118,6 +126,7 @@
     },
     {
       "id": "ice_wings",
+      "unique": true,
       "name": "Ice Wings",
       "rarity": "Legendary",
       "tags": [

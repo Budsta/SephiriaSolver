@@ -13,6 +13,7 @@
     },
     {
       "id": "broken_sapphire",
+      "unique": true,
       "name": "Broken Sapphire",
       "rarity": "Rare",
       "tags": [
@@ -24,6 +25,7 @@
     },
     {
       "id": "model_beak",
+      "unique": true,
       "name": "Model Beak",
       "rarity": "Rare",
       "tags": [
@@ -46,6 +48,7 @@
     },
     {
       "id": "cloak_of_verdant_spirit",
+      "unique": true,
       "name": "Cloak of Verdant Spirit",
       "rarity": "Advanced",
       "tags": [
@@ -57,6 +60,7 @@
     },
     {
       "id": "pinwheel",
+      "unique": true,
       "name": "Pinwheel",
       "rarity": "Advanced",
       "tags": [
@@ -69,6 +73,7 @@
     },
     {
       "id": "smoke_screen",
+      "unique": true,
       "name": "Smoke Screen",
       "rarity": "Common",
       "tags": [
@@ -80,6 +85,7 @@
     },
     {
       "id": "battle_bracelet_of_lerid",
+      "unique": true,
       "name": "Battle Bracelet of Lerid",
       "rarity": "Rare",
       "tags": [
@@ -91,6 +97,7 @@
     },
     {
       "id": "elastic_band",
+      "unique": true,
       "name": "Elastic Band",
       "rarity": "Advanced",
       "tags": [
@@ -102,6 +109,7 @@
     },
     {
       "id": "shimmering_eye",
+      "unique": true,
       "name": "Shimmering Eye",
       "rarity": "Rare",
       "bond": true,
@@ -115,6 +123,7 @@
     },
     {
       "id": "green_gi",
+      "unique": true,
       "name": "Green Gi",
       "rarity": "Rare",
       "tags": [
@@ -126,6 +135,7 @@
     },
     {
       "id": "six_leaf_clover",
+      "unique": true,
       "name": "Six-leaf Clover",
       "rarity": "Legendary",
       "tags": [
@@ -137,6 +147,7 @@
     },
     {
       "id": "academy_fountain_pen",
+      "unique": true,
       "name": "Academy Fountain Pen",
       "rarity": "Rare",
       "bond": true,
