@@ -637,6 +637,9 @@ body {
 
 /* ── Rules Dialog ────────────────────────────────────────────────── */
 .rules-overlay {
+  /* Manage row icons and the shared item-card preview width. */
+  --manage-item-sprite-size: clamp(27px, 2.25vw, 39px);
+  --item-card-preview-width: clamp(250px, 21vw, 390px);
   --manage-width: min(96vw, clamp(520px, 62vw, 780px));
   position: fixed;
   inset: 0;
@@ -655,6 +658,7 @@ body {
   pointer-events: none;
 }
 .item-card-preview img {
+  width: var(--item-card-preview-width);
   max-width: 100%;
   max-height: 84vh;
   object-fit: contain;
@@ -973,7 +977,7 @@ body {
 .rules-row.item-rule { flex-direction: column; align-items: stretch; }
 .item-rule-head, .item-column-headings {
   display: grid;
-  grid-template-columns: 16px clamp(18px,1.5vw,26px) minmax(0,1fr) clamp(46px,4vw,60px) clamp(80px,6.5vw,108px) 6ch 8ch 24px;
+  grid-template-columns: 16px var(--manage-item-sprite-size) minmax(0,1fr) clamp(46px,4vw,60px) clamp(80px,6.5vw,108px) 6ch 8ch 24px;
   align-items: center;
   column-gap: clamp(3px,0.45vw,8px);
   font-size: clamp(11px,0.8vw,14px);
@@ -1013,8 +1017,8 @@ body {
 }
 .self-level-stepper button:disabled { opacity: .35; cursor: default; }
 .item-rule-spr {
-  width: clamp(18px,1.5vw,26px);
-  height: clamp(18px,1.5vw,26px);
+  width: var(--manage-item-sprite-size);
+  height: var(--manage-item-sprite-size);
   object-fit: contain;
   image-rendering: pixelated;
   flex-shrink: 0;

@@ -181,7 +181,6 @@ function openRulesDialog() {
   updateRulesApply();
 }
 
-// The card and the inventory icon use the same game-pixel scale.
 function installItemCardPreview(overlay) {
   const preview = document.createElement('aside');
   preview.className = 'item-card-preview';
@@ -198,15 +197,10 @@ function installItemCardPreview(overlay) {
     preview.replaceChildren();
     const def = itemDefOf(target.dataset.cardItem);
     if (!def?.card) return;
-    const sprite = target.querySelector('img');
     const card = new Image();
     card.alt = def.name + ' item card';
     card.hidden = true;
     card.onload = () => {
-      if (!card.isConnected) return;
-      const rect = sprite.getBoundingClientRect();
-      const iconSize = Math.min(rect.width, rect.height);
-      card.style.width = (card.naturalWidth * iconSize / (sprite.naturalWidth || 128)) + 'px';
       card.hidden = false;
     };
     preview.appendChild(card);
