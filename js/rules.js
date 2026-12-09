@@ -172,12 +172,50 @@ function openRulesDialog() {
   held.append(heldTitle, heldList);
   dialog.insertBefore(held, body);
   overlay.appendChild(dialog);
+  installItemCardPreview(overlay);
   document.body.appendChild(overlay);
 
   renderRuleRows();
   renderRuleRest();
   renderItemRules();
   updateRulesApply();
+}
+
+// The card and the inventory icon use the same game-pixel scale.
+function installItemCardPreview(overlay) {
+  const preview = document.createElement('aside');
+  preview.className = 'item-card-preview';
+  preview.setAttribute('aria-label', 'Item card');
+  overlay.appendChild(preview);
+
+  function itemAt(node) {
+    return node instanceof Element ? node.closest('[data-card-item]') : null;
+  }
+
+  overlay.addEventListener('pointerover', event => {
+    const target = itemAt(event.target);
+    if (!target || target === itemAt(event.relatedTarget)) return;
+    preview.replaceChildren();
+    const def = itemDefOf(target.dataset.cardItem);
+    if (!def?.card) return;
+    const sprite = target.querySelector('img');
+    const card = new Image();
+    card.alt = def.name + ' item card';
+    card.hidden = true;
+    card.onload = () => {
+      if (!card.isConnected) return;
+      const rect = sprite.getBoundingClientRect();
+      const iconSize = Math.min(rect.width, rect.height);
+      card.style.width = (card.naturalWidth * iconSize / (sprite.naturalWidth || 128)) + 'px';
+      card.hidden = false;
+    };
+    preview.appendChild(card);
+    card.src = def.card + '?v=2';
+  });
+  overlay.addEventListener('pointerout', event => {
+    const target = itemAt(event.target);
+    if (target && target !== itemAt(event.relatedTarget)) preview.replaceChildren();
+  });
 }
 
 function closeRulesDialog() {
@@ -533,6 +571,7 @@ function renderItemPicker() {
 
     const cell = document.createElement('div');
     cell.className = 'item-picker-cell';
+    cell.dataset.cardItem = def.id;
     cell.title = (def.inert ? `${def.name} — no slot value to reach`
                             : `${def.name} — full potential at ${def.value}`) +
                  (def.note ? '. ' + def.note : '');
@@ -590,6 +629,7 @@ function appendHeldItem(entry, def) {
   const button = document.createElement('button');
   button.type = 'button';
   button.title = `Edit ${def.name}`;
+  button.dataset.cardItem = def.id;
   const img = document.createElement('img');
   img.src = itemSpritePath(def);
   img.alt = '';
@@ -656,6 +696,7 @@ function selfLevelStepper(entry, def) {
 function itemRuleRow(entry, def, idx, rank) {
   const wrap = document.createElement('div');
   wrap.className = 'rules-row item-rule';
+  wrap.dataset.cardItem = def.id;
   wrap.id = `item-rule-${entry.uid}`;
 
   const head = document.createElement('div');

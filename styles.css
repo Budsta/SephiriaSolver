@@ -647,6 +647,23 @@ body {
   z-index: 500;
 }
 
+.item-card-preview {
+  position: absolute;
+  top: 8vh;
+  left: calc(50% + var(--manage-width) / 2 + 8px);
+  right: 8px;
+  pointer-events: none;
+}
+.item-card-preview img {
+  max-width: 100%;
+  max-height: 84vh;
+  object-fit: contain;
+  object-position: top left;
+  image-rendering: pixelated;
+  vertical-align: top;
+}
+#rules-overlay:not(:has([data-card-item]:hover)) .item-card-preview { display: none; }
+
 #held-items { display: none; }
 .picking-items #held-items {
   display: flex;
@@ -682,6 +699,11 @@ body {
 #rules-overlay .rules-dialog { width: var(--manage-width); }
 @media (max-width: 800px) {
   .rules-overlay { --manage-width: 96vw; }
+  .item-card-preview {
+    left: auto;
+    right: 2vw;
+    max-width: 42vw;
+  }
   .picking-items #held-items {
     position: static;
     width: 100%;
