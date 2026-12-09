@@ -40,6 +40,7 @@
     {
       "id": "golden_needle",
       "name": "Golden Needle of the North",
+      "rarity": "Rare",
       "sprite": "Golden Needle of the North",
       "value": 2,
       "pins": [{ "dx": 0, "dy": 1, "label": "above", "glyph": "↑" }],
@@ -48,6 +49,7 @@
     {
       "id": "multipurpose_belt",
       "name": "Multipurpose Belt",
+      "rarity": "Rare",
       "sprite": "Multipurpose Belt",
       "value": 3,
       "posClass": "bottom",
@@ -75,6 +77,7 @@
     {
       "id": "giant_telescope",
       "name": "Giant Telescope",
+      "rarity": "Rare",
       "sprite": "Giant Telescope",
       "value": 1,
       "scope": "neighbors8",
@@ -84,6 +87,7 @@
     {
       "id": "warm_stone",
       "name": "Warm Stone",
+      "rarity": "Rare",
       "sprite": "Warm Stone",
       "value": 3,
       "posClass": "innermost",
@@ -129,6 +133,7 @@
     {
       "id": "sword_training_manual",
       "name": "Sword Training Manual",
+      "rarity": "Rare",
       "sprite": "Sword Training Manual",
       "value": 2,
       "posClass": "top",
@@ -164,6 +169,7 @@
     {
       "id": "glowing_hourglass",
       "name": "Glowing Hourglass",
+      "rarity": "Rare",
       "sprite": "Glowing Hourglass",
       "value": 2,
       "pins": [

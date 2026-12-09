@@ -3,22 +3,24 @@
     {
       "id": "eternal_eclipse",
       "name": "Eternal Eclipse",
+      "rarity": "Rare",
       "tags": [
         "Solar Blade",
         "Frost Relic"
       ],
-      "sprite": "sprites/eternal-eclipse.png",
+      "sprite": "journal/eternal-eclipse.png",
       "card": "cards/eternal-eclipse.png",
       "value": 3
     },
     {
       "id": "sun_of_the_archives",
       "name": "Sun of the Archives",
+      "rarity": "Rare",
       "tags": [
         "Solar Blade",
         "Academy"
       ],
-      "sprite": "sprites/sun-of-the-archives.png",
+      "sprite": "journal/sun-of-the-archives.png",
       "card": "cards/sun-of-the-archives.png",
       "value": 4
     },
@@ -68,10 +70,11 @@
     {
       "id": "crimson_sunset",
       "name": "Crimson Sunset",
+      "rarity": "Rare",
       "tags": [
         "Solar Blade"
       ],
-      "sprite": "sprites/crimson-sunset.png",
+      "sprite": "journal/crimson-sunset.png",
       "card": "cards/crimson-sunset.png",
       "value": 4
     },
@@ -132,10 +135,11 @@
     {
       "id": "meteorite_earrings",
       "name": "Meteorite Earrings",
+      "rarity": "Rare",
       "tags": [
         "Solar Blade"
       ],
-      "sprite": "sprites/meteorite-earrings.png",
+      "sprite": "journal/meteorite-earrings.png",
       "card": "cards/meteorite-earrings.png",
       "value": 2
     }

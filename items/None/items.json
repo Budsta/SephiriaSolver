@@ -21,8 +21,9 @@
     {
       "id": "pouch_of_black_tea",
       "name": "Pouch of Black Tea",
+      "rarity": "Rare",
       "tags": [],
-      "sprite": "sprites/pouch-of-black-tea.png",
+      "sprite": "journal/pouch-of-black-tea.png",
       "card": "cards/pouch-of-black-tea.png",
       "value": 2
     },
@@ -38,8 +39,9 @@
     {
       "id": "toxic_spore_pouch",
       "name": "Toxic Spore Pouch",
+      "rarity": "Rare",
       "tags": [],
-      "sprite": "sprites/toxic-spore-pouch.png",
+      "sprite": "journal/toxic-spore-pouch.png",
       "card": "cards/toxic-spore-pouch.png",
       "value": 3
     },
@@ -64,8 +66,9 @@
     {
       "id": "golden_needle",
       "name": "Golden Needle of the North",
+      "rarity": "Rare",
       "tags": [],
-      "sprite": "sprites/golden-needle-of-the-north.png",
+      "sprite": "journal/golden-needle-of-the-north.png",
       "card": "cards/golden-needle-of-the-north.png",
       "value": 2
     },

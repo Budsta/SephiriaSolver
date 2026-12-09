@@ -36,10 +36,11 @@
     {
       "id": "fluffy_fur_gloves",
       "name": "Fluffy Fur Gloves",
+      "rarity": "Rare",
       "tags": [
         "Glacier"
       ],
-      "sprite": "sprites/fluffy-fur-gloves.png",
+      "sprite": "journal/fluffy-fur-gloves.png",
       "card": "cards/fluffy-fur-gloves.png",
       "value": 4
     },
@@ -57,10 +58,11 @@
     {
       "id": "feet_of_the_ice_gull",
       "name": "Feet of the Ice Gull",
+      "rarity": "Rare",
       "tags": [
         "Glacier"
       ],
-      "sprite": "sprites/feet-of-the-ice-gull.png",
+      "sprite": "journal/feet-of-the-ice-gull.png",
       "card": "cards/feet-of-the-ice-gull.png",
       "value": 3
     },
@@ -78,10 +80,11 @@
     {
       "id": "rain_of_arrows",
       "name": "Rain of Arrows",
+      "rarity": "Rare",
       "tags": [
         "Glacier"
       ],
-      "sprite": "sprites/rain-of-arrows.png",
+      "sprite": "journal/rain-of-arrows.png",
       "card": "cards/rain-of-arrows.png",
       "value": 3
     },
@@ -99,10 +102,11 @@
     {
       "id": "ice_vine",
       "name": "Ice Vine",
+      "rarity": "Rare",
       "tags": [
         "Glacier"
       ],
-      "sprite": "sprites/ice-vine.png",
+      "sprite": "journal/ice-vine.png",
       "card": "cards/ice-vine.png",
       "value": 2
     },
@@ -121,55 +125,60 @@
     {
       "id": "snow_mountain_long_eared_bat",
       "name": "Snow Mountain Long-eared Bat",
+      "rarity": "Rare",
       "tags": [
         "Glacier",
         "Wind Song"
       ],
-      "sprite": "sprites/snow-mountain-long-eared-bat.png",
+      "sprite": "journal/snow-mountain-long-eared-bat.png",
       "card": "cards/snow-mountain-long-eared-bat.png",
       "value": 4
     },
     {
       "id": "eternal_winter",
       "name": "Eternal Winter",
+      "rarity": "Rare",
       "tags": [
         "Glacier",
         "Sturdy"
       ],
-      "sprite": "sprites/eternal-winter.png",
+      "sprite": "journal/eternal-winter.png",
       "card": "cards/eternal-winter.png",
       "value": 2
     },
     {
       "id": "thunderfrost_butterfly",
       "name": "Thunderfrost Butterfly",
+      "rarity": "Rare",
       "tags": [
         "Storm Cloud",
         "Glacier"
       ],
-      "sprite": "sprites/thunderfrost-butterfly.png",
+      "sprite": "journal/thunderfrost-butterfly.png",
       "card": "cards/thunderfrost-butterfly.png",
       "value": 3
     },
     {
       "id": "icebound_tejas",
       "name": "Icebound Tejas",
+      "rarity": "Rare",
       "tags": [
         "Ember",
         "Glacier"
       ],
-      "sprite": "sprites/icebound-tejas.png",
+      "sprite": "journal/icebound-tejas.png",
       "card": "cards/icebound-tejas.png",
       "value": 3
     },
     {
       "id": "scale_of_conflict",
       "name": "Scale of Conflict",
+      "rarity": "Rare",
       "tags": [
         "Ember",
         "Glacier"
       ],
-      "sprite": "sprites/scale-of-conflict.png",
+      "sprite": "journal/scale-of-conflict.png",
       "card": "cards/scale-of-conflict.png",
       "value": 5
     },
@@ -186,20 +195,22 @@
     {
       "id": "ice_bug",
       "name": "Ice Bug",
+      "rarity": "Rare",
       "tags": [
         "Glacier"
       ],
-      "sprite": "sprites/ice-bug.png",
+      "sprite": "journal/ice-bug.png",
       "card": "cards/ice-bug.png",
       "value": 5
     },
     {
       "id": "frozen_egg",
       "name": "Frozen Egg",
+      "rarity": "Rare",
       "tags": [
         "Glacier"
       ],
-      "sprite": "sprites/frozen-egg.png",
+      "sprite": "journal/frozen-egg.png",
       "card": "cards/frozen-egg.png",
       "value": 3
     },

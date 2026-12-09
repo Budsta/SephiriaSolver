@@ -14,20 +14,22 @@
     {
       "id": "angry_potato",
       "name": "Angry Potato",
+      "rarity": "Rare",
       "tags": [
         "Alchemy"
       ],
-      "sprite": "sprites/angry-potato.png",
+      "sprite": "journal/angry-potato.png",
       "card": "cards/angry-potato.png",
       "value": 3
     },
     {
       "id": "travelers_blessing",
       "name": "Traveler's Blessing",
+      "rarity": "Rare",
       "tags": [
         "Alchemy"
       ],
-      "sprite": "sprites/travelers-blessing.png",
+      "sprite": "journal/travelers-blessing.png",
       "card": "cards/travelers-blessing.png",
       "value": 2
     },
@@ -45,10 +47,11 @@
     {
       "id": "wagners_glass_bottle",
       "name": "Wagner's Glass Bottle",
+      "rarity": "Rare",
       "tags": [
         "Alchemy"
       ],
-      "sprite": "sprites/wagners-glass-bottle.png",
+      "sprite": "journal/wagners-glass-bottle.png",
       "card": "cards/wagners-glass-bottle.png",
       "value": 3
     }

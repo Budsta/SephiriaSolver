@@ -3,10 +3,11 @@
     {
       "id": "bicorn_pipe",
       "name": "Bicorn Pipe",
+      "rarity": "Rare",
       "tags": [
         "Academy"
       ],
-      "sprite": "sprites/bicorn-pipe.png",
+      "sprite": "journal/bicorn-pipe.png",
       "card": "cards/bicorn-pipe.png",
       "value": 5
     },
@@ -77,20 +78,22 @@
     {
       "id": "jeweled_armor",
       "name": "Jeweled Armor",
+      "rarity": "Rare",
       "tags": [
         "Academy"
       ],
-      "sprite": "sprites/jeweled-armor.png",
+      "sprite": "journal/jeweled-armor.png",
       "card": "cards/jeweled-armor.png",
       "value": 2
     },
     {
       "id": "glowing_hourglass",
       "name": "Glowing Hourglass",
+      "rarity": "Rare",
       "tags": [
         "Academy"
       ],
-      "sprite": "sprites/glowing-hourglass.png",
+      "sprite": "journal/glowing-hourglass.png",
       "card": "cards/glowing-hourglass.png",
       "value": 2
     },
@@ -108,86 +111,94 @@
     {
       "id": "meditation_book",
       "name": "Meditation Book",
+      "rarity": "Rare",
       "tags": [
         "Academy"
       ],
-      "sprite": "sprites/meditation-book.png",
+      "sprite": "journal/meditation-book.png",
       "card": "cards/meditation-book.png",
       "value": 3
     },
     {
       "id": "sun_of_the_archives",
       "name": "Sun of the Archives",
+      "rarity": "Rare",
       "tags": [
         "Solar Blade",
         "Academy"
       ],
-      "sprite": "sprites/sun-of-the-archives.png",
+      "sprite": "journal/sun-of-the-archives.png",
       "card": "cards/sun-of-the-archives.png",
       "value": 4
     },
     {
       "id": "jolows_watering_can",
       "name": "Jolow's Watering Can",
+      "rarity": "Rare",
       "tags": [
         "Lake",
         "Academy"
       ],
-      "sprite": "sprites/jolows-watering-can.png",
+      "sprite": "journal/jolows-watering-can.png",
       "card": "cards/jolows-watering-can.png",
       "value": 4
     },
     {
       "id": "academy_fountain_pen",
       "name": "Academy Fountain Pen",
+      "rarity": "Rare",
       "tags": [
         "Shadow",
         "Academy"
       ],
-      "sprite": "sprites/academy-fountain-pen.png",
+      "sprite": "journal/academy-fountain-pen.png",
       "card": "cards/academy-fountain-pen.png",
       "value": 4
     },
     {
       "id": "tuning_fork",
       "name": "Tuning Fork",
+      "rarity": "Rare",
       "tags": [
         "Academy",
         "Sturdy"
       ],
-      "sprite": "sprites/tuning-fork.png",
+      "sprite": "journal/tuning-fork.png",
       "card": "cards/tuning-fork.png",
       "value": 4
     },
     {
       "id": "shield_bag",
       "name": "Shield Bag",
+      "rarity": "Rare",
       "tags": [
         "Guardian",
         "Academy"
       ],
-      "sprite": "sprites/shield-bag.png",
+      "sprite": "journal/shield-bag.png",
       "card": "cards/shield-bag.png",
       "value": 3
     },
     {
       "id": "academy_brigandine",
       "name": "Academy Brigandine",
+      "rarity": "Rare",
       "tags": [
         "Guardian",
         "Academy"
       ],
-      "sprite": "sprites/academy-brigandine.png",
+      "sprite": "journal/academy-brigandine.png",
       "card": "cards/academy-brigandine.png",
       "value": 5
     },
     {
       "id": "battle_mages_gloves",
       "name": "Battle Mage's Gloves",
+      "rarity": "Rare",
       "tags": [
         "Academy"
       ],
-      "sprite": "sprites/battle-mages-gloves.png",
+      "sprite": "journal/battle-mages-gloves.png",
       "card": "cards/battle-mages-gloves.png",
       "value": 3
     },

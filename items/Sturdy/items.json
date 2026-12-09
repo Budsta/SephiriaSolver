@@ -68,10 +68,11 @@
     {
       "id": "bronze_mirror_fragment",
       "name": "Bronze Mirror Fragment",
+      "rarity": "Rare",
       "tags": [
         "Sturdy"
       ],
-      "sprite": "sprites/bronze-mirror-fragment.png",
+      "sprite": "journal/bronze-mirror-fragment.png",
       "card": "cards/bronze-mirror-fragment.png",
       "value": 3
     },
@@ -165,20 +166,22 @@
     {
       "id": "brass_mirror_fragment",
       "name": "Brass Mirror Fragment",
+      "rarity": "Rare",
       "tags": [
         "Sturdy"
       ],
-      "sprite": "sprites/brass-mirror-fragment.png",
+      "sprite": "journal/brass-mirror-fragment.png",
       "card": "cards/brass-mirror-fragment.png",
       "value": 3
     },
     {
       "id": "reloading_wooden_crate",
       "name": "Reloading Wooden Crate",
+      "rarity": "Rare",
       "tags": [
         "Sturdy"
       ],
-      "sprite": "sprites/reloading-wooden-crate.png",
+      "sprite": "journal/reloading-wooden-crate.png",
       "card": "cards/reloading-wooden-crate.png",
       "value": 4
     },
@@ -302,21 +305,23 @@
     {
       "id": "vital_touch",
       "name": "Vital Touch",
+      "rarity": "Rare",
       "tags": [
         "Sturdy"
       ],
-      "sprite": "sprites/vital-touch.png",
+      "sprite": "journal/vital-touch.png",
       "card": "cards/vital-touch.png",
       "value": 5
     },
     {
       "id": "tuning_fork",
       "name": "Tuning Fork",
+      "rarity": "Rare",
       "tags": [
         "Alchemy",
         "Sturdy"
       ],
-      "sprite": "sprites/tuning-fork.png",
+      "sprite": "journal/tuning-fork.png",
       "card": "cards/tuning-fork.png",
       "value": 4
     },
@@ -333,20 +338,22 @@
     {
       "id": "yakumo_short_blade",
       "name": "Yakumo Short Blade",
+      "rarity": "Rare",
       "tags": [
         "Sturdy"
       ],
-      "sprite": "sprites/yakumo-short-blade.png",
+      "sprite": "journal/yakumo-short-blade.png",
       "card": "cards/yakumo-short-blade.png",
       "value": 3
     },
     {
       "id": "bunnyville_guard_helmet",
       "name": "Bunnyville Guard Helmet",
+      "rarity": "Rare",
       "tags": [
         "Sturdy"
       ],
-      "sprite": "sprites/bunnyville-guard-helmet.png",
+      "sprite": "journal/bunnyville-guard-helmet.png",
       "card": "cards/bunnyville-guard-helmet.png",
       "value": 3
     },
@@ -363,10 +370,11 @@
     {
       "id": "agma_projection_sword_no_190_191",
       "name": "Agma Projection Sword No. 190, 191",
+      "rarity": "Rare",
       "tags": [
         "Sturdy"
       ],
-      "sprite": "sprites/agma-projection-sword-no-190-191.png",
+      "sprite": "journal/agma-projection-sword-no-190-191.png",
       "card": "cards/agma-projection-sword-no-190-191.png",
       "value": 7
     },
@@ -384,11 +392,12 @@
     {
       "id": "eternal_winter",
       "name": "Eternal Winter",
+      "rarity": "Rare",
       "tags": [
         "Glacier",
         "Sturdy"
       ],
-      "sprite": "sprites/eternal-winter.png",
+      "sprite": "journal/eternal-winter.png",
       "card": "cards/eternal-winter.png",
       "value": 2
     }

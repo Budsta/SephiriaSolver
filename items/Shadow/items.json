@@ -14,30 +14,33 @@
     {
       "id": "broken_sapphire",
       "name": "Broken Sapphire",
+      "rarity": "Rare",
       "tags": [
         "Shadow"
       ],
-      "sprite": "sprites/broken-sapphire.png",
+      "sprite": "journal/broken-sapphire.png",
       "card": "cards/broken-sapphire.png",
       "value": 2
     },
     {
       "id": "model_beak",
       "name": "Model Beak",
+      "rarity": "Rare",
       "tags": [
         "Shadow"
       ],
-      "sprite": "sprites/model-beak.png",
+      "sprite": "journal/model-beak.png",
       "card": "cards/model-beak.png",
       "value": 4
     },
     {
       "id": "magic_glasses",
       "name": "Magic Glasses",
+      "rarity": "Rare",
       "tags": [
         "Shadow"
       ],
-      "sprite": "sprites/magic-glasses.png",
+      "sprite": "journal/magic-glasses.png",
       "card": "cards/magic-glasses.png",
       "value": 3
     },
@@ -78,10 +81,11 @@
     {
       "id": "battle_bracelet_of_lerid",
       "name": "Battle Bracelet of Lerid",
+      "rarity": "Rare",
       "tags": [
         "Shadow"
       ],
-      "sprite": "sprites/battle-bracelet-of-lerid.png",
+      "sprite": "journal/battle-bracelet-of-lerid.png",
       "card": "cards/battle-bracelet-of-lerid.png",
       "value": 3
     },
@@ -99,21 +103,23 @@
     {
       "id": "shimmering_eye",
       "name": "Shimmering Eye",
+      "rarity": "Rare",
       "tags": [
         "Shadow",
         "Precision"
       ],
-      "sprite": "sprites/shimmering-eye.png",
+      "sprite": "journal/shimmering-eye.png",
       "card": "cards/shimmering-eye.png",
       "value": 4
     },
     {
       "id": "green_gi",
       "name": "Green Gi",
+      "rarity": "Rare",
       "tags": [
         "Shadow"
       ],
-      "sprite": "sprites/green-gi.png",
+      "sprite": "journal/green-gi.png",
       "card": "cards/green-gi.png",
       "value": 3
     },
@@ -130,11 +136,12 @@
     {
       "id": "academy_fountain_pen",
       "name": "Academy Fountain Pen",
+      "rarity": "Rare",
       "tags": [
         "Shadow",
         "Academy"
       ],
-      "sprite": "sprites/academy-fountain-pen.png",
+      "sprite": "journal/academy-fountain-pen.png",
       "card": "cards/academy-fountain-pen.png",
       "value": 4
     }

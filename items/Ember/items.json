@@ -36,20 +36,22 @@
     {
       "id": "ball_of_red_yarn",
       "name": "Ball of Red Yarn",
+      "rarity": "Rare",
       "tags": [
         "Ember"
       ],
-      "sprite": "sprites/ball-of-red-yarn.png",
+      "sprite": "journal/ball-of-red-yarn.png",
       "card": "cards/ball-of-red-yarn.png",
       "value": 4
     },
     {
       "id": "flame_herb_root",
       "name": "Flame Herb Root",
+      "rarity": "Rare",
       "tags": [
         "Ember"
       ],
-      "sprite": "sprites/flame-herb-root.png",
+      "sprite": "journal/flame-herb-root.png",
       "card": "cards/flame-herb-root.png",
       "value": 2
     },
@@ -99,54 +101,59 @@
     {
       "id": "plasma_helmet",
       "name": "Plasma Helmet",
+      "rarity": "Rare",
       "tags": [
         "Ember",
         "Magitech"
       ],
-      "sprite": "sprites/plasma-helmet.png",
+      "sprite": "journal/plasma-helmet.png",
       "card": "cards/plasma-helmet.png",
       "value": 4
     },
     {
       "id": "icebound_tejas",
       "name": "Icebound Tejas",
+      "rarity": "Rare",
       "tags": [
         "Ember",
         "Glacier"
       ],
-      "sprite": "sprites/icebound-tejas.png",
+      "sprite": "journal/icebound-tejas.png",
       "card": "cards/icebound-tejas.png",
       "value": 3
     },
     {
       "id": "ruby_brooch",
       "name": "Ruby Brooch",
+      "rarity": "Rare",
       "tags": [
         "Storm Cloud",
         "Ember"
       ],
-      "sprite": "sprites/ruby-brooch.png",
+      "sprite": "journal/ruby-brooch.png",
       "card": "cards/ruby-brooch.png",
       "value": 3
     },
     {
       "id": "scale_of_conflict",
       "name": "Scale of Conflict",
+      "rarity": "Rare",
       "tags": [
         "Ember",
         "Glacier"
       ],
-      "sprite": "sprites/scale-of-conflict.png",
+      "sprite": "journal/scale-of-conflict.png",
       "card": "cards/scale-of-conflict.png",
       "value": 5
     },
     {
       "id": "fire_circus",
       "name": "Fire Circus",
+      "rarity": "Rare",
       "tags": [
         "Ember"
       ],
-      "sprite": "sprites/fire-circus.png",
+      "sprite": "journal/fire-circus.png",
       "card": "cards/fire-circus.png",
       "value": 3
     },
@@ -165,10 +172,11 @@
     {
       "id": "flame_bug",
       "name": "Flame Bug",
+      "rarity": "Rare",
       "tags": [
         "Ember"
       ],
-      "sprite": "sprites/flame-bug.png",
+      "sprite": "journal/flame-bug.png",
       "card": "cards/flame-bug.png",
       "value": 5
     },
@@ -207,11 +215,12 @@
     {
       "id": "red_planet_observation_log",
       "name": "Red Planet Observation Log",
+      "rarity": "Rare",
       "tags": [
         "Planet",
         "Ember"
       ],
-      "sprite": "sprites/red-planet-observation-log.png",
+      "sprite": "journal/red-planet-observation-log.png",
       "card": "cards/red-planet-observation-log.png",
       "value": 0
     },

@@ -14,10 +14,11 @@
     {
       "id": "sword_training_manual",
       "name": "Sword Training Manual",
+      "rarity": "Rare",
       "tags": [
         "Wind Song"
       ],
-      "sprite": "sprites/sword-training-manual.png",
+      "sprite": "journal/sword-training-manual.png",
       "card": "cards/sword-training-manual.png",
       "value": 2
     },
@@ -68,10 +69,11 @@
     {
       "id": "clear_cube",
       "name": "Clear Cube",
+      "rarity": "Rare",
       "tags": [
         "Wind Song"
       ],
-      "sprite": "sprites/clear-cube.png",
+      "sprite": "journal/clear-cube.png",
       "card": "cards/clear-cube.png",
       "value": 4
     },
@@ -133,54 +135,59 @@
     {
       "id": "snow_mountain_long_eared_bat",
       "name": "Snow Mountain Long-eared Bat",
+      "rarity": "Rare",
       "tags": [
         "Glacier",
         "Wind Song"
       ],
-      "sprite": "sprites/snow-mountain-long-eared-bat.png",
+      "sprite": "journal/snow-mountain-long-eared-bat.png",
       "card": "cards/snow-mountain-long-eared-bat.png",
       "value": 4
     },
     {
       "id": "sheet_music_galaxy",
       "name": "Sheet Music 'Galaxy'",
+      "rarity": "Rare",
       "tags": [
         "Planet",
         "Wind Song"
       ],
-      "sprite": "sprites/sheet-music-galaxy.png",
+      "sprite": "journal/sheet-music-galaxy.png",
       "card": "cards/sheet-music-galaxy.png",
       "value": 2
     },
     {
       "id": "rock_elephant",
       "name": "Rock Elephant",
+      "rarity": "Rare",
       "tags": [
         "Guardian",
         "Wind Song"
       ],
-      "sprite": "sprites/rock-elephant.png",
+      "sprite": "journal/rock-elephant.png",
       "card": "cards/rock-elephant.png",
       "value": 4
     },
     {
       "id": "sheet_music_the_typhoon",
       "name": "Sheet Music 'The Typhoon'",
+      "rarity": "Rare",
       "tags": [
         "Storm Cloud",
         "Wind Song"
       ],
-      "sprite": "sprites/sheet-music-the-typhoon.png",
+      "sprite": "journal/sheet-music-the-typhoon.png",
       "card": "cards/sheet-music-the-typhoon.png",
       "value": 2
     },
     {
       "id": "wanderers_necklace",
       "name": "Wanderer's Necklace",
+      "rarity": "Rare",
       "tags": [
         "Wind Song"
       ],
-      "sprite": "sprites/wanderers-necklace.png",
+      "sprite": "journal/wanderers-necklace.png",
       "card": "cards/wanderers-necklace.png",
       "value": 2
     },
@@ -197,10 +204,11 @@
     {
       "id": "banner_of_encouragement",
       "name": "Banner of Encouragement",
+      "rarity": "Rare",
       "tags": [
         "Wind Song"
       ],
-      "sprite": "sprites/banner-of-encouragement.png",
+      "sprite": "journal/banner-of-encouragement.png",
       "card": "cards/banner-of-encouragement.png",
       "value": 2
     },

@@ -3,10 +3,11 @@
     {
       "id": "serens_rushed_letter",
       "name": "Seren's Rushed Letter",
+      "rarity": "Rare",
       "tags": [
         "Guardian"
       ],
-      "sprite": "sprites/serens-rushed-letter.png",
+      "sprite": "journal/serens-rushed-letter.png",
       "card": "cards/serens-rushed-letter.png",
       "value": 2
     },
@@ -23,10 +24,11 @@
     {
       "id": "pan_lid",
       "name": "Pan Lid",
+      "rarity": "Rare",
       "tags": [
         "Guardian"
       ],
-      "sprite": "sprites/pan-lid.png",
+      "sprite": "journal/pan-lid.png",
       "card": "cards/pan-lid.png",
       "value": 5
     },
@@ -88,53 +90,58 @@
     {
       "id": "hand_mirror",
       "name": "Hand Mirror",
+      "rarity": "Rare",
       "tags": [
         "Guardian"
       ],
-      "sprite": "sprites/hand-mirror.png",
+      "sprite": "journal/hand-mirror.png",
       "card": "cards/hand-mirror.png",
       "value": 2
     },
     {
       "id": "academy_brigandine",
       "name": "Academy Brigandine",
+      "rarity": "Rare",
       "tags": [
         "Guardian",
         "Academy"
       ],
-      "sprite": "sprites/academy-brigandine.png",
+      "sprite": "journal/academy-brigandine.png",
       "card": "cards/academy-brigandine.png",
       "value": 5
     },
     {
       "id": "lizard_plate_armor",
       "name": "Lizard Plate Armor",
+      "rarity": "Rare",
       "tags": [
         "Guardian"
       ],
-      "sprite": "sprites/lizard-plate-armor.png",
+      "sprite": "journal/lizard-plate-armor.png",
       "card": "cards/lizard-plate-armor.png",
       "value": 4
     },
     {
       "id": "rock_elephant",
       "name": "Rock Elephant",
+      "rarity": "Rare",
       "tags": [
         "Guardian",
         "Wind Song"
       ],
-      "sprite": "sprites/rock-elephant.png",
+      "sprite": "journal/rock-elephant.png",
       "card": "cards/rock-elephant.png",
       "value": 4
     },
     {
       "id": "shield_bag",
       "name": "Shield Bag",
+      "rarity": "Rare",
       "tags": [
         "Guardian",
         "Academy"
       ],
-      "sprite": "sprites/shield-bag.png",
+      "sprite": "journal/shield-bag.png",
       "card": "cards/shield-bag.png",
       "value": 3
     },

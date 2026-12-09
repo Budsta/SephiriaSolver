@@ -37,30 +37,33 @@
     {
       "id": "slim_cushion",
       "name": "Slim Cushion",
+      "rarity": "Rare",
       "tags": [
         "Companion"
       ],
-      "sprite": "sprites/slim-cushion.png",
+      "sprite": "journal/slim-cushion.png",
       "card": "cards/slim-cushion.png",
       "value": 6
     },
     {
       "id": "alfonsos_horn",
       "name": "Alfonso's Horn",
+      "rarity": "Rare",
       "tags": [
         "Companion"
       ],
-      "sprite": "sprites/alfonsos-horn.png",
+      "sprite": "journal/alfonsos-horn.png",
       "card": "cards/alfonsos-horn.png",
       "value": 7
     },
     {
       "id": "hiring_crest_collin",
       "name": "Hiring Crest \"Collin\"",
+      "rarity": "Rare",
       "tags": [
         "Companion"
       ],
-      "sprite": "sprites/hiring-crest-collin.png",
+      "sprite": "journal/hiring-crest-collin.png",
       "card": "cards/hiring-crest-collin.png",
       "value": 2
     },
@@ -102,11 +105,12 @@
     {
       "id": "tactical_manual",
       "name": "Tactical Manual",
+      "rarity": "Rare",
       "tags": [
         "Companion",
         "Precision"
       ],
-      "sprite": "sprites/tactical-manual.png",
+      "sprite": "journal/tactical-manual.png",
       "card": "cards/tactical-manual.png",
       "value": 3
     },
@@ -135,11 +139,12 @@
     {
       "id": "flux_coupler_mk_2",
       "name": "Flux Coupler Mk.2",
+      "rarity": "Rare",
       "tags": [
         "Storm Cloud",
         "Companion"
       ],
-      "sprite": "sprites/flux-coupler-mk-2.png",
+      "sprite": "journal/flux-coupler-mk-2.png",
       "card": "cards/flux-coupler-mk-2.png",
       "value": 3
     }

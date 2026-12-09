@@ -25,20 +25,22 @@
     {
       "id": "white_eggshell",
       "name": "White Eggshell",
+      "rarity": "Rare",
       "tags": [
         "Mystic"
       ],
-      "sprite": "sprites/white-eggshell.png",
+      "sprite": "journal/white-eggshell.png",
       "card": "cards/white-eggshell.png",
       "value": 4
     },
     {
       "id": "blood_stone_ring",
       "name": "Blood Stone Ring",
+      "rarity": "Rare",
       "tags": [
         "Mystic"
       ],
-      "sprite": "sprites/blood-stone-ring.png",
+      "sprite": "journal/blood-stone-ring.png",
       "card": "cards/blood-stone-ring.png",
       "value": 2
     },
@@ -87,20 +89,22 @@
     {
       "id": "multipurpose_belt",
       "name": "Multipurpose Belt",
+      "rarity": "Rare",
       "tags": [
         "Mystic"
       ],
-      "sprite": "sprites/multipurpose-belt.png",
+      "sprite": "journal/multipurpose-belt.png",
       "card": "cards/multipurpose-belt.png",
       "value": 3
     },
     {
       "id": "blue_ring",
       "name": "Blue Ring",
+      "rarity": "Rare",
       "tags": [
         "Mystic"
       ],
-      "sprite": "sprites/blue-ring.png",
+      "sprite": "journal/blue-ring.png",
       "card": "cards/blue-ring.png",
       "value": 3
     },

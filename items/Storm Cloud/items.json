@@ -112,54 +112,59 @@
     {
       "id": "lightning_stone",
       "name": "Lightning Stone",
+      "rarity": "Rare",
       "tags": [
         "Storm Cloud"
       ],
-      "sprite": "sprites/lightning-stone.png",
+      "sprite": "journal/lightning-stone.png",
       "card": "cards/lightning-stone.png",
       "value": 6
     },
     {
       "id": "flux_coupler_mk_2",
       "name": "Flux Coupler Mk.2",
+      "rarity": "Rare",
       "tags": [
         "Storm Cloud",
         "Companion"
       ],
-      "sprite": "sprites/flux-coupler-mk-2.png",
+      "sprite": "journal/flux-coupler-mk-2.png",
       "card": "cards/flux-coupler-mk-2.png",
       "value": 3
     },
     {
       "id": "sheet_music_the_typhoon",
       "name": "Sheet Music 'The Typhoon'",
+      "rarity": "Rare",
       "tags": [
         "Storm Cloud",
         "Wind Song"
       ],
-      "sprite": "sprites/sheet-music-the-typhoon.png",
+      "sprite": "journal/sheet-music-the-typhoon.png",
       "card": "cards/sheet-music-the-typhoon.png",
       "value": 2
     },
     {
       "id": "thunderfrost_butterfly",
       "name": "Thunderfrost Butterfly",
+      "rarity": "Rare",
       "tags": [
         "Storm Cloud",
         "Glacier"
       ],
-      "sprite": "sprites/thunderfrost-butterfly.png",
+      "sprite": "journal/thunderfrost-butterfly.png",
       "card": "cards/thunderfrost-butterfly.png",
       "value": 3
     },
     {
       "id": "ruby_brooch",
       "name": "Ruby Brooch",
+      "rarity": "Rare",
       "tags": [
         "Storm Cloud",
         "Ember"
       ],
-      "sprite": "sprites/ruby-brooch.png",
+      "sprite": "journal/ruby-brooch.png",
       "card": "cards/ruby-brooch.png",
       "value": 3
     },

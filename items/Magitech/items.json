@@ -79,10 +79,11 @@
     {
       "id": "kirins_horn",
       "name": "Kirin's Horn",
+      "rarity": "Rare",
       "tags": [
         "Magitech"
       ],
-      "sprite": "sprites/kirins-horn.png",
+      "sprite": "journal/kirins-horn.png",
       "card": "cards/kirins-horn.png",
       "value": 2
     },
@@ -101,10 +102,11 @@
     {
       "id": "zap_bug",
       "name": "Zap Bug",
+      "rarity": "Rare",
       "tags": [
         "Magitech"
       ],
-      "sprite": "sprites/zap-bug.png",
+      "sprite": "journal/zap-bug.png",
       "card": "cards/zap-bug.png",
       "value": 5
     },
@@ -122,22 +124,24 @@
     {
       "id": "guillotine_of_bitter_cold",
       "name": "Guillotine of Bitter Cold",
+      "rarity": "Rare",
       "tags": [
         "Frost Relic",
         "Magitech"
       ],
-      "sprite": "sprites/guillotine-of-bitter-cold.png",
+      "sprite": "journal/guillotine-of-bitter-cold.png",
       "card": "cards/guillotine-of-bitter-cold.png",
       "value": 2
     },
     {
       "id": "plasma_helmet",
       "name": "Plasma Helmet",
+      "rarity": "Rare",
       "tags": [
         "Ember",
         "Magitech"
       ],
-      "sprite": "sprites/plasma-helmet.png",
+      "sprite": "journal/plasma-helmet.png",
       "card": "cards/plasma-helmet.png",
       "value": 4
     },
@@ -154,10 +158,11 @@
     {
       "id": "thunder_armor",
       "name": "Thunder Armor",
+      "rarity": "Rare",
       "tags": [
         "Magitech"
       ],
-      "sprite": "sprites/thunder-armor.png",
+      "sprite": "journal/thunder-armor.png",
       "card": "cards/thunder-armor.png",
       "value": 4
     }

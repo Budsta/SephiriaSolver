@@ -14,30 +14,33 @@
     {
       "id": "warm_stone",
       "name": "Warm Stone",
+      "rarity": "Rare",
       "tags": [
         "Precision"
       ],
-      "sprite": "sprites/warm-stone.png",
+      "sprite": "journal/warm-stone.png",
       "card": "cards/warm-stone.png",
       "value": 3
     },
     {
       "id": "golden_crown_of_arrogance",
       "name": "Golden Crown of Arrogance",
+      "rarity": "Rare",
       "tags": [
         "Precision"
       ],
-      "sprite": "sprites/golden-crown-of-arrogance.png",
+      "sprite": "journal/golden-crown-of-arrogance.png",
       "card": "cards/golden-crown-of-arrogance.png",
       "value": 4
     },
     {
       "id": "library_minute_hand_miniature",
       "name": "Library Minute Hand Miniature",
+      "rarity": "Rare",
       "tags": [
         "Precision"
       ],
-      "sprite": "sprites/library-minute-hand-miniature.png",
+      "sprite": "journal/library-minute-hand-miniature.png",
       "card": "cards/library-minute-hand-miniature.png",
       "value": 2
     },
@@ -130,53 +133,58 @@
     {
       "id": "water_spirit",
       "name": "Water Spirit",
+      "rarity": "Rare",
       "tags": [
         "Lake",
         "Precision"
       ],
-      "sprite": "sprites/water-spirit.png",
+      "sprite": "journal/water-spirit.png",
       "card": "cards/water-spirit.png",
       "value": 4
     },
     {
       "id": "shimmering_eye",
       "name": "Shimmering Eye",
+      "rarity": "Rare",
       "tags": [
         "Shadow",
         "Precision"
       ],
-      "sprite": "sprites/shimmering-eye.png",
+      "sprite": "journal/shimmering-eye.png",
       "card": "cards/shimmering-eye.png",
       "value": 4
     },
     {
       "id": "tactical_manual",
       "name": "Tactical Manual",
+      "rarity": "Rare",
       "tags": [
         "Companion",
         "Precision"
       ],
-      "sprite": "sprites/tactical-manual.png",
+      "sprite": "journal/tactical-manual.png",
       "card": "cards/tactical-manual.png",
       "value": 3
     },
     {
       "id": "faultfinder_needle",
       "name": "Faultfinder Needle",
+      "rarity": "Rare",
       "tags": [
         "Precision"
       ],
-      "sprite": "sprites/faultfinder-needle.png",
+      "sprite": "journal/faultfinder-needle.png",
       "card": "cards/faultfinder-needle.png",
       "value": 6
     },
     {
       "id": "pointed_club",
       "name": "Pointed Club",
+      "rarity": "Rare",
       "tags": [
         "Precision"
       ],
-      "sprite": "sprites/pointed-club.png",
+      "sprite": "journal/pointed-club.png",
       "card": "cards/pointed-club.png",
       "value": 2
     },
@@ -193,10 +201,11 @@
     {
       "id": "sword_earrings",
       "name": "Sword Earrings",
+      "rarity": "Rare",
       "tags": [
         "Precision"
       ],
-      "sprite": "sprites/sword-earrings.png",
+      "sprite": "journal/sword-earrings.png",
       "card": "cards/sword-earrings.png",
       "value": 3
     },

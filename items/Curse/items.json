@@ -36,20 +36,22 @@
     {
       "id": "dull_bell",
       "name": "Dull Bell",
+      "rarity": "Rare",
       "tags": [
         "Curse"
       ],
-      "sprite": "sprites/dull-bell.png",
+      "sprite": "journal/dull-bell.png",
       "card": "cards/dull-bell.png",
       "value": 2
     },
     {
       "id": "oink_shamans_necklace",
       "name": "Oink Shaman's Necklace",
+      "rarity": "Rare",
       "tags": [
         "Curse"
       ],
-      "sprite": "sprites/oink-shamans-necklace.png",
+      "sprite": "journal/oink-shamans-necklace.png",
       "card": "cards/oink-shamans-necklace.png",
       "value": 4
     }

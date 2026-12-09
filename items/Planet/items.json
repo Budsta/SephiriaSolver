@@ -47,10 +47,11 @@
     {
       "id": "giant_telescope",
       "name": "Giant Telescope",
+      "rarity": "Rare",
       "tags": [
         "Planet"
       ],
-      "sprite": "sprites/giant-telescope.png",
+      "sprite": "journal/giant-telescope.png",
       "card": "cards/giant-telescope.png",
       "value": 1
     },
@@ -78,32 +79,35 @@
     {
       "id": "sheet_music_galaxy",
       "name": "Sheet Music 'Galaxy'",
+      "rarity": "Rare",
       "tags": [
         "Planet",
         "Wind Song"
       ],
-      "sprite": "sprites/sheet-music-galaxy.png",
+      "sprite": "journal/sheet-music-galaxy.png",
       "card": "cards/sheet-music-galaxy.png",
       "value": 2
     },
     {
       "id": "red_planet_observation_log",
       "name": "Red Planet Observation Log",
+      "rarity": "Rare",
       "tags": [
         "Planet",
         "Ember"
       ],
-      "sprite": "sprites/red-planet-observation-log.png",
+      "sprite": "journal/red-planet-observation-log.png",
       "card": "cards/red-planet-observation-log.png",
       "value": 0
     },
     {
       "id": "white_planet",
       "name": "White Planet",
+      "rarity": "Rare",
       "tags": [
         "Planet"
       ],
-      "sprite": "sprites/white-planet.png",
+      "sprite": "journal/white-planet.png",
       "card": "cards/white-planet.png",
       "value": 7
     }

@@ -3,20 +3,22 @@
     {
       "id": "broken_root",
       "name": "Broken Root",
+      "rarity": "Rare",
       "tags": [
         "Lake"
       ],
-      "sprite": "sprites/broken-root.png",
+      "sprite": "journal/broken-root.png",
       "card": "cards/broken-root.png",
       "value": 4
     },
     {
       "id": "heart_shaped_carrot",
       "name": "Heart-Shaped Carrot",
+      "rarity": "Rare",
       "tags": [
         "Lake"
       ],
-      "sprite": "sprites/heart-shaped-carrot.png",
+      "sprite": "journal/heart-shaped-carrot.png",
       "card": "cards/heart-shaped-carrot.png",
       "value": 4
     },
@@ -45,20 +47,22 @@
     {
       "id": "white_branch",
       "name": "White Branch",
+      "rarity": "Rare",
       "tags": [
         "Lake"
       ],
-      "sprite": "sprites/white-branch.png",
+      "sprite": "journal/white-branch.png",
       "card": "cards/white-branch.png",
       "value": 4
     },
     {
       "id": "artificial_fairy_iphiel",
       "name": "Artificial Fairy, Iphiel",
+      "rarity": "Rare",
       "tags": [
         "Lake"
       ],
-      "sprite": "sprites/artificial-fairy-iphiel.png",
+      "sprite": "journal/artificial-fairy-iphiel.png",
       "card": "cards/artificial-fairy-iphiel.png",
       "value": 5
     },
@@ -88,10 +92,11 @@
     {
       "id": "bucket_of_plump_berries",
       "name": "Bucket of Plump Berries",
+      "rarity": "Rare",
       "tags": [
         "Lake"
       ],
-      "sprite": "sprites/bucket-of-plump-berries.png",
+      "sprite": "journal/bucket-of-plump-berries.png",
       "card": "cards/bucket-of-plump-berries.png",
       "value": 1
     },
@@ -109,43 +114,47 @@
     {
       "id": "water_spirit",
       "name": "Water Spirit",
+      "rarity": "Rare",
       "tags": [
         "Lake",
         "Precision"
       ],
-      "sprite": "sprites/water-spirit.png",
+      "sprite": "journal/water-spirit.png",
       "card": "cards/water-spirit.png",
       "value": 4
     },
     {
       "id": "jolows_watering_can",
       "name": "Jolow's Watering Can",
+      "rarity": "Rare",
       "tags": [
         "Lake",
         "Academy"
       ],
-      "sprite": "sprites/jolows-watering-can.png",
+      "sprite": "journal/jolows-watering-can.png",
       "card": "cards/jolows-watering-can.png",
       "value": 4
     },
     {
       "id": "droplet_of_plitvice",
       "name": "Droplet of Plitvice",
+      "rarity": "Rare",
       "tags": [
         "Frost Relic",
         "Lake"
       ],
-      "sprite": "sprites/droplet-of-plitvice.png",
+      "sprite": "journal/droplet-of-plitvice.png",
       "card": "cards/droplet-of-plitvice.png",
       "value": 0
     },
     {
       "id": "stone_spindle_whorl",
       "name": "Stone Spindle Whorl",
+      "rarity": "Rare",
       "tags": [
         "Lake"
       ],
-      "sprite": "sprites/stone-spindle-whorl.png",
+      "sprite": "journal/stone-spindle-whorl.png",
       "card": "cards/stone-spindle-whorl.png",
       "value": 4
     },

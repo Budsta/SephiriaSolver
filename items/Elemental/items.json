@@ -14,10 +14,11 @@
     {
       "id": "standards_of_magic",
       "name": "Standards of Magic",
+      "rarity": "Rare",
       "tags": [
         "Elemental"
       ],
-      "sprite": "sprites/standards-of-magic.png",
+      "sprite": "journal/standards-of-magic.png",
       "card": "cards/standards-of-magic.png",
       "value": 4
     },
