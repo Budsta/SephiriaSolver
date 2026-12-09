@@ -113,6 +113,7 @@
     {
       "id": "silver_plate",
       "name": "Silver Plate",
+      "rarity": "Common",
       "sprite": "Silver Plate",
       "value": 2,
       "posClass": "bottom",
@@ -129,6 +130,7 @@
     {
       "id": "keel_fragment",
       "name": "Keel Fragment",
+      "rarity": "Common",
       "sprite": "Keel Fragment",
       "value": 3,
       "posClass": "outermost",

@@ -13,6 +13,7 @@
     {
       "id": "mages_coin",
       "name": "Mage's Coin",
+      "rarity": "Common",
       "tags": [
         "Academy"
       ],

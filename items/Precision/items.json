@@ -3,6 +3,7 @@
     {
       "id": "red_mist",
       "name": "Red Mist",
+      "rarity": "Common",
       "tags": [
         "Precision"
       ],
@@ -43,6 +44,7 @@
     {
       "id": "charm_of_aspiration",
       "name": "Charm of Aspiration",
+      "rarity": "Common",
       "tags": [
         "Precision"
       ],
@@ -53,6 +55,7 @@
     {
       "id": "green_sawblade",
       "name": "Green Sawblade",
+      "rarity": "Common",
       "tags": [
         "Precision"
       ],
@@ -63,6 +66,7 @@
     {
       "id": "tainted_bandage",
       "name": "Tainted Bandage",
+      "rarity": "Common",
       "tags": [
         "Precision"
       ],

@@ -3,6 +3,7 @@
     {
       "id": "simple_contract",
       "name": "Simple Contract",
+      "rarity": "Common",
       "tags": [
         "Companion"
       ],

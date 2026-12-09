@@ -3,6 +3,7 @@
     {
       "id": "charm_of_skill",
       "name": "Charm of Skill",
+      "rarity": "Common",
       "tags": [
         "Shadow"
       ],
@@ -64,6 +65,7 @@
     {
       "id": "smoke_screen",
       "name": "Smoke Screen",
+      "rarity": "Common",
       "tags": [
         "Shadow"
       ],

@@ -27,6 +27,7 @@
     {
       "id": "blessing",
       "name": "Blessing",
+      "rarity": "Common",
       "tags": [],
       "sprite": "sprites/blessing.png",
       "card": "cards/blessing.png",

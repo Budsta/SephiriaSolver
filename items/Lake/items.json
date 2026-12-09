@@ -23,6 +23,7 @@
     {
       "id": "dried_flower",
       "name": "Dried Flower",
+      "rarity": "Common",
       "tags": [
         "Lake"
       ],
@@ -33,6 +34,7 @@
     {
       "id": "endodittes_paperweight",
       "name": "Endoditte's Paperweight",
+      "rarity": "Common",
       "tags": [
         "Lake"
       ],
@@ -74,6 +76,7 @@
     {
       "id": "straw_doll",
       "name": "Straw Doll",
+      "rarity": "Common",
       "tags": [
         "Lake"
       ],

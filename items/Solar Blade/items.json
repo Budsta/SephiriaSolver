@@ -45,6 +45,7 @@
     {
       "id": "solis_fracto",
       "name": "Solis Fracto",
+      "rarity": "Common",
       "tags": [
         "Solar Blade"
       ],
@@ -75,6 +76,7 @@
     {
       "id": "eternal_furnace",
       "name": "Eternal Furnace",
+      "rarity": "Common",
       "tags": [
         "Solar Blade"
       ],

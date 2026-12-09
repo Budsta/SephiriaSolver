@@ -23,6 +23,7 @@
     {
       "id": "windgrass_scarf",
       "name": "Windgrass Scarf",
+      "rarity": "Common",
       "tags": [
         "Wind Song"
       ],
@@ -33,6 +34,7 @@
     {
       "id": "compression_bandage",
       "name": "Compression Bandage",
+      "rarity": "Common",
       "tags": [
         "Wind Song"
       ],

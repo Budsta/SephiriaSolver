@@ -13,6 +13,7 @@
     {
       "id": "lightning_struck_branch",
       "name": "Lightning-Struck Branch",
+      "rarity": "Common",
       "tags": [
         "Magitech"
       ],
@@ -33,6 +34,7 @@
     {
       "id": "charm_of_lightning",
       "name": "Charm of Lightning",
+      "rarity": "Common",
       "tags": [
         "Magitech"
       ],
@@ -53,6 +55,7 @@
     {
       "id": "lightning_bolt",
       "name": "Lightning Bolt",
+      "rarity": "Common",
       "tags": [
         "Magitech"
       ],

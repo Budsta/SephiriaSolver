@@ -3,6 +3,7 @@
     {
       "id": "kritons_seal",
       "name": "Kriton's Seal",
+      "rarity": "Common",
       "tags": [
         "Negotiation"
       ],
@@ -13,6 +14,7 @@
     {
       "id": "golden_maple_leaf",
       "name": "Golden Maple Leaf",
+      "rarity": "Common",
       "tags": [
         "Negotiation"
       ],

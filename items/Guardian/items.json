@@ -43,6 +43,7 @@
     {
       "id": "cloth_armor",
       "name": "Cloth Armor",
+      "rarity": "Common",
       "tags": [
         "Guardian"
       ],
@@ -53,6 +54,7 @@
     {
       "id": "shield",
       "name": "Shield",
+      "rarity": "Common",
       "tags": [
         "Guardian"
       ],

@@ -465,7 +465,7 @@ function buildItemFilters() {
       button.setAttribute('aria-pressed', 'false');
       button.disabled = kind === 'tag'
         ? label !== 'None' && !ITEMS_DATA.groups.includes(label)
-        : true;
+        : !ITEMS_DATA.items.some(item => item.rarity === label);
       if (kind === 'tag' && label !== 'None') {
         const icon = document.createElement('img');
         icon.src = `Guides/Assets/ComboIcons/${encodeURIComponent(label)}.png`;
@@ -513,10 +513,12 @@ function renderItemPicker() {
   picker.innerHTML = '';
   const panel = document.getElementById('item-filter-panel');
   const tag = panel.querySelector('[data-kind="tag"][aria-pressed="true"]')?.value;
+  const rarity = panel.querySelector('[data-kind="rarity"][aria-pressed="true"]')?.value;
   const query = document.getElementById('item-picker-search').value;
   const terms = query.toLowerCase().split(/\s+/).filter(Boolean);
   for (const def of ITEMS_DATA.items) {
     const tags = def.tags || [];
+    if (rarity && def.rarity !== rarity) continue;
     if (tag === 'None' ? tags.length > 0 : tag && !tags.includes(tag)) continue;
     const text = [def.name, ...tags].join(' ').toLowerCase();
     if (!terms.every(term => text.includes(term))) continue;

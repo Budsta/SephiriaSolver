@@ -63,6 +63,7 @@
     {
       "id": "ashen_planet",
       "name": "Ashen Planet",
+      "rarity": "Common",
       "tags": [
         "Planet"
       ],

@@ -3,6 +3,7 @@
     {
       "id": "enhancement_potion_cap",
       "name": "Enhancement Potion Cap",
+      "rarity": "Common",
       "tags": [
         "Alchemy"
       ],

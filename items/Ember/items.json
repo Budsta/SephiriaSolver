@@ -23,6 +23,7 @@
     {
       "id": "ohia_lehua",
       "name": "Ohia Lehua",
+      "rarity": "Common",
       "tags": [
         "Ember"
       ],
@@ -188,6 +189,7 @@
     {
       "id": "fire_bolt",
       "name": "Fire Bolt",
+      "rarity": "Common",
       "tags": [
         "Ember"
       ],
