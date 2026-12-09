@@ -6,6 +6,13 @@ The tool helps players find effective arrangements of Tablets and Artifacts with
 
 I created this fork because I really enjoy playing Sephiria and wanted to expand an already useful tool into something that the wider community could use. The main focus of this fork is extending the item-aware optimisation system and making it easier to manage an inventory throughout a run.
 
+## Play Online
+
+**[Launch SephiriaSolver](https://seb-cocks.github.io/SephiriaSolver/)**
+
+No installation or downloads required. Simply open the
+website in your browser and start building!
+
 ## Getting started
 
 - [Open the original solver](https://forestsquirrel.github.io/SephiriaSolver/)
