@@ -106,6 +106,7 @@
       "id": "tactical_manual",
       "name": "Tactical Manual",
       "rarity": "Rare",
+      "bond": true,
       "tags": [
         "Companion",
         "Precision"
@@ -140,6 +141,7 @@
       "id": "flux_coupler_mk_2",
       "name": "Flux Coupler Mk.2",
       "rarity": "Rare",
+      "bond": true,
       "tags": [
         "Storm Cloud",
         "Companion"

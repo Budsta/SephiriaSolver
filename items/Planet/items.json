@@ -80,6 +80,7 @@
       "id": "sheet_music_galaxy",
       "name": "Sheet Music 'Galaxy'",
       "rarity": "Rare",
+      "bond": true,
       "tags": [
         "Planet",
         "Wind Song"
@@ -92,6 +93,7 @@
       "id": "red_planet_observation_log",
       "name": "Red Planet Observation Log",
       "rarity": "Rare",
+      "bond": true,
       "tags": [
         "Planet",
         "Ember"

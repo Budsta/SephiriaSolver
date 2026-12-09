@@ -136,6 +136,7 @@
       "id": "snow_mountain_long_eared_bat",
       "name": "Snow Mountain Long-eared Bat",
       "rarity": "Rare",
+      "bond": true,
       "tags": [
         "Glacier",
         "Wind Song"
@@ -148,6 +149,7 @@
       "id": "sheet_music_galaxy",
       "name": "Sheet Music 'Galaxy'",
       "rarity": "Rare",
+      "bond": true,
       "tags": [
         "Planet",
         "Wind Song"
@@ -160,6 +162,7 @@
       "id": "rock_elephant",
       "name": "Rock Elephant",
       "rarity": "Rare",
+      "bond": true,
       "tags": [
         "Guardian",
         "Wind Song"
@@ -172,6 +175,7 @@
       "id": "sheet_music_the_typhoon",
       "name": "Sheet Music 'The Typhoon'",
       "rarity": "Rare",
+      "bond": true,
       "tags": [
         "Storm Cloud",
         "Wind Song"

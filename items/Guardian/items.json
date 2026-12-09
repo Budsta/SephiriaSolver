@@ -125,6 +125,7 @@
       "id": "rock_elephant",
       "name": "Rock Elephant",
       "rarity": "Rare",
+      "bond": true,
       "tags": [
         "Guardian",
         "Wind Song"
@@ -137,6 +138,7 @@
       "id": "shield_bag",
       "name": "Shield Bag",
       "rarity": "Rare",
+      "bond": true,
       "tags": [
         "Guardian",
         "Academy"

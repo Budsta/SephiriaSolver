@@ -134,6 +134,7 @@
       "id": "water_spirit",
       "name": "Water Spirit",
       "rarity": "Rare",
+      "bond": true,
       "tags": [
         "Lake",
         "Precision"
@@ -146,6 +147,7 @@
       "id": "shimmering_eye",
       "name": "Shimmering Eye",
       "rarity": "Rare",
+      "bond": true,
       "tags": [
         "Shadow",
         "Precision"
@@ -158,6 +160,7 @@
       "id": "tactical_manual",
       "name": "Tactical Manual",
       "rarity": "Rare",
+      "bond": true,
       "tags": [
         "Companion",
         "Precision"

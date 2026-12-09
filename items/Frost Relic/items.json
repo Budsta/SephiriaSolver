@@ -80,6 +80,7 @@
       "id": "droplet_of_plitvice",
       "name": "Droplet of Plitvice",
       "rarity": "Rare",
+      "bond": true,
       "tags": [
         "Frost Relic",
         "Lake"
@@ -92,6 +93,7 @@
       "id": "eternal_eclipse",
       "name": "Eternal Eclipse",
       "rarity": "Rare",
+      "bond": true,
       "tags": [
         "Solar Blade",
         "Frost Relic"
@@ -104,6 +106,7 @@
       "id": "guillotine_of_bitter_cold",
       "name": "Guillotine of Bitter Cold",
       "rarity": "Rare",
+      "bond": true,
       "tags": [
         "Frost Relic",
         "Magitech"

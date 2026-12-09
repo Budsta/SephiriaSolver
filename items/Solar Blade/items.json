@@ -4,6 +4,7 @@
       "id": "eternal_eclipse",
       "name": "Eternal Eclipse",
       "rarity": "Rare",
+      "bond": true,
       "tags": [
         "Solar Blade",
         "Frost Relic"
@@ -16,6 +17,7 @@
       "id": "sun_of_the_archives",
       "name": "Sun of the Archives",
       "rarity": "Rare",
+      "bond": true,
       "tags": [
         "Solar Blade",
         "Academy"

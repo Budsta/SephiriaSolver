@@ -317,6 +317,7 @@
       "id": "tuning_fork",
       "name": "Tuning Fork",
       "rarity": "Rare",
+      "bond": true,
       "tags": [
         "Alchemy",
         "Sturdy"
@@ -393,6 +394,7 @@
       "id": "eternal_winter",
       "name": "Eternal Winter",
       "rarity": "Rare",
+      "bond": true,
       "tags": [
         "Glacier",
         "Sturdy"

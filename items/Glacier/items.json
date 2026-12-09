@@ -126,6 +126,7 @@
       "id": "snow_mountain_long_eared_bat",
       "name": "Snow Mountain Long-eared Bat",
       "rarity": "Rare",
+      "bond": true,
       "tags": [
         "Glacier",
         "Wind Song"
@@ -138,6 +139,7 @@
       "id": "eternal_winter",
       "name": "Eternal Winter",
       "rarity": "Rare",
+      "bond": true,
       "tags": [
         "Glacier",
         "Sturdy"
@@ -150,6 +152,7 @@
       "id": "thunderfrost_butterfly",
       "name": "Thunderfrost Butterfly",
       "rarity": "Rare",
+      "bond": true,
       "tags": [
         "Storm Cloud",
         "Glacier"
@@ -162,6 +165,7 @@
       "id": "icebound_tejas",
       "name": "Icebound Tejas",
       "rarity": "Rare",
+      "bond": true,
       "tags": [
         "Ember",
         "Glacier"
@@ -174,6 +178,7 @@
       "id": "scale_of_conflict",
       "name": "Scale of Conflict",
       "rarity": "Rare",
+      "bond": true,
       "tags": [
         "Ember",
         "Glacier"

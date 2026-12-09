@@ -102,6 +102,7 @@
       "id": "plasma_helmet",
       "name": "Plasma Helmet",
       "rarity": "Rare",
+      "bond": true,
       "tags": [
         "Ember",
         "Magitech"
@@ -114,6 +115,7 @@
       "id": "icebound_tejas",
       "name": "Icebound Tejas",
       "rarity": "Rare",
+      "bond": true,
       "tags": [
         "Ember",
         "Glacier"
@@ -126,6 +128,7 @@
       "id": "ruby_brooch",
       "name": "Ruby Brooch",
       "rarity": "Rare",
+      "bond": true,
       "tags": [
         "Storm Cloud",
         "Ember"
@@ -138,6 +141,7 @@
       "id": "scale_of_conflict",
       "name": "Scale of Conflict",
       "rarity": "Rare",
+      "bond": true,
       "tags": [
         "Ember",
         "Glacier"
@@ -216,6 +220,7 @@
       "id": "red_planet_observation_log",
       "name": "Red Planet Observation Log",
       "rarity": "Rare",
+      "bond": true,
       "tags": [
         "Planet",
         "Ember"

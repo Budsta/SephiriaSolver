@@ -115,6 +115,7 @@
       "id": "water_spirit",
       "name": "Water Spirit",
       "rarity": "Rare",
+      "bond": true,
       "tags": [
         "Lake",
         "Precision"
@@ -127,6 +128,7 @@
       "id": "jolows_watering_can",
       "name": "Jolow's Watering Can",
       "rarity": "Rare",
+      "bond": true,
       "tags": [
         "Lake",
         "Academy"
@@ -139,6 +141,7 @@
       "id": "droplet_of_plitvice",
       "name": "Droplet of Plitvice",
       "rarity": "Rare",
+      "bond": true,
       "tags": [
         "Frost Relic",
         "Lake"

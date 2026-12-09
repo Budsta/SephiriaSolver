@@ -123,6 +123,7 @@
       "id": "sun_of_the_archives",
       "name": "Sun of the Archives",
       "rarity": "Rare",
+      "bond": true,
       "tags": [
         "Solar Blade",
         "Academy"
@@ -135,6 +136,7 @@
       "id": "jolows_watering_can",
       "name": "Jolow's Watering Can",
       "rarity": "Rare",
+      "bond": true,
       "tags": [
         "Lake",
         "Academy"
@@ -147,6 +149,7 @@
       "id": "academy_fountain_pen",
       "name": "Academy Fountain Pen",
       "rarity": "Rare",
+      "bond": true,
       "tags": [
         "Shadow",
         "Academy"
@@ -159,6 +162,7 @@
       "id": "tuning_fork",
       "name": "Tuning Fork",
       "rarity": "Rare",
+      "bond": true,
       "tags": [
         "Academy",
         "Sturdy"
@@ -171,6 +175,7 @@
       "id": "shield_bag",
       "name": "Shield Bag",
       "rarity": "Rare",
+      "bond": true,
       "tags": [
         "Guardian",
         "Academy"

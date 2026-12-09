@@ -124,6 +124,7 @@
       "id": "flux_coupler_mk_2",
       "name": "Flux Coupler Mk.2",
       "rarity": "Rare",
+      "bond": true,
       "tags": [
         "Storm Cloud",
         "Companion"
@@ -136,6 +137,7 @@
       "id": "sheet_music_the_typhoon",
       "name": "Sheet Music 'The Typhoon'",
       "rarity": "Rare",
+      "bond": true,
       "tags": [
         "Storm Cloud",
         "Wind Song"
@@ -148,6 +150,7 @@
       "id": "thunderfrost_butterfly",
       "name": "Thunderfrost Butterfly",
       "rarity": "Rare",
+      "bond": true,
       "tags": [
         "Storm Cloud",
         "Glacier"
@@ -160,6 +163,7 @@
       "id": "ruby_brooch",
       "name": "Ruby Brooch",
       "rarity": "Rare",
+      "bond": true,
       "tags": [
         "Storm Cloud",
         "Ember"

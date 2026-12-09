@@ -125,6 +125,7 @@
       "id": "guillotine_of_bitter_cold",
       "name": "Guillotine of Bitter Cold",
       "rarity": "Rare",
+      "bond": true,
       "tags": [
         "Frost Relic",
         "Magitech"
@@ -137,6 +138,7 @@
       "id": "plasma_helmet",
       "name": "Plasma Helmet",
       "rarity": "Rare",
+      "bond": true,
       "tags": [
         "Ember",
         "Magitech"

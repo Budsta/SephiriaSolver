@@ -444,6 +444,11 @@ function cloneItemEntry(e) {
 
 const PHASE_ICONS = ['Sturdy', 'Ember', 'Glacier', 'Magitech'];
 
+function matchesItemRarity(item, rarity) {
+  if (rarity === 'Bond') return item.rarity === 'Rare' && item.bond === true;
+  return item.rarity === rarity;
+}
+
 function buildItemFilters() {
   const panel = document.createElement('div');
   panel.id = 'item-filter-panel';
@@ -466,7 +471,7 @@ function buildItemFilters() {
       button.setAttribute('aria-pressed', 'false');
       button.disabled = kind === 'tag'
         ? label !== 'None' && !ITEMS_DATA.groups.includes(label)
-        : !ITEMS_DATA.items.some(item => item.rarity === label);
+        : !ITEMS_DATA.items.some(item => matchesItemRarity(item, label));
       if (kind === 'tag' && label !== 'None') {
         const icon = document.createElement('img');
         icon.src = `Guides/Assets/ComboIcons/${encodeURIComponent(label)}.png`;
@@ -519,7 +524,7 @@ function renderItemPicker() {
   const terms = query.toLowerCase().split(/\s+/).filter(Boolean);
   const matches = ITEMS_DATA.items.filter(def => {
     const tags = def.tags || [];
-    if (rarity && def.rarity !== rarity) return false;
+    if (rarity && !matchesItemRarity(def, rarity)) return false;
     if (tag === 'None' ? tags.length > 0 : tag && !tags.includes(tag)) return false;
     const text = [def.name, ...tags].join(' ').toLowerCase();
     return terms.every(term => text.includes(term));
