@@ -1,0 +1,200 @@
+{
+  "items": [
+    {
+      "id": "bicorn_pipe",
+      "name": "Bicorn Pipe",
+      "tags": [
+        "Academy"
+      ],
+      "sprite": "sprites/bicorn-pipe.png",
+      "card": "cards/bicorn-pipe.png",
+      "value": 5
+    },
+    {
+      "id": "mages_coin",
+      "name": "Mage's Coin",
+      "tags": [
+        "Academy"
+      ],
+      "sprite": "sprites/mages-coin.png",
+      "card": "cards/mages-coin.png",
+      "value": 2
+    },
+    {
+      "id": "rays_star_fragment",
+      "name": "Ray's Star Fragment",
+      "tags": [
+        "Academy"
+      ],
+      "sprite": "sprites/rays-star-fragment.png",
+      "card": "cards/rays-star-fragment.png",
+      "value": 3
+    },
+    {
+      "id": "mouse_mages_pendant",
+      "name": "Mouse Mage's Pendant",
+      "tags": [
+        "Academy"
+      ],
+      "sprite": "sprites/mouse-mages-pendant.png",
+      "card": "cards/mouse-mages-pendant.png",
+      "value": 1
+    },
+    {
+      "id": "empty_hilt",
+      "name": "Empty Hilt",
+      "tags": [
+        "Academy"
+      ],
+      "sprite": "sprites/empty-hilt.png",
+      "card": "cards/empty-hilt.png",
+      "value": 5
+    },
+    {
+      "id": "crabapple_fruit",
+      "name": "Crabapple Fruit",
+      "tags": [
+        "Academy"
+      ],
+      "sprite": "sprites/crabapple-fruit.png",
+      "card": "cards/crabapple-fruit.png",
+      "value": 2
+    },
+    {
+      "id": "rylies_pocket_watch",
+      "name": "Rylie's Pocket Watch",
+      "tags": [
+        "Academy"
+      ],
+      "sprite": "sprites/rylies-pocket-watch.png",
+      "card": "cards/rylies-pocket-watch.png",
+      "value": 2
+    },
+    {
+      "id": "jeweled_armor",
+      "name": "Jeweled Armor",
+      "tags": [
+        "Academy"
+      ],
+      "sprite": "sprites/jeweled-armor.png",
+      "card": "cards/jeweled-armor.png",
+      "value": 2
+    },
+    {
+      "id": "glowing_hourglass",
+      "name": "Glowing Hourglass",
+      "tags": [
+        "Academy"
+      ],
+      "sprite": "sprites/glowing-hourglass.png",
+      "card": "cards/glowing-hourglass.png",
+      "value": 2
+    },
+    {
+      "id": "pearl_dust",
+      "name": "Pearl Dust",
+      "tags": [
+        "Academy"
+      ],
+      "sprite": "sprites/pearl-dust.png",
+      "card": "cards/pearl-dust.png",
+      "value": 2
+    },
+    {
+      "id": "meditation_book",
+      "name": "Meditation Book",
+      "tags": [
+        "Academy"
+      ],
+      "sprite": "sprites/meditation-book.png",
+      "card": "cards/meditation-book.png",
+      "value": 3
+    },
+    {
+      "id": "sun_of_the_archives",
+      "name": "Sun of the Archives",
+      "tags": [
+        "Solar Blade",
+        "Academy"
+      ],
+      "sprite": "sprites/sun-of-the-archives.png",
+      "card": "cards/sun-of-the-archives.png",
+      "value": 4
+    },
+    {
+      "id": "jolows_watering_can",
+      "name": "Jolow's Watering Can",
+      "tags": [
+        "Lake",
+        "Academy"
+      ],
+      "sprite": "sprites/jolows-watering-can.png",
+      "card": "cards/jolows-watering-can.png",
+      "value": 4
+    },
+    {
+      "id": "academy_fountain_pen",
+      "name": "Academy Fountain Pen",
+      "tags": [
+        "Shadow",
+        "Academy"
+      ],
+      "sprite": "sprites/academy-fountain-pen.png",
+      "card": "cards/academy-fountain-pen.png",
+      "value": 4
+    },
+    {
+      "id": "tuning_fork",
+      "name": "Tuning Fork",
+      "tags": [
+        "Academy",
+        "Sturdy"
+      ],
+      "sprite": "sprites/tuning-fork.png",
+      "card": "cards/tuning-fork.png",
+      "value": 4
+    },
+    {
+      "id": "shield_bag",
+      "name": "Shield Bag",
+      "tags": [
+        "Guardian",
+        "Academy"
+      ],
+      "sprite": "sprites/shield-bag.png",
+      "card": "cards/shield-bag.png",
+      "value": 3
+    },
+    {
+      "id": "academy_brigandine",
+      "name": "Academy Brigandine",
+      "tags": [
+        "Guardian",
+        "Academy"
+      ],
+      "sprite": "sprites/academy-brigandine.png",
+      "card": "cards/academy-brigandine.png",
+      "value": 5
+    },
+    {
+      "id": "battle_mages_gloves",
+      "name": "Battle Mage's Gloves",
+      "tags": [
+        "Academy"
+      ],
+      "sprite": "sprites/battle-mages-gloves.png",
+      "card": "cards/battle-mages-gloves.png",
+      "value": 3
+    },
+    {
+      "id": "orb_of_yearning",
+      "name": "Orb of Yearning",
+      "tags": [
+        "Academy"
+      ],
+      "sprite": "sprites/orb-of-yearning.png",
+      "card": "cards/orb-of-yearning.png",
+      "value": 3
+    }
+  ]
+}

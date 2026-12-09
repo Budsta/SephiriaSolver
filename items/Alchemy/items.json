@@ -1,0 +1,54 @@
+{
+  "items": [
+    {
+      "id": "enhancement_potion_cap",
+      "name": "Enhancement Potion Cap",
+      "tags": [
+        "Alchemy"
+      ],
+      "sprite": "sprites/enhancement-potion-cap.png",
+      "card": "cards/enhancement-potion-cap.png",
+      "value": 0
+    },
+    {
+      "id": "angry_potato",
+      "name": "Angry Potato",
+      "tags": [
+        "Alchemy"
+      ],
+      "sprite": "sprites/angry-potato.png",
+      "card": "cards/angry-potato.png",
+      "value": 3
+    },
+    {
+      "id": "travelers_blessing",
+      "name": "Traveler's Blessing",
+      "tags": [
+        "Alchemy"
+      ],
+      "sprite": "sprites/travelers-blessing.png",
+      "card": "cards/travelers-blessing.png",
+      "value": 2
+    },
+    {
+      "id": "alchemists_flask",
+      "name": "Alchemist's Flask",
+      "tags": [
+        "Alchemy"
+      ],
+      "sprite": "sprites/alchemists-flask.png",
+      "card": "cards/alchemists-flask.png",
+      "value": 2
+    },
+    {
+      "id": "wagners_glass_bottle",
+      "name": "Wagner's Glass Bottle",
+      "tags": [
+        "Alchemy"
+      ],
+      "sprite": "sprites/wagners-glass-bottle.png",
+      "card": "cards/wagners-glass-bottle.png",
+      "value": 3
+    }
+  ]
+}

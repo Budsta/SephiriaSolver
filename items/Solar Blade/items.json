@@ -1,0 +1,136 @@
+{
+  "items": [
+    {
+      "id": "eternal_eclipse",
+      "name": "Eternal Eclipse",
+      "tags": [
+        "Solar Blade",
+        "Frost Relic"
+      ],
+      "sprite": "sprites/eternal-eclipse.png",
+      "card": "cards/eternal-eclipse.png",
+      "value": 3
+    },
+    {
+      "id": "sun_of_the_archives",
+      "name": "Sun of the Archives",
+      "tags": [
+        "Solar Blade",
+        "Academy"
+      ],
+      "sprite": "sprites/sun-of-the-archives.png",
+      "card": "cards/sun-of-the-archives.png",
+      "value": 4
+    },
+    {
+      "id": "midday_whetstone",
+      "name": "Midday Whetstone",
+      "tags": [
+        "Solar Blade"
+      ],
+      "sprite": "sprites/midday-whetstone.png",
+      "card": "cards/midday-whetstone.png",
+      "value": 4
+    },
+    {
+      "id": "meteorite_mirror",
+      "name": "Meteorite Mirror",
+      "tags": [
+        "Solar Blade"
+      ],
+      "sprite": "sprites/meteorite-mirror.png",
+      "card": "cards/meteorite-mirror.png",
+      "value": 3
+    },
+    {
+      "id": "solis_fracto",
+      "name": "Solis Fracto",
+      "tags": [
+        "Solar Blade"
+      ],
+      "sprite": "sprites/solis-fracto.png",
+      "card": "cards/solis-fracto.png",
+      "value": 2
+    },
+    {
+      "id": "ancient_anvil",
+      "name": "Ancient Anvil",
+      "tags": [
+        "Solar Blade"
+      ],
+      "sprite": "sprites/ancient-anvil.png",
+      "card": "cards/ancient-anvil.png",
+      "value": 3
+    },
+    {
+      "id": "crimson_sunset",
+      "name": "Crimson Sunset",
+      "tags": [
+        "Solar Blade"
+      ],
+      "sprite": "sprites/crimson-sunset.png",
+      "card": "cards/crimson-sunset.png",
+      "value": 4
+    },
+    {
+      "id": "eternal_furnace",
+      "name": "Eternal Furnace",
+      "tags": [
+        "Solar Blade"
+      ],
+      "sprite": "sprites/eternal-furnace.png",
+      "card": "cards/eternal-furnace.png",
+      "value": 2
+    },
+    {
+      "id": "solis_parvo",
+      "name": "Solis Parvo",
+      "tags": [
+        "Solar Blade"
+      ],
+      "sprite": "sprites/solis-parvo.png",
+      "card": "cards/solis-parvo.png",
+      "value": 4
+    },
+    {
+      "id": "solis_decussa",
+      "name": "Solis Decussa",
+      "tags": [
+        "Solar Blade"
+      ],
+      "sprite": "sprites/solis-decussa.png",
+      "card": "cards/solis-decussa.png",
+      "value": 3
+    },
+    {
+      "id": "solis_dekri",
+      "name": "Solis Dekri",
+      "tags": [
+        "Solar Blade"
+      ],
+      "sprite": "sprites/solis-dekri.png",
+      "card": "cards/solis-dekri.png",
+      "value": 6
+    },
+    {
+      "id": "meteorite_pauldrons",
+      "name": "Meteorite Pauldrons",
+      "tags": [
+        "Solar Blade"
+      ],
+      "sprite": "sprites/meteorite-pauldrons.png",
+      "card": "cards/meteorite-pauldrons.png",
+      "value": 4
+    },
+    {
+      "id": "meteorite_earrings",
+      "name": "Meteorite Earrings",
+      "tags": [
+        "Solar Blade"
+      ],
+      "sprite": "sprites/meteorite-earrings.png",
+      "card": "cards/meteorite-earrings.png",
+      "value": 2
+    }
+  ]
+}

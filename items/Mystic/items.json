@@ -1,0 +1,114 @@
+{
+  "items": [
+    {
+      "id": "keel_fragment",
+      "name": "Keel Fragment",
+      "tags": [
+        "Mystic"
+      ],
+      "sprite": "sprites/keel-fragment.png",
+      "card": "cards/keel-fragment.png",
+      "value": 3
+    },
+    {
+      "id": "amber",
+      "name": "Amber",
+      "tags": [
+        "Mystic"
+      ],
+      "sprite": "sprites/amber.png",
+      "card": "cards/amber.png",
+      "value": 3
+    },
+    {
+      "id": "white_eggshell",
+      "name": "White Eggshell",
+      "tags": [
+        "Mystic"
+      ],
+      "sprite": "sprites/white-eggshell.png",
+      "card": "cards/white-eggshell.png",
+      "value": 4
+    },
+    {
+      "id": "blood_stone_ring",
+      "name": "Blood Stone Ring",
+      "tags": [
+        "Mystic"
+      ],
+      "sprite": "sprites/blood-stone-ring.png",
+      "card": "cards/blood-stone-ring.png",
+      "value": 2
+    },
+    {
+      "id": "white_cape",
+      "name": "White Cape",
+      "tags": [
+        "Mystic"
+      ],
+      "sprite": "sprites/white-cape.png",
+      "card": "cards/white-cape.png",
+      "value": 5
+    },
+    {
+      "id": "crystal_of_harmony",
+      "name": "Crystal of Harmony",
+      "tags": [
+        "Mystic"
+      ],
+      "sprite": "sprites/crystal-of-harmony.png",
+      "card": "cards/crystal-of-harmony.png",
+      "value": 1
+    },
+    {
+      "id": "cintamani_stone",
+      "name": "Cintamani Stone",
+      "tags": [
+        "Mystic"
+      ],
+      "sprite": "sprites/cintamani-stone.png",
+      "card": "cards/cintamani-stone.png",
+      "value": 0
+    },
+    {
+      "id": "great_blessing",
+      "name": "Great Blessing",
+      "tags": [
+        "Mystic"
+      ],
+      "sprite": "sprites/great-blessing.png",
+      "card": "cards/great-blessing.png",
+      "value": 2
+    },
+    {
+      "id": "multipurpose_belt",
+      "name": "Multipurpose Belt",
+      "tags": [
+        "Mystic"
+      ],
+      "sprite": "sprites/multipurpose-belt.png",
+      "card": "cards/multipurpose-belt.png",
+      "value": 3
+    },
+    {
+      "id": "blue_ring",
+      "name": "Blue Ring",
+      "tags": [
+        "Mystic"
+      ],
+      "sprite": "sprites/blue-ring.png",
+      "card": "cards/blue-ring.png",
+      "value": 3
+    },
+    {
+      "id": "impact_amplifier",
+      "name": "Impact Amplifier",
+      "tags": [
+        "Mystic"
+      ],
+      "sprite": "sprites/impact-amplifier.png",
+      "card": "cards/impact-amplifier.png",
+      "value": 14
+    }
+  ]
+}

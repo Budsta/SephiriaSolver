@@ -1,0 +1,169 @@
+{
+  "items": [
+    {
+      "id": "cloud_bottle",
+      "name": "Cloud Bottle",
+      "tags": [
+        "Storm Cloud"
+      ],
+      "sprite": "sprites/cloud-bottle.png",
+      "card": "cards/cloud-bottle.png",
+      "value": 5
+    },
+    {
+      "id": "model_mast",
+      "name": "Model Mast",
+      "tags": [
+        "Storm Cloud"
+      ],
+      "sprite": "sprites/model-mast.png",
+      "card": "cards/model-mast.png",
+      "value": 2
+    },
+    {
+      "id": "stone_flower",
+      "name": "Stone Flower",
+      "tags": [
+        "Storm Cloud"
+      ],
+      "sprite": "sprites/stone-flower.png",
+      "card": "cards/stone-flower.png",
+      "value": 1
+    },
+    {
+      "id": "sapote_fruit",
+      "name": "Sapote Fruit",
+      "tags": [
+        "Storm Cloud"
+      ],
+      "sprite": "sprites/sapote-fruit.png",
+      "card": "cards/sapote-fruit.png",
+      "value": 3
+    },
+    {
+      "id": "sharp_acorn",
+      "name": "Sharp Acorn",
+      "tags": [
+        "Storm Cloud"
+      ],
+      "sprite": "sprites/sharp-acorn.png",
+      "card": "cards/sharp-acorn.png",
+      "value": 3
+    },
+    {
+      "id": "mini_ballista",
+      "name": "Mini Ballista",
+      "tags": [
+        "Companion",
+        "Storm Cloud"
+      ],
+      "sprite": "sprites/mini-ballista.png",
+      "card": "cards/mini-ballista.png",
+      "value": 4
+    },
+    {
+      "id": "leaf_bird_leather",
+      "name": "Leaf Bird Leather",
+      "tags": [
+        "Storm Cloud"
+      ],
+      "sprite": "sprites/leaf-bird-leather.png",
+      "card": "cards/leaf-bird-leather.png",
+      "value": 3
+    },
+    {
+      "id": "zappy_custard_pastry",
+      "name": "Zappy Custard Pastry",
+      "tags": [
+        "Storm Cloud"
+      ],
+      "sprite": "sprites/zappy-custard-pastry.png",
+      "card": "cards/zappy-custard-pastry.png",
+      "value": 2
+    },
+    {
+      "id": "fretted_clay_tablet",
+      "name": "Fretted Clay Tablet",
+      "tags": [
+        "Storm Cloud"
+      ],
+      "sprite": "sprites/fretted-clay-tablet.png",
+      "card": "cards/fretted-clay-tablet.png",
+      "value": 4
+    },
+    {
+      "id": "lightning_rod",
+      "name": "Lightning Rod",
+      "tags": [
+        "Storm Cloud"
+      ],
+      "sprite": "sprites/lightning-rod.png",
+      "card": "cards/lightning-rod.png",
+      "value": 4
+    },
+    {
+      "id": "lightning_stone",
+      "name": "Lightning Stone",
+      "tags": [
+        "Storm Cloud"
+      ],
+      "sprite": "sprites/lightning-stone.png",
+      "card": "cards/lightning-stone.png",
+      "value": 6
+    },
+    {
+      "id": "flux_coupler_mk_2",
+      "name": "Flux Coupler Mk.2",
+      "tags": [
+        "Storm Cloud",
+        "Companion"
+      ],
+      "sprite": "sprites/flux-coupler-mk-2.png",
+      "card": "cards/flux-coupler-mk-2.png",
+      "value": 3
+    },
+    {
+      "id": "sheet_music_the_typhoon",
+      "name": "Sheet Music 'The Typhoon'",
+      "tags": [
+        "Storm Cloud",
+        "Wind Song"
+      ],
+      "sprite": "sprites/sheet-music-the-typhoon.png",
+      "card": "cards/sheet-music-the-typhoon.png",
+      "value": 2
+    },
+    {
+      "id": "thunderfrost_butterfly",
+      "name": "Thunderfrost Butterfly",
+      "tags": [
+        "Storm Cloud",
+        "Glacier"
+      ],
+      "sprite": "sprites/thunderfrost-butterfly.png",
+      "card": "cards/thunderfrost-butterfly.png",
+      "value": 3
+    },
+    {
+      "id": "ruby_brooch",
+      "name": "Ruby Brooch",
+      "tags": [
+        "Storm Cloud",
+        "Ember"
+      ],
+      "sprite": "sprites/ruby-brooch.png",
+      "card": "cards/ruby-brooch.png",
+      "value": 3
+    },
+    {
+      "id": "cloud_seed_arrowhead",
+      "name": "Cloud Seed Arrowhead",
+      "tags": [
+        "Storm Cloud"
+      ],
+      "sprite": "sprites/cloud-seed-arrowhead.png",
+      "card": "cards/cloud-seed-arrowhead.png",
+      "value": 5
+    }
+  ]
+}

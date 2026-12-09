@@ -1,0 +1,117 @@
+{
+  "items": [
+    {
+      "id": "scabbard_of_exorcism",
+      "name": "Scabbard of Exorcism",
+      "tags": [
+        "Frost Relic"
+      ],
+      "sprite": "sprites/scabbard-of-exorcism.png",
+      "card": "cards/scabbard-of-exorcism.png",
+      "value": 6
+    },
+    {
+      "id": "tiny_magic_conch",
+      "name": "Tiny Magic Conch",
+      "tags": [
+        "Frost Relic"
+      ],
+      "sprite": "sprites/tiny-magic-conch.png",
+      "card": "cards/tiny-magic-conch.png",
+      "value": 2
+    },
+    {
+      "id": "voluspa",
+      "name": "Voluspa",
+      "tags": [
+        "Frost Relic"
+      ],
+      "sprite": "sprites/voluspa.png",
+      "card": "cards/voluspa.png",
+      "value": 5
+    },
+    {
+      "id": "blizzard_hammer",
+      "name": "Blizzard Hammer",
+      "tags": [
+        "Frost Relic"
+      ],
+      "sprite": "sprites/blizzard-hammer.png",
+      "card": "cards/blizzard-hammer.png",
+      "value": 5
+    },
+    {
+      "id": "frozen_heart",
+      "name": "Frozen Heart",
+      "tags": [
+        "Frost Relic"
+      ],
+      "sprite": "sprites/frozen-heart.png",
+      "card": "cards/frozen-heart.png",
+      "value": 7
+    },
+    {
+      "id": "ice_star",
+      "name": "Ice Star",
+      "tags": [
+        "Frost Relic"
+      ],
+      "sprite": "sprites/ice-star.png",
+      "card": "cards/ice-star.png",
+      "value": 5
+    },
+    {
+      "id": "frozen_bow",
+      "name": "Frozen Bow",
+      "tags": [
+        "Frost Relic"
+      ],
+      "sprite": "sprites/frozen-bow.png",
+      "card": "cards/frozen-bow.png",
+      "value": 5
+    },
+    {
+      "id": "droplet_of_plitvice",
+      "name": "Droplet of Plitvice",
+      "tags": [
+        "Frost Relic",
+        "Lake"
+      ],
+      "sprite": "sprites/droplet-of-plitvice.png",
+      "card": "cards/droplet-of-plitvice.png",
+      "value": 0
+    },
+    {
+      "id": "eternal_eclipse",
+      "name": "Eternal Eclipse",
+      "tags": [
+        "Solar Blade",
+        "Frost Relic"
+      ],
+      "sprite": "sprites/eternal-eclipse.png",
+      "card": "cards/eternal-eclipse.png",
+      "value": 3
+    },
+    {
+      "id": "guillotine_of_bitter_cold",
+      "name": "Guillotine of Bitter Cold",
+      "tags": [
+        "Frost Relic",
+        "Magitech"
+      ],
+      "sprite": "sprites/guillotine-of-bitter-cold.png",
+      "card": "cards/guillotine-of-bitter-cold.png",
+      "value": 2
+    },
+    {
+      "id": "ice_wings",
+      "name": "Ice Wings",
+      "tags": [
+        "Frost Relic"
+      ],
+      "sprite": "sprites/ice-wings.png",
+      "card": "cards/ice-wings.png",
+      "value": 6
+    }
+  ]
+}

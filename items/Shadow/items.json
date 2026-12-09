@@ -1,0 +1,137 @@
+{
+  "items": [
+    {
+      "id": "charm_of_skill",
+      "name": "Charm of Skill",
+      "tags": [
+        "Shadow"
+      ],
+      "sprite": "sprites/charm-of-skill.png",
+      "card": "cards/charm-of-skill.png",
+      "value": 1
+    },
+    {
+      "id": "broken_sapphire",
+      "name": "Broken Sapphire",
+      "tags": [
+        "Shadow"
+      ],
+      "sprite": "sprites/broken-sapphire.png",
+      "card": "cards/broken-sapphire.png",
+      "value": 2
+    },
+    {
+      "id": "model_beak",
+      "name": "Model Beak",
+      "tags": [
+        "Shadow"
+      ],
+      "sprite": "sprites/model-beak.png",
+      "card": "cards/model-beak.png",
+      "value": 4
+    },
+    {
+      "id": "magic_glasses",
+      "name": "Magic Glasses",
+      "tags": [
+        "Shadow"
+      ],
+      "sprite": "sprites/magic-glasses.png",
+      "card": "cards/magic-glasses.png",
+      "value": 3
+    },
+    {
+      "id": "cloak_of_verdant_spirit",
+      "name": "Cloak of Verdant Spirit",
+      "tags": [
+        "Shadow"
+      ],
+      "sprite": "sprites/cloak-of-verdant-spirit.png",
+      "card": "cards/cloak-of-verdant-spirit.png",
+      "value": 2
+    },
+    {
+      "id": "pinwheel",
+      "name": "Pinwheel",
+      "tags": [
+        "Wind Song",
+        "Shadow"
+      ],
+      "sprite": "sprites/pinwheel.png",
+      "card": "cards/pinwheel.png",
+      "value": 2
+    },
+    {
+      "id": "smoke_screen",
+      "name": "Smoke Screen",
+      "tags": [
+        "Shadow"
+      ],
+      "sprite": "sprites/smoke-screen.png",
+      "card": "cards/smoke-screen.png",
+      "value": 0
+    },
+    {
+      "id": "battle_bracelet_of_lerid",
+      "name": "Battle Bracelet of Lerid",
+      "tags": [
+        "Shadow"
+      ],
+      "sprite": "sprites/battle-bracelet-of-lerid.png",
+      "card": "cards/battle-bracelet-of-lerid.png",
+      "value": 3
+    },
+    {
+      "id": "elastic_band",
+      "name": "Elastic Band",
+      "tags": [
+        "Shadow"
+      ],
+      "sprite": "sprites/elastic-band.png",
+      "card": "cards/elastic-band.png",
+      "value": 2
+    },
+    {
+      "id": "shimmering_eye",
+      "name": "Shimmering Eye",
+      "tags": [
+        "Shadow",
+        "Precision"
+      ],
+      "sprite": "sprites/shimmering-eye.png",
+      "card": "cards/shimmering-eye.png",
+      "value": 4
+    },
+    {
+      "id": "green_gi",
+      "name": "Green Gi",
+      "tags": [
+        "Shadow"
+      ],
+      "sprite": "sprites/green-gi.png",
+      "card": "cards/green-gi.png",
+      "value": 3
+    },
+    {
+      "id": "six_leaf_clover",
+      "name": "Six-leaf Clover",
+      "tags": [
+        "Shadow"
+      ],
+      "sprite": "sprites/six-leaf-clover.png",
+      "card": "cards/six-leaf-clover.png",
+      "value": 3
+    },
+    {
+      "id": "academy_fountain_pen",
+      "name": "Academy Fountain Pen",
+      "tags": [
+        "Shadow",
+        "Academy"
+      ],
+      "sprite": "sprites/academy-fountain-pen.png",
+      "card": "cards/academy-fountain-pen.png",
+      "value": 4
+    }
+  ]
+}

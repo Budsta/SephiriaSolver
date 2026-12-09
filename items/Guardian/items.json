@@ -1,0 +1,147 @@
+{
+  "items": [
+    {
+      "id": "serens_rushed_letter",
+      "name": "Seren's Rushed Letter",
+      "tags": [
+        "Guardian"
+      ],
+      "sprite": "sprites/serens-rushed-letter.png",
+      "card": "cards/serens-rushed-letter.png",
+      "value": 2
+    },
+    {
+      "id": "white_crust_bread",
+      "name": "White Crust Bread",
+      "tags": [
+        "Guardian"
+      ],
+      "sprite": "sprites/white-crust-bread.png",
+      "card": "cards/white-crust-bread.png",
+      "value": 2
+    },
+    {
+      "id": "pan_lid",
+      "name": "Pan Lid",
+      "tags": [
+        "Guardian"
+      ],
+      "sprite": "sprites/pan-lid.png",
+      "card": "cards/pan-lid.png",
+      "value": 5
+    },
+    {
+      "id": "spiny_shell",
+      "name": "Spiny Shell",
+      "tags": [
+        "Guardian"
+      ],
+      "sprite": "sprites/spiny-shell.png",
+      "card": "cards/spiny-shell.png",
+      "value": 2
+    },
+    {
+      "id": "cloth_armor",
+      "name": "Cloth Armor",
+      "tags": [
+        "Guardian"
+      ],
+      "sprite": "sprites/cloth-armor.png",
+      "card": "cards/cloth-armor.png",
+      "value": 1
+    },
+    {
+      "id": "shield",
+      "name": "Shield",
+      "tags": [
+        "Guardian"
+      ],
+      "sprite": "sprites/shield.png",
+      "card": "cards/shield.png",
+      "value": 1
+    },
+    {
+      "id": "shield_earrings",
+      "name": "Shield Earrings",
+      "tags": [
+        "Guardian"
+      ],
+      "sprite": "sprites/shield-earrings.png",
+      "card": "cards/shield-earrings.png",
+      "value": 3
+    },
+    {
+      "id": "broken_mirror",
+      "name": "Broken Mirror",
+      "tags": [
+        "Guardian"
+      ],
+      "sprite": "sprites/broken-mirror.png",
+      "card": "cards/broken-mirror.png",
+      "value": 1
+    },
+    {
+      "id": "hand_mirror",
+      "name": "Hand Mirror",
+      "tags": [
+        "Guardian"
+      ],
+      "sprite": "sprites/hand-mirror.png",
+      "card": "cards/hand-mirror.png",
+      "value": 2
+    },
+    {
+      "id": "academy_brigandine",
+      "name": "Academy Brigandine",
+      "tags": [
+        "Guardian",
+        "Academy"
+      ],
+      "sprite": "sprites/academy-brigandine.png",
+      "card": "cards/academy-brigandine.png",
+      "value": 5
+    },
+    {
+      "id": "lizard_plate_armor",
+      "name": "Lizard Plate Armor",
+      "tags": [
+        "Guardian"
+      ],
+      "sprite": "sprites/lizard-plate-armor.png",
+      "card": "cards/lizard-plate-armor.png",
+      "value": 4
+    },
+    {
+      "id": "rock_elephant",
+      "name": "Rock Elephant",
+      "tags": [
+        "Guardian",
+        "Wind Song"
+      ],
+      "sprite": "sprites/rock-elephant.png",
+      "card": "cards/rock-elephant.png",
+      "value": 4
+    },
+    {
+      "id": "shield_bag",
+      "name": "Shield Bag",
+      "tags": [
+        "Guardian",
+        "Academy"
+      ],
+      "sprite": "sprites/shield-bag.png",
+      "card": "cards/shield-bag.png",
+      "value": 3
+    },
+    {
+      "id": "beasts_heart",
+      "name": "Beast's Heart",
+      "tags": [
+        "Guardian"
+      ],
+      "sprite": "sprites/beasts-heart.png",
+      "card": "cards/beasts-heart.png",
+      "value": 4
+    }
+  ]
+}

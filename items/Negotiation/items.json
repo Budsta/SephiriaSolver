@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "id": "kritons_seal",
+      "name": "Kriton's Seal",
+      "tags": [
+        "Negotiation"
+      ],
+      "sprite": "sprites/kritons-seal.png",
+      "card": "cards/kritons-seal.png",
+      "value": 2
+    },
+    {
+      "id": "golden_maple_leaf",
+      "name": "Golden Maple Leaf",
+      "tags": [
+        "Negotiation"
+      ],
+      "sprite": "sprites/golden-maple-leaf.png",
+      "card": "cards/golden-maple-leaf.png",
+      "value": 0
+    },
+    {
+      "id": "lucky_medal",
+      "name": "Lucky Medal",
+      "tags": [
+        "Negotiation"
+      ],
+      "sprite": "sprites/lucky-medal.png",
+      "card": "cards/lucky-medal.png",
+      "value": 2
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "items": [
+    {
+      "id": "broken_root",
+      "name": "Broken Root",
+      "tags": [
+        "Lake"
+      ],
+      "sprite": "sprites/broken-root.png",
+      "card": "cards/broken-root.png",
+      "value": 4
+    },
+    {
+      "id": "heart_shaped_carrot",
+      "name": "Heart-Shaped Carrot",
+      "tags": [
+        "Lake"
+      ],
+      "sprite": "sprites/heart-shaped-carrot.png",
+      "card": "cards/heart-shaped-carrot.png",
+      "value": 4
+    },
+    {
+      "id": "dried_flower",
+      "name": "Dried Flower",
+      "tags": [
+        "Lake"
+      ],
+      "sprite": "sprites/dried-flower.png",
+      "card": "cards/dried-flower.png",
+      "value": 2
+    },
+    {
+      "id": "endodittes_paperweight",
+      "name": "Endoditte's Paperweight",
+      "tags": [
+        "Lake"
+      ],
+      "sprite": "sprites/endodittes-paperweight.png",
+      "card": "cards/endodittes-paperweight.png",
+      "value": 2
+    },
+    {
+      "id": "white_branch",
+      "name": "White Branch",
+      "tags": [
+        "Lake"
+      ],
+      "sprite": "sprites/white-branch.png",
+      "card": "cards/white-branch.png",
+      "value": 4
+    },
+    {
+      "id": "artificial_fairy_iphiel",
+      "name": "Artificial Fairy, Iphiel",
+      "tags": [
+        "Lake"
+      ],
+      "sprite": "sprites/artificial-fairy-iphiel.png",
+      "card": "cards/artificial-fairy-iphiel.png",
+      "value": 5
+    },
+    {
+      "id": "captivating_lure",
+      "name": "Captivating Lure",
+      "tags": [
+        "Lake",
+        "Elemental"
+      ],
+      "sprite": "sprites/captivating-lure.png",
+      "card": "cards/captivating-lure.png",
+      "value": 2
+    },
+    {
+      "id": "straw_doll",
+      "name": "Straw Doll",
+      "tags": [
+        "Lake"
+      ],
+      "sprite": "sprites/straw-doll.png",
+      "card": "cards/straw-doll.png",
+      "value": 2
+    },
+    {
+      "id": "bucket_of_plump_berries",
+      "name": "Bucket of Plump Berries",
+      "tags": [
+        "Lake"
+      ],
+      "sprite": "sprites/bucket-of-plump-berries.png",
+      "card": "cards/bucket-of-plump-berries.png",
+      "value": 1
+    },
+    {
+      "id": "star_aquamarine",
+      "name": "Star Aquamarine",
+      "tags": [
+        "Lake"
+      ],
+      "sprite": "sprites/star-aquamarine.png",
+      "card": "cards/star-aquamarine.png",
+      "value": 2
+    },
+    {
+      "id": "water_spirit",
+      "name": "Water Spirit",
+      "tags": [
+        "Lake",
+        "Precision"
+      ],
+      "sprite": "sprites/water-spirit.png",
+      "card": "cards/water-spirit.png",
+      "value": 4
+    },
+    {
+      "id": "jolows_watering_can",
+      "name": "Jolow's Watering Can",
+      "tags": [
+        "Lake",
+        "Academy"
+      ],
+      "sprite": "sprites/jolows-watering-can.png",
+      "card": "cards/jolows-watering-can.png",
+      "value": 4
+    },
+    {
+      "id": "droplet_of_plitvice",
+      "name": "Droplet of Plitvice",
+      "tags": [
+        "Frost Relic",
+        "Lake"
+      ],
+      "sprite": "sprites/droplet-of-plitvice.png",
+      "card": "cards/droplet-of-plitvice.png",
+      "value": 0
+    },
+    {
+      "id": "stone_spindle_whorl",
+      "name": "Stone Spindle Whorl",
+      "tags": [
+        "Lake"
+      ],
+      "sprite": "sprites/stone-spindle-whorl.png",
+      "card": "cards/stone-spindle-whorl.png",
+      "value": 4
+    },
+    {
+      "id": "blood_of_obrus",
+      "name": "Blood of Obrus",
+      "tags": [
+        "Lake"
+      ],
+      "sprite": "sprites/blood-of-obrus.png",
+      "card": "cards/blood-of-obrus.png",
+      "value": 3
+    },
+    {
+      "id": "star_ruby",
+      "name": "Star Ruby",
+      "tags": [
+        "Lake"
+      ],
+      "sprite": "sprites/star-ruby.png",
+      "card": "cards/star-ruby.png",
+      "value": 2
+    },
+    {
+      "id": "water_bag",
+      "name": "Water Bag",
+      "tags": [
+        "Lake"
+      ],
+      "sprite": "sprites/water-bag.png",
+      "card": "cards/water-bag.png",
+      "value": 3
+    }
+  ]
+}

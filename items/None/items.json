@@ -1,0 +1,84 @@
+{
+  "items": [
+    {
+      "id": "cold_lock",
+      "name": "Cold Lock",
+      "tags": [],
+      "sprite": "sprites/cold-lock.png",
+      "card": "cards/cold-lock.png",
+      "value": 4
+    },
+    {
+      "id": "chalcedony_key",
+      "name": "Chalcedony Key",
+      "tags": [],
+      "sprite": "sprites/chalcedony-key.png",
+      "card": "cards/chalcedony-key.png",
+      "value": 3
+    },
+    {
+      "id": "pouch_of_black_tea",
+      "name": "Pouch of Black Tea",
+      "tags": [],
+      "sprite": "sprites/pouch-of-black-tea.png",
+      "card": "cards/pouch-of-black-tea.png",
+      "value": 2
+    },
+    {
+      "id": "blessing",
+      "name": "Blessing",
+      "tags": [],
+      "sprite": "sprites/blessing.png",
+      "card": "cards/blessing.png",
+      "value": 2
+    },
+    {
+      "id": "toxic_spore_pouch",
+      "name": "Toxic Spore Pouch",
+      "tags": [],
+      "sprite": "sprites/toxic-spore-pouch.png",
+      "card": "cards/toxic-spore-pouch.png",
+      "value": 3
+    },
+    {
+      "id": "whirlwind_stone",
+      "name": "Whirlwind Stone",
+      "tags": [],
+      "sprite": "sprites/whirlwind-stone.png",
+      "card": "cards/whirlwind-stone.png",
+      "value": 3
+    },
+    {
+      "id": "white_paper",
+      "name": "White Paper",
+      "tags": [],
+      "sprite": "sprites/white-paper.png",
+      "card": "cards/white-paper.png",
+      "value": 1
+    },
+    {
+      "id": "golden_needle",
+      "name": "Golden Needle of the North",
+      "tags": [],
+      "sprite": "sprites/golden-needle-of-the-north.png",
+      "card": "cards/golden-needle-of-the-north.png",
+      "value": 2
+    },
+    {
+      "id": "compass_of_breakthrough",
+      "name": "Compass of Breakthrough",
+      "tags": [],
+      "sprite": "sprites/compass-of-breakthrough.png",
+      "card": "cards/compass-of-breakthrough.png",
+      "value": 0
+    },
+    {
+      "id": "bloodstone_earrings",
+      "name": "Bloodstone Earrings",
+      "tags": [],
+      "sprite": "sprites/bloodstone-earrings.png",
+      "card": "cards/bloodstone-earrings.png",
+      "value": 3
+    }
+  ]
+}
